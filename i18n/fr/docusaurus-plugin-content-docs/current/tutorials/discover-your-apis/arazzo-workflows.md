@@ -19,7 +19,7 @@ d'un workflow Arazzo.
 Depuis la racine du dépôt :
 
 ```sh
-bash samples/docker-compose/walkthroughs/4-insurance-arazzo/play.sh
+GUIDE_LANG=fr bash samples/docker-compose/walkthroughs/1-discover-with-opentelemetry/3-arazzo-workflow/play.sh
 ```
 
 Appuyez sur **Entrée** à chaque pause jusqu'à ce que le script ait rejoué les conseillers : deux tours de cinq
@@ -34,16 +34,20 @@ entreprises. Tous les appels d'une session portent le même en-tête `x-correlat
 4. Comme en-tête de corrélation, tapez `x-correlation-id`. Décochez **Se rabattre sur trace_id quand l'en-tête manque**.
 5. Cliquez sur **Construire les workflows depuis le trafic**.
 
-![Construire depuis le trafic : le contrat est choisi, l'en-tête de corrélation saisi, le repli décoché](../../../../../../static/img/arazzo-build.png)
+![Construire depuis le trafic : le contrat est choisi, l'en-tête de corrélation saisi, le repli décoché](../../../../../../static/img/fr/arazzo-build.png)
 
 Vous voyez un workflow de cinq étapes, suivi par huit sessions, et une variante plus courte suivie par deux : créer,
 lire, décider. Cette variante est l'entreprise que personne ne connaissait, qui ne demande aucune revue des données.
 
-![Le workflow trouvé : cinq étapes, l'identifiant du dossier passé de l'une à l'autre, et la variante plus courte](../../../../../../static/img/arazzo-workflow.png)
+![Le workflow trouvé : cinq étapes, l'identifiant du dossier passé de l'une à l'autre, et la variante plus courte](../../../../../../static/img/fr/arazzo-workflow.png)
 
 ## 3. Lire le résultat
 
-Cliquez sur **Prévisualiser**, puis sur **Télécharger le .arazzo.yaml**, et ouvrez le fichier. Remarquez que :
+Cliquez sur **Prévisualiser**, puis sur **Télécharger le .arazzo.yaml**, et ouvrez le fichier.
+
+![Le fichier Arazzo : chaque contrôle qui s'applique a réussi, puis les étapes avec l'identifiant du dossier transmis](../../../../../../static/img/fr/arazzo-file.png)
+
+Remarquez que :
 
 - un conseiller qui a demandé plusieurs fois « est-ce prêt ? » donne une étape, pas plusieurs ;
 - `caseId`, renvoyé par la première étape, alimente toutes les suivantes.

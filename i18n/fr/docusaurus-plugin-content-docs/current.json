@@ -13,5 +13,8 @@
   },
   "sidebar.docs.category.Build your examples": {
     "message": "Construire ses exemples"
+  },
+  "sidebar.docs.category.Document your APIs": {
+    "message": "Documenter ses API"
   }
 }

@@ -1,6 +1,6 @@
 ---
 title: "Examples from a feature"
-description: "Turn a Gherkin feature into five reviewed examples for Microcks."
+description: "Turn a Gherkin feature into five reviewed examples for Microcks, without AI."
 sidebar_position: 1
 ---
 
@@ -8,6 +8,7 @@ sidebar_position: 1
 
 In [Getting started](../getting-started.md), the audit told you that Claims API has no example. In this tutorial, you turn
 the Gherkin scenarios of the claims team into five of them. At the end, you hold a ZIP that Microcks can import.
+No AI is involved.
 
 > **Before you start**
 >
@@ -18,7 +19,7 @@ the Gherkin scenarios of the claims team into five of them. At the end, you hold
 The contract, `samples/docker-compose/contracts/claims-api-1.0.yaml`, declares three operations: declare a claim, read
 it, close it.
 
-The scenarios are in `samples/docker-compose/walkthroughs/1-examples-from-a-feature/claims.feature`. Here is a
+The scenarios are in `samples/docker-compose/walkthroughs/2-build-examples/1-without-ai/claims.feature`. Here is a
 part of it:
 
 ```gherkin
@@ -40,11 +41,11 @@ Notice two things:
 
 1. Sign in as `karim`, password `karim-password`. Karim belongs to `claims-team`.
 2. Open **Generate** and choose **Examples from a contract**.
-3. Under **Contract**, choose Claims API, imported in Microcks.
+3. In the list **API imported in Microcks**, choose Claims API.
 4. Under **Scenarios**, drop `claims.feature`.
 5. Click **Generate examples**.
 
-![The Generate screen: Claims API chosen as the contract, claims.feature linked to three operations](../../../static/img/feature-generate.png)
+![The Generate screen: Claims API chosen as the contract, claims.feature linked to three operations](../../../static/img/en/feature-generate.png)
 
 The **Review** screen opens on your proposal.
 
@@ -56,7 +57,7 @@ You see five examples, one per row of the feature:
 - `consulter-un-sinistre-1`;
 - `clore-un-sinistre-1`.
 
-![The Review screen: five examples, the origins of their values, and the content of the selected one](../../../static/img/feature-review.png)
+![The Review screen: five examples, the origins of their values, and the content of the selected one](../../../static/img/en/feature-review.png)
 
 Select one. Each value says where it comes from: a cell of the Gherkin table, the contract, or a generator.
 
@@ -67,7 +68,7 @@ Select one. Each value says where it comes from: a cell of the Gherkin table, th
 Click **Preview**. API Foundry checks what is about to leave: the contract is valid, the examples are valid, the bodies
 match the contract, no secret is inside.
 
-![The preview: the file to deliver, the reason for each example, and the checks](../../../static/img/feature-preview.png)
+![The preview: the file to deliver, the reason for each example, and the checks](../../../static/img/en/feature-preview.png)
 
 Click **Approve**, then **Download ZIP**. The sample simulates no Git forge, so there is no pull request to open here.
 
@@ -75,7 +76,8 @@ Click **Approve**, then **Download ZIP**. The sample simulates no Git forge, so 
 
 ## Next steps
 
+- [Examples with AI](examples-with-ai.md), the next tutorial.
 - [Generate examples in a pipeline](../../guides/automation/generate-in-a-pipeline.md), without the web page.
 - [Where a value comes from](../../explanations/where-a-value-comes-from.md), to understand what you read in the review.
 - To replay this tutorial with a script that checks each step:
-  `bash samples/docker-compose/walkthroughs/1-examples-from-a-feature/play.sh`.
+  `bash samples/docker-compose/walkthroughs/2-build-examples/1-without-ai/play.sh`.

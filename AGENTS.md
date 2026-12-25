@@ -10,9 +10,10 @@
 - Add a page to the `index.md` of its section.
 - Write short, simple sentences in the active voice. Never write a version number of a tool.
 - Give a command without prompt, in an `sh` block; give its output in another block.
-- Link pages by relative path to their `.md` file. Put images in `static/img/`, link them by relative path, and
-  describe them in the alternative text.
-- Take screenshots on the standalone page of API Foundry, in English and in light colours; never show Microcks v1.
+- Link pages by relative path to their `.md` file. Put images in `static/img/en/` and `static/img/fr/`, under the same
+  name, link them by relative path, and describe them in the alternative text.
+- Take screenshots on the standalone page of API Foundry, in the language of the page and in light colours;
+  never show Microcks v1.
 - Write every page in English in `docs/` and in French in `i18n/fr/docusaurus-plugin-content-docs/current/`, at the
   same path and in the same pull request: the build refuses a link to a page without translation. In French, name the
   buttons as the French page does (`messages_fr.properties` of `api-foundry`).

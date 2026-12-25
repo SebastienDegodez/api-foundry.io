@@ -18,7 +18,7 @@ son trafic, et vous repartez avec son contrat OpenAPI.
 Depuis la racine du dépôt :
 
 ```sh
-bash samples/docker-compose/walkthroughs/2-contract-from-traffic/play.sh
+GUIDE_LANG=fr bash samples/docker-compose/walkthroughs/1-discover-with-opentelemetry/1-contract-from-traffic/play.sh
 ```
 
 Le script fait trois choses, et attend **Entrée** entre les étapes :
@@ -41,19 +41,19 @@ Laissez le script ouvert sur cette pause.
 API Foundry a lu des appels à des plantes précises et propose le motif qu'il y a derrière : `/plants/{id}`. Vous voyez
 aussi `/plants` et `/plants/{plantId}/waterings`.
 
-![Les motifs de chemin : trois motifs à confirmer, avec les appels derrière chacun](../../../../../../static/img/traffic-path-patterns.png)
+![Les motifs de chemin : trois motifs à confirmer, avec les appels derrière chacun](../../../../../../static/img/fr/traffic-path-patterns.png)
 
 Cliquez sur **Confirmer** pour chacun. Seul un motif confirmé devient une opération du contrat.
 
 ## 3. Construire le contrat
 
 1. Ouvrez **Générer** et choisissez **Contrat depuis le trafic**.
-2. Sous **Flux sans contrat**, choisissez `greenhouse-lab`.
+2. Sous **Flux**, choisissez `greenhouse-lab`.
 3. Cliquez sur **Prévisualiser les changements**.
 
 Vous voyez quatre opérations, avec leurs paramètres et leurs schémas, et tous les contrôles réussis.
 
-![Le contrat proposé : les champs de chaque opération, combien de fois ils ont été vus et leurs types](../../../../../../static/img/traffic-preview.png)
+![Le contrat proposé : les champs de chaque opération, combien de fois ils ont été vus et leurs types](../../../../../../static/img/fr/traffic-preview.png)
 
 Cliquez sur **Télécharger l'OpenAPI**. Ouvrez le fichier : il décrit la structure des appels, et ne contient aucune des
 valeurs qui ont circulé.
@@ -63,7 +63,7 @@ valeurs qui ont circulé.
 Ouvrez **Vue d'ensemble**, puis **Contrats proposés**. Le contrat de `greenhouse-lab` attend l'équipe : cliquez sur
 **Relire**, puis sur **Accepter**.
 
-![La vue d'ensemble : le contrat de greenhouse-lab attend une décision](../../../../../../static/img/traffic-proposed-contract.png)
+![La vue d'ensemble : le contrat de greenhouse-lab attend une décision](../../../../../../static/img/fr/traffic-proposed-contract.png)
 
 🎉 Le service que personne n'avait documenté a un contrat accepté par son équipe.
 

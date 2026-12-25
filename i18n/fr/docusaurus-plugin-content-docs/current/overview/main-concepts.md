@@ -22,7 +22,7 @@ dans ses tests. API Foundry écrit les exemples au format `APIExamples` de Micro
 Ce qu'API Foundry prépare et vous soumet : des exemples, un contrat, une correction. **Rien ne part avant votre
 décision** : accepter, corriger ou rejeter. La proposition part ensuite en pull request ou en ZIP.
 
-![La revue de cinq exemples : la technique de chacun, l'origine de ses valeurs et la raison de celui qui est choisi](../../../../../static/img/feature-review.png)
+![La revue de cinq exemples : la technique de chacun, l'origine de ses valeurs et la raison de celui qui est choisi](../../../../../static/img/fr/feature-review.png)
 
 ## Origine
 

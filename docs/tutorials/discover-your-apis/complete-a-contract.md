@@ -18,7 +18,7 @@ decide who is right, and download the updated contract.
 From the root of the repository:
 
 ```sh
-bash samples/docker-compose/walkthroughs/3-complete-a-contract/play.sh
+bash samples/docker-compose/walkthroughs/1-discover-with-opentelemetry/2-complete-a-contract/play.sh
 ```
 
 Press **Enter** at each pause until the script has replayed the traffic. This time the service is called
@@ -39,7 +39,7 @@ You see five divergences, of two kinds:
 | `status` holds `flowering`, outside the enumeration | To decide |
 | `species` is null for the fern | To decide |
 
-![Contract vs traffic: five divergences, two of them breaking for clients](../../../static/img/complete-gaps.png)
+![Contract vs traffic: five divergences, two of them breaking for clients](../../../static/img/en/complete-gaps.png)
 
 In **Contract coverage**, you also see that `POST /plants/{plantId}/waterings` is called but not in the contract.
 
@@ -64,11 +64,11 @@ Stay on the same screen for the status. Plants do flower: the contract is late.
 2. Choose **The contract is outdated**.
 3. Click **Create PR on git**.
 
-![Who is right? The divergence 200 · status is selected, with The contract is outdated](../../../static/img/complete-who-is-right.png)
+![Who is right? The divergence 200 · status is selected, with The contract is outdated](../../../static/img/en/complete-who-is-right.png)
 
 Your decision is kept, and you see the only line that changes:
 
-![The change of the contract: flowering joins the enumeration of status](../../../static/img/complete-change.png)
+![The change of the contract: flowering joins the enumeration of status](../../../static/img/en/complete-change.png)
 
 API Foundry also warns that the change is risky for clients, since they may receive a value they do not know, and
 suggests a new version of the contract.

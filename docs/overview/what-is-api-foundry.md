@@ -12,7 +12,7 @@ slow, rarely complete, and out of date as soon as the contract or the service ch
 API Foundry **makes them for you** from what you already have, tells you where each value comes from, and waits for
 your decision.
 
-![The overview of a team: what waits for a decision, the contracts, and the gaps between contracts and traffic](../../static/img/start-overview.png)
+![The overview of a team: what waits for a decision, the contracts, and the gaps between contracts and traffic](../../static/img/en/start-overview.png)
 
 ## How it works
 

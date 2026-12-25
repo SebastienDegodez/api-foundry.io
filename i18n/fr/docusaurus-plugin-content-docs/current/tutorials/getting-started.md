@@ -45,10 +45,10 @@ Vous arrivez sur la **Vue d'ensemble** de `claims-team`, l'équipe de Karim. Le 
 | **Vérifier** | Comparer les contrats au trafic, les auditer |
 | **Configurer** | Connecter les sources, partager les valeurs et les réglages de l'équipe |
 
-![La vue d'ensemble de claims-team : rien n'attend encore de décision, sept contrats viennent de Microcks](../../../../../static/img/start-overview.png)
+![La vue d'ensemble de claims-team : rien n'attend encore de décision, sept contrats viennent de Microcks](../../../../../static/img/en/start-overview.png)
 
-> 💡 **La page est en anglais ?** Choisissez **FR** en haut à droite. Les captures de cette documentation montrent la
-> page en anglais.
+> 💡 **La page est en anglais ?** Choisissez **FR** en haut à droite. Les captures de ce tutoriel montrent la page en
+> anglais.
 
 ## 3. Auditer un premier contrat
 
@@ -59,7 +59,7 @@ clore un sinistre. Voyons ce qu'API Foundry en pense.
 2. Cliquez sur **Lancer l'audit**.
 3. Sur la ligne de Claims API, cliquez sur **Ouvrir**.
 
-![L'écran Audit : sept contrats, sans erreur et avec trois avertissements pour Claims API](../../../../../static/img/start-audit.png)
+![L'écran Audit : sept contrats, sans erreur et avec trois avertissements pour Claims API](../../../../../static/img/en/start-audit.png)
 
 Vous ne voyez aucune erreur, mais trois avertissements :
 

@@ -18,7 +18,7 @@ décidez qui a raison, et vous téléchargez le contrat à jour.
 Depuis la racine du dépôt :
 
 ```sh
-bash samples/docker-compose/walkthroughs/3-complete-a-contract/play.sh
+GUIDE_LANG=fr bash samples/docker-compose/walkthroughs/1-discover-with-opentelemetry/2-complete-a-contract/play.sh
 ```
 
 Appuyez sur **Entrée** à chaque pause jusqu'à ce que le script ait rejoué le trafic. Cette fois, le service s'appelle
@@ -39,7 +39,7 @@ Vous voyez cinq écarts, de deux sortes :
 | `status` contient `flowering`, hors de l'énumération | À décider |
 | `species` est nul pour la fougère | À décider |
 
-![Contrat vs trafic : cinq écarts, dont deux cassants pour les clients](../../../../../../static/img/complete-gaps.png)
+![Contrat vs trafic : cinq écarts, dont deux cassants pour les clients](../../../../../../static/img/fr/complete-gaps.png)
 
 Dans **Couverture du contrat**, vous voyez aussi que `POST /plants/{plantId}/waterings` est appelée mais absente du
 contrat.
@@ -65,11 +65,11 @@ Restez sur le même écran pour le statut. Les plantes fleurissent : le contrat 
 2. Choisissez **Le contrat est en retard**.
 3. Cliquez sur **Créer la PR sur git**.
 
-![Qui a raison ? L'écart 200 · status est choisi, avec Le contrat est en retard](../../../../../../static/img/complete-who-is-right.png)
+![Qui a raison ? L'écart 200 · status est choisi, avec Le contrat est en retard](../../../../../../static/img/fr/complete-who-is-right.png)
 
 Votre décision est gardée, et vous voyez la seule ligne qui change :
 
-![Le changement du contrat : flowering rejoint l'énumération des statuts](../../../../../../static/img/complete-change.png)
+![Le changement du contrat : flowering rejoint l'énumération des statuts](../../../../../../static/img/fr/complete-change.png)
 
 API Foundry prévient aussi que le changement est risqué pour les clients, car ils peuvent recevoir une valeur qu'ils ne
 connaissent pas, et suggère une nouvelle version du contrat.

@@ -9,7 +9,7 @@ sidebar_position: 2
 A contract says what an API promises. The traffic shows what it does. With time the two drift apart, and nobody
 notices: the mocks still answer, the tests still pass, and a consumer breaks.
 
-![Contract vs traffic: five divergences between a contract and its service, two of them breaking for clients](../../static/img/complete-gaps.png)
+![Contract vs traffic: five divergences between a contract and its service, two of them breaking for clients](../../static/img/en/complete-gaps.png)
 
 ## A gap does not say who is wrong
 

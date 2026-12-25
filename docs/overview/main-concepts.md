@@ -22,7 +22,7 @@ API Foundry writes examples in the `APIExamples` format of Microcks.
 What API Foundry prepares and submits to you: examples, a contract, a correction. **Nothing leaves before you have
 decided**: accept, edit or reject. It then leaves as a pull request or a ZIP.
 
-![The review of five examples: the technique of each one, the origin of its values, and the reason for the selected one](../../static/img/feature-review.png)
+![The review of five examples: the technique of each one, the origin of its values, and the reason for the selected one](../../static/img/en/feature-review.png)
 
 ## Origin
 

@@ -18,7 +18,7 @@ decide. Nobody wrote that journey down. You find it in the traffic, as an Arazzo
 From the root of the repository:
 
 ```sh
-bash samples/docker-compose/walkthroughs/4-insurance-arazzo/play.sh
+bash samples/docker-compose/walkthroughs/1-discover-with-opentelemetry/3-arazzo-workflow/play.sh
 ```
 
 Press **Enter** at each pause until the script has replayed the advisors: two rounds of five companies. All the calls
@@ -32,16 +32,20 @@ of one session carry the same `x-correlation-id` header.
 4. As the correlation header, type `x-correlation-id`. Untick **Fall back to trace_id when the header is missing**.
 5. Click **Build the workflows from traffic**.
 
-![Build from traffic: the contract is chosen, the correlation header typed, the fallback unticked](../../../static/img/arazzo-build.png)
+![Build from traffic: the contract is chosen, the correlation header typed, the fallback unticked](../../../static/img/en/arazzo-build.png)
 
 You see one workflow of five steps, followed by eight sessions, and a shorter variant followed by two: create, read,
 decide. That variant is the company nobody knew, which needs no data review.
 
-![The workflow found: five steps, the case identifier passed from one to the next, and the shorter variant](../../../static/img/arazzo-workflow.png)
+![The workflow found: five steps, the case identifier passed from one to the next, and the shorter variant](../../../static/img/en/arazzo-workflow.png)
 
 ## 3. Read the result
 
-Click **Preview**, then **Download .arazzo.yaml**, and open the file. Notice that:
+Click **Preview**, then **Download .arazzo.yaml**, and open the file.
+
+![The Arazzo file: every check that applies passed, then the steps with the case identifier passed on](../../../static/img/en/arazzo-file.png)
+
+Notice that:
 
 - an advisor who asked « is it ready? » several times gives one step, not several;
 - `caseId`, returned by the first step, feeds every later one.

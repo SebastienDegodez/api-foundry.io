@@ -43,7 +43,7 @@ You land on the **Overview** of `claims-team`, the team of Karim. The menu on th
 | **Check** | Compare contracts with the traffic, audit them |
 | **Configure** | Connect sources, share the team's values and settings |
 
-![The overview of claims-team: nothing waits for a decision yet, seven contracts come from Microcks](../../static/img/start-overview.png)
+![The overview of claims-team: nothing waits for a decision yet, seven contracts come from Microcks](../../static/img/en/start-overview.png)
 
 ## 3. Audit a first contract
 
@@ -54,7 +54,7 @@ close an insurance claim. Let's see what API Foundry thinks of it.
 2. Click **Run audit**.
 3. On the line of Claims API, click **Open**.
 
-![The Audit screen: seven contracts, with no error and three warnings for Claims API](../../static/img/start-audit.png)
+![The Audit screen: seven contracts, with no error and three warnings for Claims API](../../static/img/en/start-audit.png)
 
 You see no error, but three warnings:
 

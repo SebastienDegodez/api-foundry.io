@@ -12,7 +12,7 @@ c'est long, rarement complet, et périmé dès que le contrat ou le service chan
 API Foundry **les fabrique pour vous** à partir de ce que vous avez déjà, vous dit d'où vient chaque valeur, et attend
 votre décision.
 
-![La vue d'ensemble d'une équipe : ce qui attend une décision, les contrats, et les écarts entre contrats et trafic](../../../../../static/img/start-overview.png)
+![La vue d'ensemble d'une équipe : ce qui attend une décision, les contrats, et les écarts entre contrats et trafic](../../../../../static/img/en/start-overview.png)
 
 ## Comment ça marche
 

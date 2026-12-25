@@ -18,7 +18,7 @@ you leave with its OpenAPI contract.
 From the root of the repository:
 
 ```sh
-bash samples/docker-compose/walkthroughs/2-contract-from-traffic/play.sh
+bash samples/docker-compose/walkthroughs/1-discover-with-opentelemetry/1-contract-from-traffic/play.sh
 ```
 
 The script does three things, and waits for **Enter** between steps:
@@ -40,19 +40,19 @@ Leave the script open on that pause.
 API Foundry read calls to individual plants and proposes the pattern behind them: `/plants/{id}`. You also see
 `/plants` and `/plants/{plantId}/waterings`.
 
-![The path patterns: three patterns to confirm, with the calls behind each one](../../../static/img/traffic-path-patterns.png)
+![The path patterns: three patterns to confirm, with the calls behind each one](../../../static/img/en/traffic-path-patterns.png)
 
 Click **Confirm** on each one. Only a confirmed pattern becomes an operation of the contract.
 
 ## 3. Build the contract
 
 1. Open **Generate** and choose **Contract from traffic**.
-2. Under **Flow without contract**, choose `greenhouse-lab`.
+2. Under **Flow**, choose `greenhouse-lab`.
 3. Click **Preview changes**.
 
 You see four operations, with their parameters and their schemas, and every check passed.
 
-![The proposed contract: the fields of each operation, how often they were seen and their types](../../../static/img/traffic-preview.png)
+![The proposed contract: the fields of each operation, how often they were seen and their types](../../../static/img/en/traffic-preview.png)
 
 Click **Download OpenAPI**. Open the file: it describes the structure of the calls, and holds none of the values that
 travelled.
@@ -62,7 +62,7 @@ travelled.
 Open **Overview**, then **Proposed contracts**. The contract of `greenhouse-lab` waits for the team: **Read** it, then
 **Accept** it.
 
-![The overview: the contract of greenhouse-lab waits for a decision](../../../static/img/traffic-proposed-contract.png)
+![The overview: the contract of greenhouse-lab waits for a decision](../../../static/img/en/traffic-proposed-contract.png)
 
 🎉 The service nobody documented has a contract its team agreed on.
 
