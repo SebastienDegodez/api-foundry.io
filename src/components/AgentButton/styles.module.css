@@ -1,0 +1,12 @@
+.agent {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.status {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.875rem;
+}

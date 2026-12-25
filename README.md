@@ -1,0 +1,27 @@
+# API Foundry documentation
+
+The site of the documentation of [API Foundry](https://github.com/SebastienDegodez/api-foundry), built with
+[Docusaurus](https://docusaurus.io) and organised by [Diátaxis](https://diataxis.fr).
+
+```sh
+npm ci
+npm start       # the site on http://localhost:3000/api-foundry.io/
+npm run build   # what is published; fails on a broken link
+npm test        # the agent mode
+```
+
+| Folder | Holds |
+| --- | --- |
+| `docs/` | The pages, one folder per kind: overview, tutorials, guides, explanations, references |
+| `static/img/` | The screenshots and the logos |
+| `plugins/agent-mode/` | The Markdown of each page and `llms.txt`, for AI agents |
+
+## Agent mode
+
+An AI agent reads the same documentation as you, without the HTML:
+
+- the button **Agent** of a page opens its Markdown and copies it;
+- any page is Markdown at its address plus `.md`;
+- `llms.txt` lists every page, `llms-full.txt` holds them all.
+
+A push on `main` publishes the site on GitHub Pages. Writing rules: [AGENTS.md](AGENTS.md).
