@@ -1,0 +1,17 @@
+{
+  "sidebar.docs.category.Automation": {
+    "message": "Automatisation"
+  },
+  "sidebar.docs.category.Team settings": {
+    "message": "Réglages de l'équipe"
+  },
+  "sidebar.docs.category.Traffic": {
+    "message": "Trafic"
+  },
+  "sidebar.docs.category.Discover your APIs": {
+    "message": "Découvrir ses API"
+  },
+  "sidebar.docs.category.Build your examples": {
+    "message": "Construire ses exemples"
+  }
+}

@@ -50,6 +50,6 @@ production. A contract built from traffic keeps the structure of the calls, not 
 
 ## See also
 
-- [Complete an existing contract](../tutorials/complete-a-contract.md), to try it
+- [Complete an existing contract](../tutorials/discover-your-apis/complete-a-contract.md), to try it
 - [Send traffic from an OpenTelemetry Collector](../guides/traffic/send-traffic.md)
 - [Team folder `.foundry/`](../references/team-folder.md): the key `divergences`

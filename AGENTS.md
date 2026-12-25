@@ -13,6 +13,9 @@
 - Link pages by relative path to their `.md` file. Put images in `static/img/`, link them by relative path, and
   describe them in the alternative text.
 - Take screenshots on the standalone page of API Foundry, in English and in light colours; never show Microcks v1.
+- Write every page in English in `docs/` and in French in `i18n/fr/docusaurus-plugin-content-docs/current/`, at the
+  same path and in the same pull request: the build refuses a link to a page without translation. In French, name the
+  buttons as the French page does (`messages_fr.properties` of `api-foundry`).
 - Use plain Markdown, so that GitHub, the site and the agent mode show the same page. No JSX, no `:::` block.
 
 ## Site

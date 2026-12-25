@@ -1,7 +1,7 @@
 ---
 title: "Discover Arazzo workflows"
 description: "Turn the sessions of insurance advisors into an Arazzo workflow of five steps."
-sidebar_position: 5
+sidebar_position: 3
 ---
 
 # Discover Arazzo workflows
@@ -11,7 +11,7 @@ decide. Nobody wrote that journey down. You find it in the traffic, as an Arazzo
 
 > **Before you start**
 >
-> - The sample runs: [Getting started](getting-started.md).
+> - The sample runs: [Getting started](../getting-started.md).
 
 ## 1. Start the service and its advisors
 
@@ -32,12 +32,12 @@ of one session carry the same `x-correlation-id` header.
 4. As the correlation header, type `x-correlation-id`. Untick **Fall back to trace_id when the header is missing**.
 5. Click **Build the workflows from traffic**.
 
-![Build from traffic: the contract is chosen, the correlation header typed, the fallback unticked](../../static/img/arazzo-build.png)
+![Build from traffic: the contract is chosen, the correlation header typed, the fallback unticked](../../../static/img/arazzo-build.png)
 
 You see one workflow of five steps, followed by eight sessions, and a shorter variant followed by two: create, read,
 decide. That variant is the company nobody knew, which needs no data review.
 
-![The workflow found: five steps, the case identifier passed from one to the next, and the shorter variant](../../static/img/arazzo-workflow.png)
+![The workflow found: five steps, the case identifier passed from one to the next, and the shorter variant](../../../static/img/arazzo-workflow.png)
 
 ## 3. Read the result
 
@@ -50,6 +50,7 @@ Click **Preview**, then **Download .arazzo.yaml**, and open the file. Notice tha
 
 ## Next steps
 
+- [Examples from a feature](../build-examples/examples-from-a-feature.md), to give your APIs their examples.
 - Complete the file by hand: retries while a case is not ready and error paths do not come from the traffic, since only
   successful calls are read.
-- [Command line](../references/cli.md), to build workflows with `foundry workflows`.
+- [Command line](../../references/cli.md), to build workflows with `foundry workflows`.

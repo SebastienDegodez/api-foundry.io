@@ -92,7 +92,7 @@ Your team space switched its reception off: `traffic.enabled: false` in `.foundr
 ### Calls arrive but reach no contract
 
 Their service is listed as unmatched. Bind it (step 4). If it has no contract at all,
-[build one from its traffic](../../tutorials/contract-from-traffic.md).
+[build one from its traffic](../../tutorials/discover-your-apis/contract-from-traffic.md).
 
 ## Next steps
 

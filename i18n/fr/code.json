@@ -1,0 +1,11 @@
+{
+  "agent.copied": {
+    "message": "Markdown copié"
+  },
+  "agent.notCopied": {
+    "message": "Ouvert dans un nouvel onglet, non copié"
+  },
+  "agent.title": {
+    "message": "Ouvrir cette page en Markdown pour un agent IA, et la copier"
+  }
+}

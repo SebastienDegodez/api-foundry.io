@@ -9,12 +9,21 @@ sidebar_position: 2
 Learn API Foundry by using it. Everything runs on your laptop, with a sample made for it: nothing to configure, nothing
 to break.
 
+Start with [Getting started](getting-started.md): the other tutorials use the sample it runs. Then follow the journeys in
+order, or take the one that looks like your situation.
+
+## Discover your APIs
+
+You listen to the OpenTelemetry traffic of your services.
+
 | Tutorial | You leave with |
 | --- | --- |
-| 1. [Getting started](getting-started.md) | API Foundry running, and the audit of a first contract |
-| 2. [Examples from a feature](examples-from-a-feature.md) | Five examples for Microcks, from Gherkin scenarios |
-| 3. [A contract from the traffic](contract-from-traffic.md) | The contract of a service nobody documented |
-| 4. [Complete an existing contract](complete-a-contract.md) | A contract brought up to date with its service |
-| 5. [Discover Arazzo workflows](arazzo-workflows.md) | A journey of five calls, found in the traffic |
+| 1. [A contract from the traffic](discover-your-apis/contract-from-traffic.md) | The contract of a service nobody documented |
+| 2. [Complete an existing contract](discover-your-apis/complete-a-contract.md) | A contract brought up to date with its service |
+| 3. [Discover Arazzo workflows](discover-your-apis/arazzo-workflows.md) | A journey of five calls, found in the traffic |
 
-Start with the first one: the others reuse its sample. After that, take the one that looks like your situation.
+## Build your examples
+
+| Tutorial | You leave with |
+| --- | --- |
+| 1. [Examples from a feature](build-examples/examples-from-a-feature.md) | Five examples for Microcks, from Gherkin scenarios |

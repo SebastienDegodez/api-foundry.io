@@ -4,12 +4,25 @@ import { markdownPathOf } from './paths.mjs'
 
 const LINK = /(!?\[[^\]]*\]\()([^)\s#]+)(#[^)\s]*)?(\))/g
 
+const TEXTS = {
+  en: {
+    allPages: 'All the pages of this documentation',
+    howToRead: (fullUrl) => `Every page is Markdown: add \`.md\` to its address. The whole documentation in one file: ${fullUrl}`,
+    otherLanguages: 'Other languages',
+  },
+  fr: {
+    allPages: 'Toutes les pages de cette documentation',
+    howToRead: (fullUrl) => `Chaque page existe en Markdown : ajoutez \`.md\` à son adresse. Toute la documentation en un fichier : ${fullUrl}`,
+    otherLanguages: 'Autres langues',
+  },
+}
+
 // A link between two pages becomes the address of the other page's Markdown, an image its public address.
 const absolute = (target, page) => {
   if (/^[a-z][a-z0-9+.-]*:/i.test(target)) return target
-  const path = posix.join(posix.dirname(page.source), target)
-  if (path.startsWith('static/')) return `${page.siteUrl}${page.baseUrl}${path.slice('static/'.length)}`
-  const permalink = page.permalinks.get(path)
+  const file = posix.join(posix.dirname(page.source), target)
+  if (file.startsWith('static/')) return `${page.siteUrl}${page.baseUrl}${file.slice('static/'.length)}`
+  const permalink = page.permalinks.get(posix.join(posix.dirname(page.path), target))
   if (!permalink) throw new Error(`${page.source}: the link ${target} leads to no page`)
   return `${page.siteUrl}${markdownPathOf(permalink)}`
 }
@@ -17,8 +30,9 @@ const absolute = (target, page) => {
 /**
  * The Markdown of a page, with absolute links, and where to find the rest.
  * @param {string} text the source of the page
- * @param {{ source: string, siteUrl: string, baseUrl: string, permalinks: Map<string, string> }} page
- *   source is relative to the site, such as docs/index.md; permalinks goes from a source to its page
+ * @param {{ source: string, path: string, locale: string, siteUrl: string, baseUrl: string, permalinks: Map<string, string> }} page
+ *   source is the file relative to the site; path is the same in every language, such as tutorials/index.md;
+ *   permalinks goes from a path to its page
  */
 export const toAgentMarkdown = (text, page) => {
   const body = text.replace(/^---\n[\s\S]*?\n---\n+/, '')
@@ -30,21 +44,25 @@ export const toAgentMarkdown = (text, page) => {
     )
     .join('')
   const [title, ...rest] = linked.split('\n')
-  return [title, '', `> All the pages of this documentation: ${page.siteUrl}${page.baseUrl}llms.txt`, ...rest].join('\n').trimEnd() + '\n'
+  return [title, '', `> ${TEXTS[page.locale].allPages}: ${page.siteUrl}${page.baseUrl}llms.txt`, ...rest].join('\n').trimEnd() + '\n'
 }
 
 const line = (page) => `- [${page.title}](${page.url}): ${page.description}`
 
 /** The index of the documentation (https://llmstxt.org): one line per page, one section per folder, in reading order. */
-export const toLlmsTxt = ({ title, summary, fullUrl, home, sections }) =>
+export const toLlmsTxt = ({ title, summary, locale, fullUrl, home, sections, languages }) =>
   [
     `# ${title}`,
     '',
     `> ${summary}`,
     '',
-    `Every page is Markdown: add \`.md\` to its address. The whole documentation in one file: ${fullUrl}`,
+    TEXTS[locale].howToRead(fullUrl),
     '',
     line(home),
     ...sections.flatMap((section) => ['', `## ${section.title}`, '', ...section.pages.map(line)]),
+    '',
+    `## ${TEXTS[locale].otherLanguages}`,
+    '',
+    ...languages.map(({ name, url }) => `- [${name}](${url})`),
     '',
   ].join('\n')

@@ -1,0 +1,86 @@
+---
+title: "Compléter un contrat existant"
+description: "Comparer un contrat au trafic de son service, décider qui a raison pour chaque écart et obtenir le contrat à jour."
+sidebar_position: 2
+---
+
+# Compléter un contrat existant
+
+Dans ce tutoriel, le service de soin des plantes a un contrat, mais il a évolué sans lui. Vous comparez les deux, vous
+décidez qui a raison, et vous téléchargez le contrat à jour.
+
+> **Avant de commencer**
+>
+> - [Un contrat depuis le trafic](contract-from-traffic.md) : vous avez vu comment le trafic arrive dans API Foundry.
+
+## 1. Démarrer le service et son trafic
+
+Depuis la racine du dépôt :
+
+```sh
+bash samples/docker-compose/walkthroughs/3-complete-a-contract/play.sh
+```
+
+Appuyez sur **Entrée** à chaque pause jusqu'à ce que le script ait rejoué le trafic. Cette fois, le service s'appelle
+`greenhouse-api`, comme le contrat dans Microcks : API Foundry rattache donc les deux par leur nom.
+
+Le contrat connaît trois statuts (`seedling`, `growing`, `ready`) et dit que chaque plante a une espèce.
+
+## 2. Voir les écarts
+
+Connectez-vous à http://localhost:8084 avec `nadia`, mot de passe `nadia-password`, et ouvrez **Contrat vs trafic**.
+
+Vous voyez cinq écarts, de deux sortes :
+
+| Écart | Sorte |
+| --- | --- |
+| Le champ `moisture` n'est pas déclaré, sur deux opérations | Signal |
+| La réponse 404 n'est pas déclarée | Signal |
+| `status` contient `flowering`, hors de l'énumération | À décider |
+| `species` est nul pour la fougère | À décider |
+
+![Contrat vs trafic : cinq écarts, dont deux cassants pour les clients](../../../../../../static/img/complete-gaps.png)
+
+Dans **Couverture du contrat**, vous voyez aussi que `POST /plants/{plantId}/waterings` est appelée mais absente du
+contrat.
+
+## 3. Décider qui a raison
+
+Cliquez sur **Examiner** sur une ligne de `GET /plants/{id}`. Tous les écarts de cette opération s'ouvrent ensemble, et
+**Qui a raison ?** les règle un par un.
+
+Commencez par l'espèce. Chaque plante devrait en avoir une : le service a tort.
+
+1. Dans la liste **Écart**, choisissez `200 · species`.
+2. Choisissez **L'implémentation semble fausse**.
+3. Cliquez sur **Proposer le test Microcks**.
+
+Votre décision apparaît avec votre nom, et un lien pour lancer le test Microcks de cette opération.
+
+## 4. Obtenir le contrat à jour
+
+Restez sur le même écran pour le statut. Les plantes fleurissent : le contrat est en retard.
+
+1. Dans la liste **Écart**, choisissez `200 · status`.
+2. Choisissez **Le contrat est en retard**.
+3. Cliquez sur **Créer la PR sur git**.
+
+![Qui a raison ? L'écart 200 · status est choisi, avec Le contrat est en retard](../../../../../../static/img/complete-who-is-right.png)
+
+Votre décision est gardée, et vous voyez la seule ligne qui change :
+
+![Le changement du contrat : flowering rejoint l'énumération des statuts](../../../../../../static/img/complete-change.png)
+
+API Foundry prévient aussi que le changement est risqué pour les clients, car ils peuvent recevoir une valeur qu'ils ne
+connaissent pas, et suggère une nouvelle version du contrat.
+
+Tous les contrôles ont réussi. L'exemple ne simule aucune forge Git : cliquez donc sur **Télécharger le contrat
+corrigé**.
+
+🎉 Le contrat est à jour. Seul l'écart que vous avez tranché en faveur du service l'a changé.
+
+## Et ensuite
+
+- [Découvrir des workflows Arazzo](arazzo-workflows.md), le tutoriel suivant.
+- [Quand le contrat et le trafic divergent](../../explanations/contract-and-traffic.md), pour comprendre pourquoi API
+  Foundry vous demande au lieu de choisir.

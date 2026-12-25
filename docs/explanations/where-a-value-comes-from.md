@@ -19,7 +19,7 @@ flowchart LR
 ```
 
 The contract comes first because it is what the teams agreed on. When it enumerates the kinds of a claim, a scenario
-cannot invent another. The feature of [the claims tutorial](../tutorials/examples-from-a-feature.md) leaves the kind out
+cannot invent another. The feature of [the claims tutorial](../tutorials/build-examples/examples-from-a-feature.md) leaves the kind out
 for that reason.
 
 Then comes what people wrote: the scenarios of the team, its dictionaries, the values it corrected in past reviews.

@@ -66,11 +66,12 @@ you decide.
 
 > 💡 **Lost in the page?** Click **Tutorial** in the top bar: a guided visit points at each part of the screen.
 
-🎉 API Foundry runs, and you know the first gap to fill: Claims API has no example. That is the next tutorial.
+🎉 API Foundry runs, and you have read your first audit.
 
 ## Next steps
 
-- [Examples from a feature](examples-from-a-feature.md): give Claims API its examples.
+- [A contract from the traffic](discover-your-apis/contract-from-traffic.md), the next tutorial.
+- [Examples from a feature](build-examples/examples-from-a-feature.md), to give Claims API the examples it lacks.
 - [Main concepts](../overview/main-concepts.md), to put words on what you saw.
 
 ## Stop the sample

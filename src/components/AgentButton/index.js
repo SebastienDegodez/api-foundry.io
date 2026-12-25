@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { translate } from '@docusaurus/Translate'
 import styles from './styles.module.css'
 
 // The Agent button: a link to the Markdown of the page, which works without JavaScript. A click also copies that text.
@@ -16,15 +17,15 @@ export default function AgentButton({ url }) {
   const onClick = () => {
     setStatus('')
     copy(url).then(
-      () => setStatus('Markdown copied'),
-      () => setStatus('Opened in a new tab, not copied'),
+      () => setStatus(translate({ id: 'agent.copied', message: 'Markdown copied' })),
+      () => setStatus(translate({ id: 'agent.notCopied', message: 'Opened in a new tab, not copied' })),
     )
   }
   return (
     <div className={styles.agent}>
       <span role="status" className={styles.status}>{status}</span>
       <a className="button button--outline button--primary button--sm" href={url} target="_blank" rel="noopener" onClick={onClick}
-        title="Open this page as Markdown for an AI agent, and copy it">
+        title={translate({ id: 'agent.title', message: 'Open this page as Markdown for an AI agent, and copy it' })}>
         🤖 Agent
       </a>
     </div>

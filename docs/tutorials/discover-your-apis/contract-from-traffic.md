@@ -1,7 +1,7 @@
 ---
 title: "A contract from the traffic"
 description: "Let API Foundry observe a service that has no contract, and get the OpenAPI document its traffic implies."
-sidebar_position: 3
+sidebar_position: 1
 ---
 
 # A contract from the traffic
@@ -11,7 +11,7 @@ you leave with its OpenAPI contract.
 
 > **Before you start**
 >
-> - The sample runs: [Getting started](getting-started.md).
+> - The sample runs: [Getting started](../getting-started.md).
 
 ## 1. Start the service and its traffic
 
@@ -40,7 +40,7 @@ Leave the script open on that pause.
 API Foundry read calls to individual plants and proposes the pattern behind them: `/plants/{id}`. You also see
 `/plants` and `/plants/{plantId}/waterings`.
 
-![The path patterns: three patterns to confirm, with the calls behind each one](../../static/img/traffic-path-patterns.png)
+![The path patterns: three patterns to confirm, with the calls behind each one](../../../static/img/traffic-path-patterns.png)
 
 Click **Confirm** on each one. Only a confirmed pattern becomes an operation of the contract.
 
@@ -52,7 +52,7 @@ Click **Confirm** on each one. Only a confirmed pattern becomes an operation of 
 
 You see four operations, with their parameters and their schemas, and every check passed.
 
-![The proposed contract: the fields of each operation, how often they were seen and their types](../../static/img/traffic-preview.png)
+![The proposed contract: the fields of each operation, how often they were seen and their types](../../../static/img/traffic-preview.png)
 
 Click **Download OpenAPI**. Open the file: it describes the structure of the calls, and holds none of the values that
 travelled.
@@ -62,11 +62,11 @@ travelled.
 Open **Overview**, then **Proposed contracts**. The contract of `greenhouse-lab` waits for the team: **Read** it, then
 **Accept** it.
 
-![The overview: the contract of greenhouse-lab waits for a decision](../../static/img/traffic-proposed-contract.png)
+![The overview: the contract of greenhouse-lab waits for a decision](../../../static/img/traffic-proposed-contract.png)
 
 🎉 The service nobody documented has a contract its team agreed on.
 
 ## Next steps
 
 - [Complete an existing contract](complete-a-contract.md): the same service, this time with a contract that lags behind.
-- [Send traffic from an OpenTelemetry Collector](../guides/traffic/send-traffic.md), to do this with your own services.
+- [Send traffic from an OpenTelemetry Collector](../../guides/traffic/send-traffic.md), to do this with your own services.

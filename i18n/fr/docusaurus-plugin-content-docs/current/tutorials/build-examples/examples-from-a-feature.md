@@ -1,0 +1,84 @@
+---
+title: "Des exemples depuis une feature"
+description: "Transformer une feature Gherkin en cinq exemples relus, pour Microcks."
+sidebar_position: 1
+---
+
+# Des exemples depuis une feature
+
+Dans [Premiers pas](../getting-started.md), l'audit vous a dit que Claims API n'a aucun exemple. Dans ce tutoriel, vous
+transformez les scénarios Gherkin de l'équipe des sinistres en cinq exemples. À la fin, vous tenez un ZIP que Microcks
+peut importer.
+
+> **Avant de commencer**
+>
+> - L'exemple tourne : [Premiers pas](../getting-started.md), étape 1.
+
+## 1. Regarder d'où vous partez
+
+Le contrat, `samples/docker-compose/contracts/claims-api-1.0.yaml`, déclare trois opérations : déclarer un sinistre, le
+lire, le clore.
+
+Les scénarios sont dans `samples/docker-compose/walkthroughs/1-examples-from-a-feature/claims.feature`. En voici une
+partie :
+
+```gherkin
+@operation:GET_/claims/{claimId}
+Scenario: Consulter un sinistre
+  When Lina consulte le sinistre <claimId>
+
+  Examples:
+    | claimId | policyId | occurredOn | estimatedAmount |
+    | CL-71   | POL-1042 | 2026-11-02 | 1850            |
+```
+
+Remarquez deux choses :
+
+- une étiquette comme `@operation:GET_/claims/{claimId}` relie chaque scénario à une opération du contrat ;
+- chaque ligne d'un tableau `Examples` deviendra un exemple.
+
+## 2. Générer les exemples
+
+1. Connectez-vous avec `karim`, mot de passe `karim-password`. Karim appartient à `claims-team`.
+2. Ouvrez **Générer** et choisissez **Exemples depuis un contrat**.
+3. Sous **Contrat**, choisissez Claims API, importée dans Microcks.
+4. Sous **Scénarios**, déposez `claims.feature`.
+5. Cliquez sur **Générer les exemples**.
+
+![L'écran Générer : Claims API choisie comme contrat, claims.feature reliée à trois opérations](../../../../../../static/img/feature-generate.png)
+
+L'écran **Revue** s'ouvre sur votre proposition.
+
+## 3. Les relire
+
+Vous voyez cinq exemples, un par ligne de la feature :
+
+- `declarer-un-sinistre-1`, `declarer-un-sinistre-2` et `declarer-un-sinistre-3` ;
+- `consulter-un-sinistre-1` ;
+- `clore-un-sinistre-1`.
+
+![L'écran Revue : cinq exemples, l'origine de leurs valeurs et le contenu de celui qui est choisi](../../../../../../static/img/feature-review.png)
+
+Choisissez-en un. Chaque valeur dit d'où elle vient : une cellule du tableau Gherkin, le contrat ou un générateur.
+
+Cliquez sur **Accepter** pour chaque exemple. Pour voir comment marche un refus, cliquez sur **Rejeter** pour l'un d'eux
+et dites pourquoi : il ne sera pas livré.
+
+## 4. Les emporter
+
+Cliquez sur **Prévisualiser**. API Foundry contrôle ce qui va partir : le contrat est valide, les exemples sont valides,
+les corps respectent le contrat, aucun secret ne s'y trouve.
+
+![L'aperçu : le fichier à livrer, la raison de chaque exemple et les contrôles](../../../../../../static/img/feature-preview.png)
+
+Cliquez sur **Approuver**, puis sur **Télécharger le ZIP**. L'exemple ne simule aucune forge Git : il n'y a donc pas de
+pull request à ouvrir ici.
+
+🎉 Vous avez transformé une feature que l'équipe avait déjà en exemples que Microcks peut servir.
+
+## Et ensuite
+
+- [Générer des exemples dans une pipeline](../../guides/automation/generate-in-a-pipeline.md), sans la page web.
+- [D'où vient une valeur](../../explanations/where-a-value-comes-from.md), pour comprendre ce que vous lisez en revue.
+- Pour rejouer ce tutoriel avec un script qui vérifie chaque étape :
+  `bash samples/docker-compose/walkthroughs/1-examples-from-a-feature/play.sh`.

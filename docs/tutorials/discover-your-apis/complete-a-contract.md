@@ -1,7 +1,7 @@
 ---
 title: "Complete an existing contract"
 description: "Compare a contract with the traffic of its service, decide who is right for each gap, and get the updated contract."
-sidebar_position: 4
+sidebar_position: 2
 ---
 
 # Complete an existing contract
@@ -39,7 +39,7 @@ You see five divergences, of two kinds:
 | `status` holds `flowering`, outside the enumeration | To decide |
 | `species` is null for the fern | To decide |
 
-![Contract vs traffic: five divergences, two of them breaking for clients](../../static/img/complete-gaps.png)
+![Contract vs traffic: five divergences, two of them breaking for clients](../../../static/img/complete-gaps.png)
 
 In **Contract coverage**, you also see that `POST /plants/{plantId}/waterings` is called but not in the contract.
 
@@ -64,11 +64,11 @@ Stay on the same screen for the status. Plants do flower: the contract is late.
 2. Choose **The contract is outdated**.
 3. Click **Create PR on git**.
 
-![Who is right? The divergence 200 · status is selected, with The contract is outdated](../../static/img/complete-who-is-right.png)
+![Who is right? The divergence 200 · status is selected, with The contract is outdated](../../../static/img/complete-who-is-right.png)
 
 Your decision is kept, and you see the only line that changes:
 
-![The change of the contract: flowering joins the enumeration of status](../../static/img/complete-change.png)
+![The change of the contract: flowering joins the enumeration of status](../../../static/img/complete-change.png)
 
 API Foundry also warns that the change is risky for clients, since they may receive a value they do not know, and
 suggests a new version of the contract.
@@ -79,6 +79,6 @@ Every check passed. The sample simulates no Git forge, so click **Download fixed
 
 ## Next steps
 
-- [Discover Arazzo workflows](arazzo-workflows.md), the last tutorial.
-- [When the contract and the traffic disagree](../explanations/contract-and-traffic.md), to understand why API Foundry
+- [Discover Arazzo workflows](arazzo-workflows.md), the next tutorial.
+- [When the contract and the traffic disagree](../../explanations/contract-and-traffic.md), to understand why API Foundry
   asks you instead of choosing.
