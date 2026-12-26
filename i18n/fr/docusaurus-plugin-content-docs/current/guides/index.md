@@ -1,24 +1,31 @@
 ---
 title: "Guides pratiques"
-description: "Des recettes pour votre projet : automatisation, réglages de l'équipe et trafic."
+description: "Des recettes pour votre projet : exemples, audit, code client, réglages de l'équipe et trafic."
 sidebar_position: 3
 ---
 
 # Guides pratiques
 
-Chaque guide règle une tâche dans votre projet. Il suppose que vous connaissez les bases : sinon, commencez par
-[Premiers pas](../tutorials/getting-started.md).
+Réussissez une tâche dans votre projet.
+
+Vous découvrez API Foundry ? Commencez par le [Démarrage rapide](../tutorials/quickstart.md).
 
 ## Automatisation
 
-- [Générer des exemples dans une pipeline](automation/generate-in-a-pipeline.md)
-- [Auditer un contrat dans une pipeline](automation/audit-a-contract.md)
+- [Générer des exemples dans une pipeline](automation/generate-in-a-pipeline.md) : garder les exemples d'une API à jour
+  depuis la CI.
+- [Auditer un contrat dans une pipeline](automation/audit-a-contract.md) : arrêter un contrat qui a des erreurs avant son
+  merge.
+- [Générer un client depuis un contrat](automation/generate-a-client-from-a-contract.md) : écrire du code typé depuis un
+  fichier ou une adresse, sans serveur.
 
 ## Réglages de l'équipe
 
-- [Choisir les règles d'audit de votre équipe](team/choose-audit-rules.md)
-- [Utiliser les valeurs de votre équipe](team/use-team-values.md)
+- [Choisir les règles d'audit de votre équipe](team/choose-audit-rules.md) : changer un niveau, ou activer les règles de
+  sécurité.
+- [Utiliser les valeurs de votre équipe](team/use-team-values.md) : faire ressembler les exemples à votre domaine.
 
 ## Trafic
 
-- [Envoyer du trafic depuis un OpenTelemetry Collector](traffic/send-traffic.md)
+- [Envoyer du trafic depuis un OpenTelemetry Collector](traffic/send-traffic.md) : laisser API Foundry observer un
+  environnement de test.

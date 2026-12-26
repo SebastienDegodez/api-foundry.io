@@ -8,6 +8,8 @@ sidebar_position: 2
 
 Arrêtez un contrat qui a des erreurs avant son merge, et montrez les constats dans la revue de code.
 
+![Auditer un contrat dans un terminal : deux erreurs, un avertissement, code de sortie 2](../../../../../../static/img/fr/audit-a-contract.gif)
+
 ## Prérequis
 
 - Le binaire `foundry` dans le `PATH`. Pour le construire : `dotnet publish src/Foundry.Cli -c Release -r linux-x64`.

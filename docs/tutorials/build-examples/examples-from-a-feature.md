@@ -6,13 +6,16 @@ sidebar_position: 1
 
 # Examples from a feature
 
-In [Getting started](../getting-started.md), the audit told you that Claims API has no example. In this tutorial, you turn
-the Gherkin scenarios of the claims team into five of them. At the end, you hold a ZIP that Microcks can import.
-No AI is involved.
+Turn the Gherkin scenarios your team already writes into examples for Microcks.
+
+The [Quickstart](../quickstart.md) showed that Claims API has no example. You give it five, from the feature of the claims
+team, without AI. You leave with a ZIP that Microcks can import.
+
+![Generate five examples from a feature, accept them, check them and approve](../../../static/img/en/examples-from-a-feature.gif)
 
 > **Before you start**
 >
-> - The sample runs: [Getting started](../getting-started.md), step 1.
+> - The sample runs: [Quickstart](../quickstart.md), step 1.
 
 ## 1. Look at what you start from
 
@@ -72,12 +75,14 @@ match the contract, no secret is inside.
 
 Click **Approve**, then **Download ZIP**. The sample simulates no Git forge, so there is no pull request to open here.
 
-🎉 You turned a feature the team already had into examples Microcks can serve.
-
 ## Next steps
 
-- [Examples with AI](examples-with-ai.md), the next tutorial.
-- [Generate examples in a pipeline](../../guides/automation/generate-in-a-pipeline.md), without the web page.
-- [Where a value comes from](../../explanations/where-a-value-comes-from.md), to understand what you read in the review.
-- To replay this tutorial with a script that checks each step:
-  `bash samples/docker-compose/walkthroughs/2-build-examples/1-without-ai/play.sh`.
+- [Examples with AI](examples-with-ai.md): fill the value nothing else knows.
+- [Generate examples in a pipeline](../../guides/automation/generate-in-a-pipeline.md): do it from CI, without the page.
+- [Where a value comes from](../../explanations/where-a-value-comes-from.md): understand what you read in the review.
+
+To replay this tutorial with a script that checks each step, run:
+
+```sh
+bash samples/docker-compose/walkthroughs/2-build-examples/1-without-ai/play.sh
+```

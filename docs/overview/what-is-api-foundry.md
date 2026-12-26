@@ -1,16 +1,15 @@
 ---
 title: "What is API Foundry?"
-description: "The problem API Foundry solves, what it does for each role, and its place beside Microcks."
+description: "What API Foundry produces, how it works, and what each role gets from it."
 sidebar_position: 1
 ---
 
 # What is API Foundry?
 
-Microcks turns the examples of an API into mocks and tests. Somebody still has to write those examples. By hand it is
-slow, rarely complete, and out of date as soon as the contract or the service changes.
+API Foundry makes the contracts and the examples of your APIs from what you already have, and waits for your review.
 
-API Foundry **makes them for you** from what you already have, tells you where each value comes from, and waits for
-your decision.
+Microcks turns examples into mocks and tests. Writing those examples by hand is slow, and they go out of date as soon as
+the contract or the service changes. API Foundry writes them for you, and tells you where each value comes from.
 
 ![The overview of a team: what waits for a decision, the contracts, and the gaps between contracts and traffic](../../static/img/en/start-overview.png)
 
@@ -25,32 +24,33 @@ flowchart LR
   R -->|pull request or ZIP| M[(Microcks<br/>mocks and tests)]
 ```
 
-## Who is it for?
+## Capabilities
 
-**API owners**
+| Capability | You get |
+| --- | --- |
+| **Contracts from traffic** | The OpenAPI document of a service nobody documented |
+| **Contract vs traffic** | The gaps between a contract and its service, and a minimal update |
+| **Workflows** | The Arazzo document of a journey found in the calls |
+| **Examples** | Requests and responses for Microcks, from contracts, scenarios and traffic |
+| **Audit** | Explained findings on a contract, and a correction |
+| **Portal** | A page per API, for developers and for agents |
+| **Clients** | Typed code for an API, generated from its contract |
 
-- Get the contract of a service nobody documented, from its traffic.
-- See where a contract and the real service disagree, and settle who is right.
-- Audit contracts with explained rules, and get a minimal correction.
+## Who uses it
 
-**Developers**
-
-- Start against realistic mocks, without writing an example.
-- Keep examples up to date from the pipeline, with `foundry generate`.
-
-**Testers and business analysts**
-
-- Turn the Gherkin scenarios you already write into examples of the API.
-- Cover limits, error cases and states with named test techniques.
-- Put your own business values in a dictionary.
+| Role | What changes |
+| --- | --- |
+| **API owners** | See where a contract and the real service disagree, and settle who is right |
+| **Developers** | Start against a realistic mock, without writing an example |
+| **Testers and analysts** | Turn existing Gherkin scenarios into examples, with their own business values |
 
 ## What it is not
 
-- **Not a replacement for Microcks.** API Foundry prepares the data, Microcks serves the mocks and tests the services.
-- **Not an AI that writes your contracts.** Versioned algorithms make the proposals. AI is optional and off by default.
+- **Not a replacement for Microcks.** API Foundry prepares the data. Microcks serves the mocks and tests the services.
+- **Not an AI that writes your contracts.** Versioned algorithms make the proposals. AI is optional, and off by default.
 - **Not a production tool.** It observes test environments only.
 
 ## Next steps
 
-- [Main concepts](main-concepts.md)
-- [Getting started](../tutorials/getting-started.md): run it on your laptop
+- [Quickstart](../tutorials/quickstart.md): run it on your laptop.
+- [Main concepts](main-concepts.md): learn the words the other pages use.

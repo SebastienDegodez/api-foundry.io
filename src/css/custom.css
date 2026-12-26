@@ -22,3 +22,55 @@
   border: 1px solid var(--ifm-color-emphasis-300);
   border-radius: 0.5rem;
 }
+
+/* The first paragraph of a page says in one sentence what it is for. */
+.markdown > h1 + p,
+.markdown > header + p {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 1.2rem;
+  line-height: 1.55;
+}
+
+/* Lists of links with a description (plugins/cards). */
+.markdown ul.cards {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  list-style: none;
+  padding: 0;
+}
+
+.markdown ul.cards > li {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 0.5rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.95rem;
+  margin: 0;
+  padding: 1rem 1.25rem;
+  position: relative;
+}
+
+.markdown ul.cards > li:hover,
+.markdown ul.cards > li:focus-within {
+  border-color: var(--ifm-color-primary);
+}
+
+.markdown ul.cards > li > a:first-child {
+  color: var(--ifm-font-color-base);
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+/* The whole card is clickable, and stays one link for a screen reader. */
+.markdown ul.cards > li > a:first-child::after {
+  content: '';
+  inset: 0;
+  position: absolute;
+}
+
+/* A code block that holds a sentence, such as a prompt, wraps. */
+.markdown .language-text code {
+  white-space: pre-wrap;
+}

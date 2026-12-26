@@ -6,7 +6,7 @@ sidebar_position: 5
 
 # Références
 
-Les faits exacts, à consulter pendant que vous travaillez.
+Cherchez une commande, un fichier ou une règle pendant que vous travaillez.
 
 - [Ligne de commande](cli.md) : commandes, réglages et codes de sortie
 - [Dossier d'équipe `.foundry/`](team-folder.md) : fichiers et clés

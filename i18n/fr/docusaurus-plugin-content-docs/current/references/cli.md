@@ -6,8 +6,9 @@ sidebar_position: 1
 
 # Ligne de commande
 
-`foundry <command> --help` affiche toutes les options. Cette page donne les commandes, ce qu'elles partagent et leurs
-codes de sortie.
+Trouvez chaque commande de `foundry`, les réglages qu'elles partagent et leurs codes de sortie.
+
+`foundry <command> --help` affiche toutes les options.
 
 ## Commandes qui tournent seules
 
@@ -17,8 +18,9 @@ Elles lisent des fichiers, ou une API importée dans Microcks, et n'ont pas beso
 | --- | --- |
 | `foundry generate` | Génère les exemples d'un contrat et les contrôle |
 | `foundry audit` | Audite un contrat avec le jeu de règles intégré, et écrit un rapport SARIF 2.1.0 avec `--sarif` |
+| `foundry client generate --contract` | Génère le client typé d'un contrat, depuis un fichier ou une adresse `https` |
 
-`--contract` prend un chemin de fichier, ou `microcks:<nom de l'API>:<version>`.
+Pour `generate` et `audit`, `--contract` prend un chemin de fichier, ou `microcks:<nom de l'API>:<version>`.
 
 ## Commandes qui appellent un serveur
 
@@ -32,7 +34,7 @@ Elles lisent des fichiers, ou une API importée dans Microcks, et n'ont pas beso
 | `foundry correction` | Prévisualise la version corrigée d'un contrat audité ; `--open` ouvre sa pull request |
 | `foundry apis` | Liste les API du catalogue |
 | `foundry call` | Appelle une opération sur sa simulation, ou sur son environnement de test avec `--target recette` |
-| `foundry client generate` | Génère le client .NET typé d'une API |
+| `foundry client generate` | Génère le client typé d'une API du catalogue, dirigé vers son mock |
 | `foundry migrate` | Liste les lignes de votre code touchées par un changement cassant ; `--apply` écrit les corrections |
 
 | Réglage | Option | Variable |
@@ -51,6 +53,15 @@ Elles lisent des fichiers, ou une API importée dans Microcks, et n'ont pas beso
 | `--out` | `files`, ou `zip` pour une seule archive | `files` |
 | `--merge-into` | Le fichier d'exemples auquel ajouter les nouveaux ; pas avec `--out zip` | aucun |
 | `--report-json` | Où écrire le rapport destiné à une machine ; `--report-schema` affiche son schéma | aucun |
+
+## Options de `foundry client generate`
+
+| Option | Sens | Défaut |
+| --- | --- | --- |
+| `--lang` | `csharp`, `python` ou `java` | obligatoire |
+| `--contract` | Un contrat en fichier ou à une adresse `https`, lu sans serveur | le contrat du catalogue |
+| `--ops` | Les opérations à générer, par `operationId`, séparées par des virgules | celles du verrou, sinon toutes |
+| `--update` | Fait passer le client au contrat en vigueur ; pas avec `--contract` | la version du verrou |
 
 ## Codes de sortie
 
@@ -78,4 +89,5 @@ Aucun code ne dit jamais si une implémentation respecte son contrat : la tester
 
 - [Générer des exemples dans une pipeline](../guides/automation/generate-in-a-pipeline.md)
 - [Auditer un contrat dans une pipeline](../guides/automation/audit-a-contract.md)
+- [Générer un client depuis un contrat](../guides/automation/generate-a-client-from-a-contract.md)
 - [Pourquoi une personne décide toujours](../explanations/why-a-person-decides.md)

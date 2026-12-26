@@ -6,14 +6,16 @@ sidebar_position: 2
 
 # Examples with AI
 
-A contract asks for a price and says almost nothing about it. In this tutorial, you generate the same example twice:
-without AI, then with AI. You see what changes, and why a person still reads the result.
+Let the AI fill the one value nothing else knows, and keep the last word.
 
-The AI of the sample is simulated by Microcks: no account, no key, and the same answer each time.
+A contract asks for a price and says almost nothing about it. You generate the same example without AI, then with AI, and
+compare. The AI of the sample is simulated by Microcks: no account, no key, the same answer each time.
+
+![The same contract without AI, then with AI: the price goes from 0.50 to 12.50](../../../static/img/en/examples-with-ai.gif)
 
 > **Before you start**
 >
-> - The sample runs: [Getting started](../getting-started.md), step 1.
+> - The sample runs: [Quickstart](../quickstart.md), step 1.
 
 ## 1. Find the gap
 
@@ -71,12 +73,14 @@ You have three choices:
 Click **Accept**. From here, the example follows the same path as in
 [Examples from a feature](examples-from-a-feature.md): a preview, then a ZIP.
 
-🎉 The AI filled the one gap nothing else could, and you had the last word.
-
 ## Next steps
 
-- [Read an API and try it](../document-your-apis/read-and-try.md), the next tutorial.
-- [Where a value comes from](../../explanations/where-a-value-comes-from.md), to understand why the AI comes last.
-- [Use your team's own values](../../guides/team/use-team-values.md), to need the AI less often.
-- To replay this tutorial with a script that checks each step:
-  `bash samples/docker-compose/walkthroughs/2-build-examples/2-with-ai/play.sh`.
+- [Read an API and try it](../document-your-apis/read-and-try.md): see the examples from the side of a developer.
+- [Where a value comes from](../../explanations/where-a-value-comes-from.md): understand why the AI comes last.
+- [Use your team's own values](../../guides/team/use-team-values.md): need the AI less often.
+
+To replay this tutorial with a script that checks each step, run:
+
+```sh
+bash samples/docker-compose/walkthroughs/2-build-examples/2-with-ai/play.sh
+```

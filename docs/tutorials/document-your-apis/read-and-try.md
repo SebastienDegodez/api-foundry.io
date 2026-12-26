@@ -6,12 +6,16 @@ sidebar_position: 1
 
 # Read an API and try it
 
-You are a developer. You need the API Underwriting cases, and you have never seen it. In this tutorial, you find it in
-the portal, understand one of its operations, and call it without writing a line of code.
+Find an API in the portal, understand it, and get a first answer without writing code.
+
+You are a developer. You need the API Underwriting cases, and you have never seen it. The portal gives you one page with
+its operations, its reviewed examples and its mock.
+
+![Find an API, read an operation, try it on the mock and copy its context](../../../static/img/en/read-and-try.gif)
 
 > **Before you start**
 >
-> - The sample runs: [Getting started](../getting-started.md), step 1.
+> - The sample runs: [Quickstart](../quickstart.md), step 1.
 
 ## 1. Find the API
 
@@ -56,12 +60,13 @@ and the address of its mock, in Markdown: what an AI agent needs to write a corr
 Go back to the catalogue and open **Index for AI agents (llms.txt)**. It lists every API, for an agent that looks for one
 by itself.
 
-🎉 You went from an unknown API to a first answer, without a meeting and without code.
-
 ## Next steps
 
-- [Generate the client of an API](generate-a-client.md), the next tutorial.
-- [Examples from a feature](../build-examples/examples-from-a-feature.md), to see how a team makes the examples you just
-  read. Those of this API come with the sample.
-- To replay this tutorial with a script that checks each step:
-  `bash samples/docker-compose/walkthroughs/3-document-your-apis/1-read-and-try/play.sh`.
+- [Generate the client of an API](generate-a-client.md): get typed code for this API.
+- [Examples from a feature](../build-examples/examples-from-a-feature.md): see how a team makes the examples you just read.
+
+To replay this tutorial with a script that checks each step, run:
+
+```sh
+bash samples/docker-compose/walkthroughs/3-document-your-apis/1-read-and-try/play.sh
+```

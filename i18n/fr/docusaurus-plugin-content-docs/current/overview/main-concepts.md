@@ -6,7 +6,7 @@ sidebar_position: 2
 
 # Les notions principales
 
-Quelques mots reviennent à chaque page. Les voici, dans l'ordre où vous les rencontrez.
+Apprenez les huit mots qui reviennent à chaque page, dans l'ordre où vous les rencontrez.
 
 ## Contrat
 
@@ -27,7 +27,7 @@ décision** : accepter, corriger ou rejeter. La proposition part ensuite en pull
 ## Origine
 
 Chaque valeur dit d'où elle vient : le contrat, un scénario Gherkin, un dictionnaire de l'équipe, le trafic, un
-générateur. Sur l'image ci-dessus, ce sont les étiquettes de la colonne **Origine des valeurs** (« Value origins »).
+générateur. Sur l'image ci-dessus, ce sont les étiquettes de la colonne **Origine des valeurs**.
 [D'où vient une valeur](../explanations/where-a-value-comes-from.md) explique leur ordre.
 
 ## Espace d'équipe
@@ -52,4 +52,5 @@ Arazzo.
 
 ## Et ensuite
 
-- [Premiers pas](../tutorials/getting-started.md)
+- [Démarrage rapide](../tutorials/quickstart.md) : voir ces mots à l'écran.
+- [D'où vient une valeur](../explanations/where-a-value-comes-from.md) : comprendre l'ordre des origines.

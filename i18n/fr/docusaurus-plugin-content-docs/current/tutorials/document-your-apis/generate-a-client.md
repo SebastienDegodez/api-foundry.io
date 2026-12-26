@@ -6,8 +6,11 @@ sidebar_position: 2
 
 # Générer le client d'une API
 
-Vous avez lu l'API et vous l'avez essayée. Dans ce tutoriel, vous générez son client .NET : du code typé qui appelle
-d'abord le mock, pour commencer avant que la vraie API soit prête.
+Copiez une commande depuis la page d'une API, et obtenez son client .NET typé.
+
+Le client appelle d'abord le mock : vous pouvez commencer avant que la vraie API soit prête.
+
+![Copier la commande depuis l'onglet SDK, la lancer, et lister le code généré](../../../../../../static/img/fr/generate-a-client.gif)
 
 > **Avant de commencer**
 >
@@ -54,10 +57,8 @@ Ouvrez `samples/docker-compose/out/src/Generated/UnderwritingCases`. Ce dossier 
 Relancez le script : le même contrat donne le même code. Quand le contrat change, vous générez à nouveau et vous lisez la
 différence dans une pull request.
 
-🎉 Vous tenez un client pour une API que vous ne connaissiez pas il y a deux tutoriels.
-
 ## Et ensuite
 
-- Ne générez que ce que vous appelez : ajoutez `--ops createUnderwritingCase` à la commande.
-- [Ligne de commande](../../references/cli.md), pour l'adresse du serveur et votre jeton.
-- Seul .NET est généré pour l'instant.
+- [Générer un client depuis un contrat](../../guides/automation/generate-a-client-from-a-contract.md) : le faire depuis un
+  fichier ou une adresse, sans serveur.
+- [Ligne de commande](../../references/cli.md) : régler l'adresse du serveur et votre jeton.

@@ -6,8 +6,12 @@ sidebar_position: 2
 
 # Compléter un contrat existant
 
-Dans ce tutoriel, le service de soin des plantes a un contrat, mais il a évolué sans lui. Vous comparez les deux, vous
-décidez qui a raison, et vous téléchargez le contrat à jour.
+Remettez un contrat à jour avec son service, une décision à la fois.
+
+Cette fois, le service de soin des plantes a un contrat, mais il a évolué sans lui. Vous comparez les deux, vous dites qui
+a raison pour chaque écart, et vous téléchargez le contrat à jour.
+
+![Trancher deux écarts entre un contrat et son trafic, puis lire la seule ligne qui change](../../../../../../static/img/fr/complete-a-contract.gif)
 
 > **Avant de commencer**
 >
@@ -37,7 +41,7 @@ Vous voyez cinq écarts, de deux sortes :
 | Le champ `moisture` n'est pas déclaré, sur deux opérations | Signal |
 | La réponse 404 n'est pas déclarée | Signal |
 | `status` contient `flowering`, hors de l'énumération | À décider |
-| `species` est nul pour la fougère | À décider |
+| `species` est nul pour une plante | À décider |
 
 ![Contrat vs trafic : cinq écarts, dont deux cassants pour les clients](../../../../../../static/img/fr/complete-gaps.png)
 
@@ -77,10 +81,10 @@ connaissent pas, et suggère une nouvelle version du contrat.
 Tous les contrôles ont réussi. L'exemple ne simule aucune forge Git : cliquez donc sur **Télécharger le contrat
 corrigé**.
 
-🎉 Le contrat est à jour. Seul l'écart que vous avez tranché en faveur du service l'a changé.
+Seul l'écart que vous avez tranché en faveur du service a changé le contrat.
 
 ## Et ensuite
 
-- [Découvrir des workflows Arazzo](arazzo-workflows.md), le tutoriel suivant.
-- [Quand le contrat et le trafic divergent](../../explanations/contract-and-traffic.md), pour comprendre pourquoi API
-  Foundry vous demande au lieu de choisir.
+- [Découvrir des workflows Arazzo](arazzo-workflows.md) : trouver un parcours métier dans le trafic.
+- [Quand le contrat et le trafic divergent](../../explanations/contract-and-traffic.md) : comprendre pourquoi API Foundry vous
+  demande au lieu de choisir.
