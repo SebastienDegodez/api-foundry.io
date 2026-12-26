@@ -6,9 +6,8 @@ sidebar_position: 1
 
 # Overview
 
-Five minutes to know what API Foundry does and to learn its vocabulary.
+Know what API Foundry does, and learn its vocabulary, in five minutes.
 
-- [What is API Foundry?](what-is-api-foundry.md): the problem it solves, and what each role gets from it.
+- [What is API Foundry?](what-is-api-foundry.md): what it produces, how it works, and what each role gets from it.
 - [Main concepts](main-concepts.md): contract, example, proposal, team space, origin, gap.
-
-Ready to try? Go to [Getting started](../tutorials/getting-started.md).
+- [Quickstart](../tutorials/quickstart.md): run it on your laptop.

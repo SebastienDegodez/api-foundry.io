@@ -6,14 +6,16 @@ sidebar_position: 2
 
 # Des exemples avec l'IA
 
-Un contrat demande un prix et n'en dit presque rien. Dans ce tutoriel, vous générez deux fois le même exemple : sans IA,
-puis avec IA. Vous voyez ce qui change, et pourquoi une personne relit toujours le résultat.
+Laissez l'IA remplir la seule valeur que rien d'autre ne connaît, et gardez le dernier mot.
 
-L'IA de l'exemple est simulée par Microcks : pas de compte, pas de clé, et toujours la même réponse.
+Un contrat demande un prix et n'en dit presque rien. Vous générez le même exemple sans IA, puis avec IA, et vous comparez.
+L'IA de l'exemple est simulée par Microcks : pas de compte, pas de clé, toujours la même réponse.
+
+![Le même contrat sans IA, puis avec IA : le prix passe de 0.50 à 12.50](../../../../../../static/img/fr/examples-with-ai.gif)
 
 > **Avant de commencer**
 >
-> - L'exemple tourne : [Premiers pas](../getting-started.md), étape 1.
+> - L'exemple tourne : [Démarrage rapide](../quickstart.md), étape 1.
 
 ## 1. Trouver le trou
 
@@ -71,12 +73,14 @@ Vous avez trois choix :
 Cliquez sur **Accepter**. À partir d'ici, l'exemple suit le même chemin que dans
 [Des exemples depuis une feature](examples-from-a-feature.md) : un aperçu, puis un ZIP.
 
-🎉 L'IA a rempli le seul trou que rien d'autre ne pouvait remplir, et vous avez eu le dernier mot.
-
 ## Et ensuite
 
-- [Lire une API et l'essayer](../document-your-apis/read-and-try.md), le tutoriel suivant.
-- [D'où vient une valeur](../../explanations/where-a-value-comes-from.md), pour comprendre pourquoi l'IA passe en dernier.
-- [Utiliser les valeurs de votre équipe](../../guides/team/use-team-values.md), pour avoir moins souvent besoin de l'IA.
-- Pour rejouer ce tutoriel avec un script qui vérifie chaque étape :
-  `GUIDE_LANG=fr bash samples/docker-compose/walkthroughs/2-build-examples/2-with-ai/play.sh`.
+- [Lire une API et l'essayer](../document-your-apis/read-and-try.md) : voir les exemples du côté d'un développeur.
+- [D'où vient une valeur](../../explanations/where-a-value-comes-from.md) : comprendre pourquoi l'IA passe en dernier.
+- [Utiliser les valeurs de votre équipe](../../guides/team/use-team-values.md) : avoir moins souvent besoin de l'IA.
+
+Pour rejouer ce tutoriel avec un script qui vérifie chaque étape, lancez :
+
+```sh
+GUIDE_LANG=fr bash samples/docker-compose/walkthroughs/2-build-examples/2-with-ai/play.sh
+```

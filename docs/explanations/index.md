@@ -6,8 +6,9 @@ sidebar_position: 4
 
 # Explanations
 
-Nothing to type here. These pages say why API Foundry works the way it does.
+Understand why API Foundry works the way it does.
 
-- [Where a value comes from](where-a-value-comes-from.md)
-- [When the contract and the traffic disagree](contract-and-traffic.md)
-- [Why a person always decides](why-a-person-decides.md)
+- [Where a value comes from](where-a-value-comes-from.md): how the sources of a value are ranked, and what the score says.
+- [When the contract and the traffic disagree](contract-and-traffic.md): why API Foundry shows a gap and never picks the
+  winner.
+- [Why a person always decides](why-a-person-decides.md): what a team can automate, and what stays reviewed.

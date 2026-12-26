@@ -6,12 +6,16 @@ sidebar_position: 1
 
 # Lire une API et l'essayer
 
-Vous développez une application. Il vous faut l'API Underwriting cases, et vous ne l'avez jamais vue. Dans ce tutoriel,
-vous la trouvez dans le portail, vous comprenez une de ses opérations, et vous l'appelez sans écrire une ligne de code.
+Trouvez une API dans le portail, comprenez-la, et obtenez une première réponse sans écrire de code.
+
+Vous développez une application. Il vous faut l'API Underwriting cases, et vous ne l'avez jamais vue. Le portail vous donne
+une page avec ses opérations, ses exemples relus et son mock.
+
+![Trouver une API, lire une opération, l'essayer sur le mock et copier son contexte](../../../../../../static/img/fr/read-and-try.gif)
 
 > **Avant de commencer**
 >
-> - L'exemple tourne : [Premiers pas](../getting-started.md), étape 1.
+> - L'exemple tourne : [Démarrage rapide](../quickstart.md), étape 1.
 
 ## 1. Trouver l'API
 
@@ -57,12 +61,14 @@ règles, ses exemples et l'adresse de son mock, en Markdown : ce qu'il faut à u
 Revenez au catalogue et ouvrez **Index pour les agents IA (llms.txt)**. Il liste toutes les API, pour un agent qui en
 cherche une par lui-même.
 
-🎉 Vous êtes passé d'une API inconnue à une première réponse, sans réunion et sans code.
-
 ## Et ensuite
 
-- [Générer le client d'une API](generate-a-client.md), le tutoriel suivant.
-- [Des exemples depuis une feature](../build-examples/examples-from-a-feature.md), pour voir comment une équipe fabrique
-  les exemples que vous venez de lire. Ceux de cette API sont fournis avec l'exemple.
-- Pour rejouer ce tutoriel avec un script qui vérifie chaque étape :
-  `GUIDE_LANG=fr bash samples/docker-compose/walkthroughs/3-document-your-apis/1-read-and-try/play.sh`.
+- [Générer le client d'une API](generate-a-client.md) : obtenir du code typé pour cette API.
+- [Des exemples depuis une feature](../build-examples/examples-from-a-feature.md) : voir comment une équipe fabrique les
+  exemples que vous venez de lire.
+
+Pour rejouer ce tutoriel avec un script qui vérifie chaque étape, lancez :
+
+```sh
+GUIDE_LANG=fr bash samples/docker-compose/walkthroughs/3-document-your-apis/1-read-and-try/play.sh
+```

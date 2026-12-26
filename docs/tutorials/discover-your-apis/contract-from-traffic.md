@@ -6,12 +6,16 @@ sidebar_position: 1
 
 # A contract from the traffic
 
-In this tutorial, you run a small plant-care service that nobody ever documented. API Foundry watches its traffic, and
-you leave with its OpenAPI contract.
+Get the OpenAPI contract of a service nobody documented, from its OpenTelemetry traffic.
+
+The sample runs a small plant-care service without a contract. API Foundry reads its traces, proposes the paths, then
+writes the contract. It keeps the structure of the calls, never their values.
+
+![Confirm three paths, preview the contract of greenhouse-lab, accept it](../../../static/img/en/contract-from-traffic.gif)
 
 > **Before you start**
 >
-> - The sample runs: [Getting started](../getting-started.md).
+> - The sample runs: [Quickstart](../quickstart.md).
 
 ## 1. Start the service and its traffic
 
@@ -64,9 +68,9 @@ Open **Overview**, then **Proposed contracts**. The contract of `greenhouse-lab`
 
 ![The overview: the contract of greenhouse-lab waits for a decision](../../../static/img/en/traffic-proposed-contract.png)
 
-🎉 The service nobody documented has a contract its team agreed on.
-
 ## Next steps
 
-- [Complete an existing contract](complete-a-contract.md): the same service, this time with a contract that lags behind.
-- [Send traffic from an OpenTelemetry Collector](../../guides/traffic/send-traffic.md), to do this with your own services.
+- [Complete an existing contract](complete-a-contract.md): run the same service with a contract that lags behind.
+- [Send traffic from an OpenTelemetry Collector](../../guides/traffic/send-traffic.md): do this with your own services.
+- [When the contract and the traffic disagree](../../explanations/contract-and-traffic.md): understand what traffic can
+  prove.

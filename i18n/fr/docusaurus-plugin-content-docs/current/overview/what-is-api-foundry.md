@@ -1,18 +1,17 @@
 ---
 title: "Qu'est-ce qu'API Foundry ?"
-description: "Le problème que résout API Foundry, ce qu'il fait pour chaque rôle et sa place à côté de Microcks."
+description: "Ce que produit API Foundry, comment il marche, et ce que chaque rôle y gagne."
 sidebar_position: 1
 ---
 
 # Qu'est-ce qu'API Foundry ?
 
-Microcks transforme les exemples d'une API en simulations et en tests. Encore faut-il écrire ces exemples. À la main,
-c'est long, rarement complet, et périmé dès que le contrat ou le service change.
+API Foundry fabrique les contrats et les exemples de vos API à partir de ce que vous avez déjà, et attend votre revue.
 
-API Foundry **les fabrique pour vous** à partir de ce que vous avez déjà, vous dit d'où vient chaque valeur, et attend
-votre décision.
+Microcks transforme des exemples en mocks et en tests. Les écrire à la main est long, et ils sont périmés dès que le
+contrat ou le service change. API Foundry les écrit pour vous, et vous dit d'où vient chaque valeur.
 
-![La vue d'ensemble d'une équipe : ce qui attend une décision, les contrats, et les écarts entre contrats et trafic](../../../../../static/img/en/start-overview.png)
+![La vue d'ensemble d'une équipe : ce qui attend une décision, les contrats, et les écarts entre contrats et trafic](../../../../../static/img/fr/start-overview.png)
 
 ## Comment ça marche
 
@@ -25,34 +24,34 @@ flowchart LR
   R -->|pull request ou ZIP| M[(Microcks<br/>simule et teste)]
 ```
 
-## Pour qui ?
+## Ce qu'il sait faire
 
-**Les responsables d'API**
+| Capacité | Vous obtenez |
+| --- | --- |
+| **Contrats depuis le trafic** | Le document OpenAPI d'un service que personne n'a documenté |
+| **Contrat vs trafic** | Les écarts entre un contrat et son service, et une mise à jour minimale |
+| **Workflows** | Le document Arazzo d'un parcours trouvé dans les appels |
+| **Exemples** | Des requêtes et des réponses pour Microcks, depuis les contrats, les scénarios et le trafic |
+| **Audit** | Des constats expliqués sur un contrat, et une correction |
+| **Portail** | Une page par API, pour les développeurs et pour les agents |
+| **Clients** | Du code typé pour appeler une API, généré depuis son contrat |
 
-- Obtenir le contrat d'un service que personne n'a documenté, à partir de son trafic.
-- Voir où un contrat et le vrai service divergent, et trancher qui a raison.
-- Auditer les contrats avec des règles expliquées, et recevoir une correction minimale.
+## Qui s'en sert
 
-**Les développeurs**
-
-- Commencer avec des simulations réalistes, sans écrire un exemple.
-- Garder les exemples à jour depuis la pipeline, avec `foundry generate`.
-
-**Les testeurs et les analystes métier**
-
-- Transformer les scénarios Gherkin que vous écrivez déjà en exemples de l'API.
-- Couvrir les limites, les cas d'erreur et les états avec des techniques de test nommées.
-- Mettre vos propres valeurs métier dans un dictionnaire.
+| Rôle | Ce qui change |
+| --- | --- |
+| **Responsables d'API** | Voir où un contrat et le vrai service divergent, et trancher qui a raison |
+| **Développeurs** | Commencer avec un mock réaliste, sans écrire un exemple |
+| **Testeurs et analystes** | Transformer des scénarios Gherkin existants en exemples, avec leurs propres valeurs métier |
 
 ## Ce que ce n'est pas
 
-- **Pas un remplaçant de Microcks.** API Foundry prépare les données, Microcks sert les simulations et teste les
-  services.
+- **Pas un remplaçant de Microcks.** API Foundry prépare les données. Microcks sert les mocks et teste les services.
 - **Pas une IA qui écrit vos contrats.** Des algorithmes versionnés font les propositions. L'IA est facultative, et
   désactivée par défaut.
 - **Pas un outil de production.** Il n'observe que des environnements de test.
 
 ## Et ensuite
 
-- [Les notions principales](main-concepts.md)
-- [Premiers pas](../tutorials/getting-started.md) : le lancer sur votre poste
+- [Démarrage rapide](../tutorials/quickstart.md) : le lancer sur votre poste.
+- [Les notions principales](main-concepts.md) : apprendre les mots des autres pages.

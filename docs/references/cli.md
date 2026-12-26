@@ -6,7 +6,9 @@ sidebar_position: 1
 
 # Command line
 
-`foundry <command> --help` prints every option. This page gives the commands, what they share and their exit codes.
+Find every `foundry` command, the settings they share and their exit codes.
+
+`foundry <command> --help` prints every option.
 
 ## Commands that run alone
 
@@ -16,8 +18,9 @@ They read files, or an API imported in Microcks, and need no API Foundry server.
 | --- | --- |
 | `foundry generate` | Generates the examples of a contract and checks them |
 | `foundry audit` | Audits a contract with the built-in ruleset, and writes a SARIF 2.1.0 report with `--sarif` |
+| `foundry client generate --contract` | Generates the typed client of a contract, from a file or an `https` address |
 
-`--contract` takes a file path, or `microcks:<API name>:<version>`.
+For `generate` and `audit`, `--contract` takes a file path, or `microcks:<API name>:<version>`.
 
 ## Commands that call a server
 
@@ -31,7 +34,7 @@ They read files, or an API imported in Microcks, and need no API Foundry server.
 | `foundry correction` | Previews the corrected version of an audited contract; `--open` opens its pull request |
 | `foundry apis` | Lists the APIs of the catalogue |
 | `foundry call` | Calls an operation on its mock, or on its test environment with `--target recette` |
-| `foundry client generate` | Generates the typed .NET client of an API |
+| `foundry client generate` | Generates the typed client of an API of the catalogue, aimed at its mock |
 | `foundry migrate` | Lists the lines of your code a breaking change touches; `--apply` writes the fixes |
 
 | Setting | Option | Variable |
@@ -50,6 +53,15 @@ They read files, or an API imported in Microcks, and need no API Foundry server.
 | `--out` | `files`, or `zip` for one archive | `files` |
 | `--merge-into` | The examples file the new examples are added to; not with `--out zip` | none |
 | `--report-json` | Where to write the report for a machine; `--report-schema` prints its schema | none |
+
+## Options of `foundry client generate`
+
+| Option | Meaning | Default |
+| --- | --- | --- |
+| `--lang` | `csharp`, `python` or `java` | required |
+| `--contract` | A contract file or an `https` address, read without a server | the contract of the catalogue |
+| `--ops` | The operations to generate, by `operationId`, separated by commas | those of the lock, else all |
+| `--update` | Moves the client to the contract in force; not with `--contract` | the version of the lock |
 
 ## Exit codes
 
@@ -77,4 +89,5 @@ No code ever says whether an implementation conforms to its contract: testing it
 
 - [Generate examples in a pipeline](../guides/automation/generate-in-a-pipeline.md)
 - [Audit a contract in a pipeline](../guides/automation/audit-a-contract.md)
+- [Generate a client from a contract](../guides/automation/generate-a-client-from-a-contract.md)
 - [Why a person always decides](../explanations/why-a-person-decides.md)

@@ -1,35 +1,45 @@
 ---
 slug: /
 title: "API Foundry documentation"
-description: "Discover API Foundry, learn it on a sample, solve a task, understand its choices or look up a fact."
+description: "Give every API a contract you can trust and examples ready to mock, with a review before anything leaves."
 sidebar_position: 1
 ---
 
 # API Foundry documentation
 
-Welcome! API Foundry makes the example datasets of your APIs for [Microcks](https://microcks.io), from the contracts,
-Gherkin scenarios and non-production traffic you already have. You review every proposal before it leaves.
+Give every API a contract you can trust, examples ready to mock, and a page developers and agents can read.
 
-New here? Read [What is API Foundry?](overview/what-is-api-foundry.md), then follow
-[Getting started](tutorials/getting-started.md).
+API Foundry works from what you already have: your OpenAPI contracts, your Gherkin scenarios and the traffic of your test
+environments. It proposes, you review, and [Microcks](https://microcks.io) serves the result.
+
+## Start here
+
+- [Quickstart](tutorials/quickstart.md): run API Foundry on your laptop and audit a first contract.
+- [What is API Foundry?](overview/what-is-api-foundry.md): see what it produces, and for whom.
+
+## Set up with your agent
+
+Paste this prompt into your coding agent:
+
+```text
+Read https://sebastiendegodez.github.io/api-foundry.io/llms.txt, then help me with API Foundry. Ask me first what I want: discover an API from its traffic, build examples for Microcks, or generate the client of an API.
+```
+
+Every page has an **Agent** button that copies it as Markdown. You can also add `.md` to its address.
+
+## Follow a journey
+
+- [Discover your APIs](tutorials/discover-your-apis/contract-from-traffic.md): plug in OpenTelemetry, get a contract, find
+  your Arazzo workflows.
+- [Build your examples](tutorials/build-examples/examples-from-a-feature.md): turn scenarios into examples, with or without
+  AI.
+- [Document your APIs](tutorials/document-your-apis/read-and-try.md): read an API, try it on its mock, generate its client.
 
 ## Find your way
 
-The documentation follows [Diátaxis](https://diataxis.fr), like the one of Microcks: each section answers one need.
+The documentation follows [Diátaxis](https://diataxis.fr). Pick the section that matches what you need now:
 
-```mermaid
-flowchart LR
-  O[Overview<br/>discover] --> T[Tutorials<br/>learn by doing]
-  T --> G[How-to guides<br/>solve a task]
-  G --> R[References<br/>look up a fact]
-  R --> E[Explanations<br/>understand why]
-  E --> T
-```
-
-| You want to | Go to |
-| --- | --- |
-| Know what API Foundry is, and whether it is for you | [Overview](overview/index.md) |
-| Learn by doing, on a sample that runs on your laptop | [Tutorials](tutorials/index.md) |
-| Solve one task in your own project | [How-to guides](guides/index.md) |
-| Understand why API Foundry works this way | [Explanations](explanations/index.md) |
-| Look up an option, a file or a rule | [References](references/index.md) |
+- [Tutorials](tutorials/index.md): learn by doing, on a sample that runs on your laptop.
+- [How-to guides](guides/index.md): solve one task in your own project.
+- [Explanations](explanations/index.md): understand why API Foundry works this way.
+- [References](references/index.md): look up a command, a file or a rule.

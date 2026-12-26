@@ -1,24 +1,27 @@
 ---
 title: "How-to guides"
-description: "Recipes for your own project: automation, team settings and traffic."
+description: "Recipes for your own project: examples, audit, client code, team settings and traffic."
 sidebar_position: 3
 ---
 
 # How-to guides
 
-Each guide solves one task in your own project. They suppose that you know the basics: if not, start with
-[Getting started](../tutorials/getting-started.md).
+Solve one task in your own project.
+
+New to API Foundry? Start with the [Quickstart](../tutorials/quickstart.md).
 
 ## Automation
 
-- [Generate examples in a pipeline](automation/generate-in-a-pipeline.md)
-- [Audit a contract in a pipeline](automation/audit-a-contract.md)
+- [Generate examples in a pipeline](automation/generate-in-a-pipeline.md): keep the examples of an API up to date from CI.
+- [Audit a contract in a pipeline](automation/audit-a-contract.md): stop a contract with errors before it is merged.
+- [Generate a client from a contract](automation/generate-a-client-from-a-contract.md): write typed code from a file or an
+  address, without a server.
 
 ## Team settings
 
-- [Choose the audit rules of your team](team/choose-audit-rules.md)
-- [Use your team's own values](team/use-team-values.md)
+- [Choose the audit rules of your team](team/choose-audit-rules.md): change a level, or turn on the security rules.
+- [Use your team's own values](team/use-team-values.md): make the examples look like your domain.
 
 ## Traffic
 
-- [Send traffic from an OpenTelemetry Collector](traffic/send-traffic.md)
+- [Send traffic from an OpenTelemetry Collector](traffic/send-traffic.md): let API Foundry observe a test environment.

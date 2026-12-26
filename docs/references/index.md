@@ -6,7 +6,7 @@ sidebar_position: 5
 
 # References
 
-The exact facts, to look up while you work.
+Look up a command, a file or a rule while you work.
 
 - [Command line](cli.md): commands, settings and exit codes
 - [Team folder `.foundry/`](team-folder.md): files and keys

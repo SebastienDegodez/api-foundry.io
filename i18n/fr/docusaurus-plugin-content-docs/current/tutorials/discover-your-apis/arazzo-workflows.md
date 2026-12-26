@@ -6,13 +6,16 @@ sidebar_position: 3
 
 # Découvrir des workflows Arazzo
 
-Dans ce tutoriel, des conseillers en assurance étudient des entreprises : ils ouvrent un dossier, attendent, valident les
-données, attendent encore, puis décident. Personne n'a écrit ce parcours. Vous le trouvez dans le trafic, sous la forme
-d'un workflow Arazzo.
+Transformez les appels d'un parcours métier en workflow Arazzo.
+
+Des conseillers en assurance étudient des entreprises : ils ouvrent un dossier, valident ses données, puis décident.
+Personne n'a écrit ce parcours. API Foundry le trouve dans le trafic, étape par étape.
+
+![Construire un workflow de cinq étapes depuis le trafic, puis prévisualiser le fichier Arazzo](../../../../../../static/img/fr/arazzo-workflows.gif)
 
 > **Avant de commencer**
 >
-> - L'exemple tourne : [Premiers pas](../getting-started.md).
+> - L'exemple tourne : [Démarrage rapide](../quickstart.md).
 
 ## 1. Démarrer le service et ses conseillers
 
@@ -52,11 +55,10 @@ Remarquez que :
 - un conseiller qui a demandé plusieurs fois « est-ce prêt ? » donne une étape, pas plusieurs ;
 - `caseId`, renvoyé par la première étape, alimente toutes les suivantes.
 
-🎉 Vous avez la description d'un parcours qui n'existait que dans les habitudes des conseillers.
+Le trafic ne contient que des appels réussis. Les nouvelles tentatives quand un dossier n'est pas prêt et les chemins
+d'erreur restent à ajouter.
 
 ## Et ensuite
 
-- [Des exemples depuis une feature](../build-examples/examples-from-a-feature.md), pour donner leurs exemples à vos API.
-- Complétez le fichier à la main : les nouvelles tentatives quand un dossier n'est pas prêt et les chemins d'erreur ne
-  viennent pas du trafic, car seuls les appels réussis sont lus.
-- [Ligne de commande](../../references/cli.md), pour construire des workflows avec `foundry workflows`.
+- [Des exemples depuis une feature](../build-examples/examples-from-a-feature.md) : donner leurs exemples à vos API.
+- [Ligne de commande](../../references/cli.md) : construire des workflows avec `foundry workflows`.

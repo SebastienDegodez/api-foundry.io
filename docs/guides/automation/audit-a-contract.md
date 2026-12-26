@@ -8,6 +8,8 @@ sidebar_position: 2
 
 Stop a contract with errors before it is merged, and show the findings in the code review.
 
+![Audit a contract in a terminal: two errors, one warning, exit code 2](../../../static/img/en/audit-a-contract.gif)
+
 ## Prerequisites
 
 - The `foundry` binary in the `PATH`. To build it: `dotnet publish src/Foundry.Cli -c Release -r linux-x64`.

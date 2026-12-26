@@ -6,12 +6,16 @@ sidebar_position: 3
 
 # Discover Arazzo workflows
 
-In this tutorial, insurance advisors underwrite companies: they open a case, wait, validate the data, wait again, then
-decide. Nobody wrote that journey down. You find it in the traffic, as an Arazzo workflow.
+Turn the calls of a business journey into an Arazzo workflow.
+
+Insurance advisors underwrite companies: they open a case, validate its data, then decide. Nobody wrote that journey down.
+API Foundry finds it in the traffic, step by step.
+
+![Build a workflow of five steps from the traffic, then preview the Arazzo file](../../../static/img/en/arazzo-workflows.gif)
 
 > **Before you start**
 >
-> - The sample runs: [Getting started](../getting-started.md).
+> - The sample runs: [Quickstart](../quickstart.md).
 
 ## 1. Start the service and its advisors
 
@@ -50,11 +54,9 @@ Notice that:
 - an advisor who asked « is it ready? » several times gives one step, not several;
 - `caseId`, returned by the first step, feeds every later one.
 
-🎉 You now have a description of a journey that existed only in the advisors' habits.
+The traffic holds successful calls only. Retries while a case is not ready and error paths are yours to add.
 
 ## Next steps
 
-- [Examples from a feature](../build-examples/examples-from-a-feature.md), to give your APIs their examples.
-- Complete the file by hand: retries while a case is not ready and error paths do not come from the traffic, since only
-  successful calls are read.
-- [Command line](../../references/cli.md), to build workflows with `foundry workflows`.
+- [Examples from a feature](../build-examples/examples-from-a-feature.md): give your APIs their examples.
+- [Command line](../../references/cli.md): build workflows with `foundry workflows`.

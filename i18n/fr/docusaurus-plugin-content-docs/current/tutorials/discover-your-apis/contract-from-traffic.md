@@ -6,12 +6,16 @@ sidebar_position: 1
 
 # Un contrat depuis le trafic
 
-Dans ce tutoriel, vous lancez un petit service de soin des plantes que personne n'a jamais documenté. API Foundry observe
-son trafic, et vous repartez avec son contrat OpenAPI.
+Obtenez le contrat OpenAPI d'un service que personne n'a documenté, depuis son trafic OpenTelemetry.
+
+L'exemple lance un petit service de soin des plantes, sans contrat. API Foundry lit ses traces, propose les chemins, puis
+écrit le contrat. Il garde la structure des appels, jamais leurs valeurs.
+
+![Confirmer trois chemins, prévisualiser le contrat de greenhouse-lab, l'accepter](../../../../../../static/img/fr/contract-from-traffic.gif)
 
 > **Avant de commencer**
 >
-> - L'exemple tourne : [Premiers pas](../getting-started.md).
+> - L'exemple tourne : [Démarrage rapide](../quickstart.md).
 
 ## 1. Démarrer le service et son trafic
 
@@ -65,10 +69,10 @@ Ouvrez **Vue d'ensemble**, puis **Contrats proposés**. Le contrat de `greenhous
 
 ![La vue d'ensemble : le contrat de greenhouse-lab attend une décision](../../../../../../static/img/fr/traffic-proposed-contract.png)
 
-🎉 Le service que personne n'avait documenté a un contrat accepté par son équipe.
-
 ## Et ensuite
 
-- [Compléter un contrat existant](complete-a-contract.md) : le même service, cette fois avec un contrat en retard.
-- [Envoyer du trafic depuis un OpenTelemetry Collector](../../guides/traffic/send-traffic.md), pour le faire avec vos
-  propres services.
+- [Compléter un contrat existant](complete-a-contract.md) : lancer le même service avec un contrat en retard.
+- [Envoyer du trafic depuis un OpenTelemetry Collector](../../guides/traffic/send-traffic.md) : le faire avec vos propres
+  services.
+- [Quand le contrat et le trafic divergent](../../explanations/contract-and-traffic.md) : comprendre ce que le trafic peut
+  prouver.

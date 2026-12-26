@@ -6,13 +6,16 @@ sidebar_position: 1
 
 # Des exemples depuis une feature
 
-Dans [Premiers pas](../getting-started.md), l'audit vous a dit que Claims API n'a aucun exemple. Dans ce tutoriel, vous
-transformez les scénarios Gherkin de l'équipe des sinistres en cinq exemples. À la fin, vous tenez un ZIP que Microcks
-peut importer. Aucune IA n'intervient.
+Transformez les scénarios Gherkin que votre équipe écrit déjà en exemples pour Microcks.
+
+Le [Démarrage rapide](../quickstart.md) a montré que Claims API n'a aucun exemple. Vous lui en donnez cinq, depuis la
+feature de l'équipe des sinistres, sans IA. Vous repartez avec un ZIP que Microcks peut importer.
+
+![Générer cinq exemples depuis une feature, les accepter, les contrôler et approuver](../../../../../../static/img/fr/examples-from-a-feature.gif)
 
 > **Avant de commencer**
 >
-> - L'exemple tourne : [Premiers pas](../getting-started.md), étape 1.
+> - L'exemple tourne : [Démarrage rapide](../quickstart.md), étape 1.
 
 ## 1. Regarder d'où vous partez
 
@@ -74,12 +77,15 @@ les corps respectent le contrat, aucun secret ne s'y trouve.
 Cliquez sur **Approuver**, puis sur **Télécharger le ZIP**. L'exemple ne simule aucune forge Git : il n'y a donc pas de
 pull request à ouvrir ici.
 
-🎉 Vous avez transformé une feature que l'équipe avait déjà en exemples que Microcks peut servir.
-
 ## Et ensuite
 
-- [Des exemples avec l'IA](examples-with-ai.md), le tutoriel suivant.
-- [Générer des exemples dans une pipeline](../../guides/automation/generate-in-a-pipeline.md), sans la page web.
-- [D'où vient une valeur](../../explanations/where-a-value-comes-from.md), pour comprendre ce que vous lisez en revue.
-- Pour rejouer ce tutoriel avec un script qui vérifie chaque étape :
-  `GUIDE_LANG=fr bash samples/docker-compose/walkthroughs/2-build-examples/1-without-ai/play.sh`.
+- [Des exemples avec l'IA](examples-with-ai.md) : remplir la valeur que rien d'autre ne connaît.
+- [Générer des exemples dans une pipeline](../../guides/automation/generate-in-a-pipeline.md) : le faire depuis la CI, sans
+  la page.
+- [D'où vient une valeur](../../explanations/where-a-value-comes-from.md) : comprendre ce que vous lisez en revue.
+
+Pour rejouer ce tutoriel avec un script qui vérifie chaque étape, lancez :
+
+```sh
+GUIDE_LANG=fr bash samples/docker-compose/walkthroughs/2-build-examples/1-without-ai/play.sh
+```

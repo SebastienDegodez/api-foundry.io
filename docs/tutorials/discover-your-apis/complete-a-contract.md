@@ -6,8 +6,12 @@ sidebar_position: 2
 
 # Complete an existing contract
 
-In this tutorial, the plant-care service has a contract, but the service moved on without it. You compare the two,
-decide who is right, and download the updated contract.
+Bring a contract up to date with its service, one decision at a time.
+
+This time the plant-care service has a contract, but the service moved on without it. You compare the two, say who is
+right for each gap, and download the updated contract.
+
+![Settle two gaps between a contract and its traffic, then read the one line that changes](../../../static/img/en/complete-a-contract.gif)
 
 > **Before you start**
 >
@@ -37,7 +41,7 @@ You see five divergences, of two kinds:
 | The field `moisture` is not declared, on two operations | Signal |
 | The 404 response is not declared | Signal |
 | `status` holds `flowering`, outside the enumeration | To decide |
-| `species` is null for the fern | To decide |
+| `species` is null for one plant | To decide |
 
 ![Contract vs traffic: five divergences, two of them breaking for clients](../../../static/img/en/complete-gaps.png)
 
@@ -75,10 +79,10 @@ suggests a new version of the contract.
 
 Every check passed. The sample simulates no Git forge, so click **Download fixed contract**.
 
-🎉 The contract is up to date. Only the divergence you settled in favour of the service changed it.
+Only the divergence you settled in favour of the service changed the contract.
 
 ## Next steps
 
-- [Discover Arazzo workflows](arazzo-workflows.md), the next tutorial.
-- [When the contract and the traffic disagree](../../explanations/contract-and-traffic.md), to understand why API Foundry
-  asks you instead of choosing.
+- [Discover Arazzo workflows](arazzo-workflows.md): find a business journey in the traffic.
+- [When the contract and the traffic disagree](../../explanations/contract-and-traffic.md): understand why API Foundry asks
+  you instead of choosing.

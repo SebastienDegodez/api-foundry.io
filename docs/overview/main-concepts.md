@@ -6,7 +6,7 @@ sidebar_position: 2
 
 # Main concepts
 
-A few words come back on every page. Here they are, in the order you meet them.
+Learn the eight words that come back on every page, in the order you meet them.
 
 ## Contract
 
@@ -52,4 +52,5 @@ standard.
 
 ## Next steps
 
-- [Getting started](../tutorials/getting-started.md)
+- [Quickstart](../tutorials/quickstart.md): see these words on the screen.
+- [Where a value comes from](../explanations/where-a-value-comes-from.md): understand the order of the origins.

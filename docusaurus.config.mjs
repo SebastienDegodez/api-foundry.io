@@ -1,4 +1,5 @@
 import { themes } from 'prism-react-renderer'
+import cards from './plugins/cards/index.mjs'
 
 // The address of the site: GitHub Pages by default. Set both when the site moves to its own domain.
 const url = process.env.SITE_URL || 'https://sebastiendegodez.github.io'
@@ -20,7 +21,7 @@ export default {
   favicon: 'img/favicon.svg',
   url,
   baseUrl,
-  trailingSlash: false, // a page is /tutorials/getting-started, its Markdown /tutorials/getting-started.md
+  trailingSlash: false, // a page is /tutorials/quickstart, its Markdown /tutorials/quickstart.md
   organizationName: 'SebastienDegodez',
   projectName: 'api-foundry.io',
   onBrokenLinks: 'throw',
@@ -44,7 +45,7 @@ export default {
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
         blog: false,
-        docs: { routeBasePath: '/', sidebarPath: './sidebars.mjs', editUrl: `${site}/edit/main/`, editLocalizedFiles: true },
+        docs: { routeBasePath: '/', sidebarPath: './sidebars.mjs', editUrl: `${site}/edit/main/`, editLocalizedFiles: true, remarkPlugins: [cards] },
         theme: { customCss: './src/css/custom.css' },
       }),
     ],
@@ -60,7 +61,7 @@ export default {
     navbar: {
       logo: { alt: 'API Foundry', src: 'img/lockup-light.svg', srcDark: 'img/lockup-dark.svg' },
       items: [
-        { to: '/tutorials/getting-started', label: 'Getting started', position: 'left' },
+        { to: '/tutorials/quickstart', label: 'Quickstart', position: 'left' },
         { type: 'localeDropdown', position: 'right' },
         { href: product, label: 'GitHub', position: 'right' },
       ],
