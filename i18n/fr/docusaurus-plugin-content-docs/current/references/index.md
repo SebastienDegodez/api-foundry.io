@@ -13,3 +13,4 @@ Cherchez une commande, un fichier ou une règle pendant que vous travaillez.
 - [Règles d'audit](audit-rules.md) : règles, niveaux et le fichier qui les change
 - [Algorithmes et origines des valeurs](algorithms-and-origins.md) : ce qui fait une proposition, et le poids de chaque
   origine
+- [Points d'un contrat](contract-points.md) : chaque critère, ses points, sa preuve et sa vérification

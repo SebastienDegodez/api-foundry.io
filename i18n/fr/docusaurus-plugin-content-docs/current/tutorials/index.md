@@ -34,3 +34,5 @@ les parcours dans l'ordre, ou allez droit à celui qui ressemble à votre situat
 
 - [Trouver les risques de sécurité d'un contrat](check-your-contracts/find-security-risks.md) : lire un constat pour chaque
   catégorie de l'OWASP API Security Top 10, puis les corriger.
+- [Gagner les points d'un contrat](check-your-contracts/earn-contract-points.md) : faire passer un contrat de 56 % à 100 %
+  pour les agents qui l'appellent.

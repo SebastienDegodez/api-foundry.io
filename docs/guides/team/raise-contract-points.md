@@ -1,0 +1,70 @@
+---
+title: "Raise the points of your own API"
+description: "Find what brings the most points to a contract, correct it, and check the new status."
+sidebar_position: 3
+---
+
+# Raise the points of your own API
+
+Correct first what helps the agents and the people who call your API the most.
+
+## Prerequisites
+
+- An OpenAPI contract, imported in Microcks and listed in the catalogue.
+- Your team owns the API. Anyone else in the company reads the totals and the status, not what to correct.
+
+## 1. Read what to correct
+
+Open the API in the **Catalogue**, then the tab **Quality**. **How to earn points** lists the corrections, the most useful
+first. Each line gives the points for the agents and for the humans, and the places in the contract.
+
+A line marked **Lifts the status** comes with a limit: the status stays lower until you correct it, whatever the points.
+
+## 2. Correct the contract
+
+Change the contract in its repository, not in Microcks. These four often bring the most points:
+
+| To correct | In the contract |
+| --- | --- |
+| A field without description | `description`, on the field or on its schema |
+| A rule written in prose alone | `enum`, `pattern`, `format` or `maxLength` |
+| A content without example | `example` or `examples`, accepted by the schema |
+| An operation without its expected errors | the responses `400`, `401`, `403` and `404` that apply |
+
+For the examples, **Generate the examples** opens the screen that proposes them. Examples that stay in a separate file for
+Microcks do not count: the points look at the contract alone.
+
+## 3. Check the points
+
+Import the new contract in Microcks as you do today, then open **Quality** again. The points are counted when a member of the
+owner team opens the page. **Why the points moved** names each criterion that changed.
+
+The other people of the company see the new status at once after that. When nobody of your team opens the page, it changes the
+next time the catalogue reads Microcks.
+
+## 4. Follow several APIs
+
+- In the **Catalogue**, sort the APIs by points.
+- In a terminal, `foundry apis` shows the status for the agents of each API, and `foundry apis --json` gives both.
+- Your own agent, connected to API Foundry, reads the points and what to correct with the tool `get_contract_score`.
+
+## Troubleshooting
+
+### The API shows no points
+
+It has no OpenAPI contract, or it has no owner team. The points cover neither the APIs of events nor GraphQL nor gRPC.
+
+### The points did not move after the import
+
+Check the version under the totals. The page scores the most recent version that Microcks serves: an older number does not
+replace it.
+
+### The status says « to confirm »
+
+The grid asks for more than before. The page gives the last day of the status, and what it takes to keep it.
+
+## Next steps
+
+- [Contract points](../../references/contract-points.md): look up what each criterion checks.
+- [What the points of a contract judge](../../explanations/what-the-points-judge.md): understand when a status rises or falls.
+- [Choose the audit rules of your team](choose-audit-rules.md): ask for more than the grid, with rules of your own.

@@ -21,6 +21,7 @@ New to API Foundry? Start with the [Quickstart](../tutorials/quickstart.md).
 
 - [Choose the audit rules of your team](team/choose-audit-rules.md): change a level, or turn on the security rules.
 - [Use your team's own values](team/use-team-values.md): make the examples look like your domain.
+- [Raise the points of your own API](team/raise-contract-points.md): correct first what helps its callers the most.
 
 ## Traffic
 
