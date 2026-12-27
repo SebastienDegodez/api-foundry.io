@@ -17,7 +17,7 @@ Elles lisent des fichiers, ou une API importée dans Microcks, et n'ont pas beso
 | Commande | Ce qu'elle fait |
 | --- | --- |
 | `foundry generate` | Génère les exemples d'un contrat et les contrôle |
-| `foundry audit` | Audite un contrat avec le jeu de règles intégré, et écrit un rapport SARIF 2.1.0 avec `--sarif` |
+| `foundry audit` | Audite un contrat avec le jeu de règles intégré, ou celui d'une équipe, et écrit un rapport SARIF 2.1.0 avec `--sarif` |
 | `foundry client generate --contract` | Génère le client typé d'un contrat, depuis un fichier ou une adresse `https` |
 
 Pour `generate` et `audit`, `--contract` prend un chemin de fichier, ou `microcks:<nom de l'API>:<version>`.
@@ -53,6 +53,14 @@ Pour `generate` et `audit`, `--contract` prend un chemin de fichier, ou `microck
 | `--out` | `files`, ou `zip` pour une seule archive | `files` |
 | `--merge-into` | Le fichier d'exemples auquel ajouter les nouveaux ; pas avec `--out zip` | aucun |
 | `--report-json` | Où écrire le rapport destiné à une machine ; `--report-schema` affiche son schéma | aucun |
+
+## Options de `foundry audit`
+
+| Option | Sens | Défaut |
+| --- | --- | --- |
+| `--contract` | Le fichier du contrat, ou `microcks:<nom de l'API>:<version>` | obligatoire |
+| `--team-space` | Le dossier qui contient `.foundry/`, dont les règles d'audit s'appliquent | aucun : `foundry v1` |
+| `--sarif` | Où écrire le rapport SARIF | aucun |
 
 ## Options de `foundry client generate`
 

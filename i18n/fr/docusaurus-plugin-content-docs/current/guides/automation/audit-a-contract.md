@@ -37,7 +37,19 @@ Chaque ligne donne le niveau, la règle et sa version, l'opération et sa ligne 
 La commande sort avec `2` quand un constat est une erreur, ce qui fait échouer l'étape. Des avertissements seuls sortent
 avec `0`.
 
-## 2. Publier les constats
+## 2. Appliquer les règles de votre équipe
+
+Donnez le dossier qui contient le `.foundry/` de votre équipe. Son nom est celui de l'espace d'équipe.
+
+```sh
+foundry audit --contract orders.yaml --team-space payments-team --sarif orders.sarif
+```
+
+La première ligne nomme le jeu de règles de votre équipe, par exemple `payments-team v3`. Les niveaux que vous avez
+choisis s'appliquent, et les règles de sécurité aussi quand `sets` nomme `security`. Sans `--team-space`, le jeu de
+règles est `foundry v1`.
+
+## 3. Publier les constats
 
 Envoyez `orders.sarif` à votre outil de revue de code, même quand l'audit échoue. Avec GitHub Actions :
 
@@ -59,11 +71,13 @@ steps:
 
 ### L'écran et la pipeline ne trouvent pas la même chose
 
-Votre équipe a son propre `.foundry/rules/audit.yaml`. L'écran le lit ; la ligne de commande applique toujours le jeu de
-règles intégré, `foundry v1`.
+La pipeline tourne sans `--team-space` et applique donc `foundry v1`. Donnez le dossier de votre équipe : la première
+ligne de la sortie nomme alors le même jeu de règles que l'écran.
 
-La pipeline ne remonte donc jamais les règles de sécurité. Pour garder ces constats, ouvrez **Audit** et cliquez sur
-**Télécharger le SARIF**.
+### La commande sort avec `64` ou `1`
+
+`64` : le dossier ne contient pas `.foundry/`, ou son nom n'est pas celui d'un espace d'équipe. `1` :
+`.foundry/rules/audit.yaml` est illisible, ou nomme une règle, un jeu ou un niveau qui n'existe pas. Le message le nomme.
 
 ## Et ensuite
 

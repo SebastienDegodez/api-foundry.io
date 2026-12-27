@@ -50,7 +50,7 @@ A rule, a set or a level is misspelt, or you set the level of a `security.*` rul
 
 ### The pipeline still uses the old rules
 
-`foundry audit` always runs the built-in ruleset. Only the screen reads this file.
+`foundry audit` reads this file only when you give the folder of your team with `--team-space`.
 
 ## Next steps
 

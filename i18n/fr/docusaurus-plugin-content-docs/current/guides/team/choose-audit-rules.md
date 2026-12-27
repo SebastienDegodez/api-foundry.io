@@ -51,7 +51,7 @@ Une règle, un jeu ou un niveau est mal écrit, ou vous réglez le niveau d'une 
 
 ### La pipeline applique encore les anciennes règles
 
-`foundry audit` applique toujours le jeu de règles intégré. Seul l'écran lit ce fichier.
+`foundry audit` ne lit ce fichier que si vous donnez le dossier de votre équipe avec `--team-space`.
 
 ## Et ensuite
 
