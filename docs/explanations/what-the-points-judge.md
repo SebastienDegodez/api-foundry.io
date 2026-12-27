@@ -40,6 +40,14 @@ having it brings points, and its absence costs nothing.
 The studies on agents are recent and often small. They say what to look at. They do not promise a rate of success. And how the
 points are shared out between the criteria stays our choice: no study compares them all.
 
+## What stands around the contract is counted apart
+
+A mock to try, examples a person reviewed, a contract compared with real traffic: all of this helps a caller, and none of it is
+written in the contract. API Foundry counts it in another total, **With Foundry and Microcks**.
+
+Mixing the two would hide the question. A poor contract would look ready because its mock answers, and two equal contracts would
+get different points because of the tools around them. Kept apart, one total says what to write, the other what to switch on.
+
 ## When the status rises or falls
 
 | What happens | The points | The status |

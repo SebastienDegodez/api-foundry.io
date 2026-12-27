@@ -133,12 +133,28 @@ Chacun donne 2 points. Son absence ne coûte rien, et le total ne dépasse jamai
 | Lien vers un guide | Humains | le document a `externalDocs` | usage |
 | Licence ou conditions d'usage | Humains | `info` a une licence ou des conditions d'usage | usage |
 
+## Ce que Foundry et Microcks ajoutent
+
+Un total à part, sous la note : **Avec Foundry et Microcks**. Il est le même pour les agents et pour les humains, et il ne
+change ni les points du contrat ni le statut.
+
+| Besoin | Points | Ce qui est compté |
+| --- | --- | --- |
+| Un mock répond pour chaque opération | 10 | Les opérations avec au moins un exemple dans Microcks |
+| Exemples relus par une personne pour chaque opération | 10 | Les opérations avec un exemple relu par une personne, livré par une pull request mergée et importé dans Microcks. Un exemple accepté automatiquement n'est pas relu |
+| Contrat comparé au trafic observé | 10 | Tout ou rien : chaque écart est accepté, ou corrigé et absent des appels récents |
+| Changements signalés depuis la version précédente | 5 | Tout ou rien : API Foundry a comparé la version avec celle d'avant |
+| Équipe propriétaire connue | 5 | Une équipe possède l'API |
+| Client typé | 5 | Un dépôt SDK est relié à l'API |
+
+Une API peut y gagner 45 points, ou 40 sans version précédente. La carte du catalogue montre aussi ce total.
+
 ## Qui lit quoi
 
 | Lecteur | Ce qu'il lit |
 | --- | --- |
-| L'équipe propriétaire, et ses agents | Les deux totaux, chaque critère, quoi corriger, pourquoi la note a bougé |
-| Les autres personnes de l'entreprise | Les deux totaux avec leur statut, quand et pourquoi ils ont bougé, sans les critères |
+| L'équipe propriétaire, et ses agents | Les deux totaux, les points de chaque famille et de chaque critère, quoi corriger, pourquoi la note a bougé, et ce qu'ajoute chaque besoin |
+| Les autres personnes de l'entreprise, et leurs agents | Les deux totaux avec leur statut, les points de chaque famille, quand et pourquoi ils ont bougé, et le total de ce que Foundry et Microcks ajoutent |
 | Une entreprise partenaire, un visiteur non connecté | Rien |
 
 Une API sans équipe propriétaire n'affiche pas de points. Une API d'événements, GraphQL ou gRPC non plus.

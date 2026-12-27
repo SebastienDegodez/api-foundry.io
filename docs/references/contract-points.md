@@ -133,12 +133,28 @@ Each one gives 2 points. Its absence costs nothing, and the total never goes bey
 | Link to a guide | Humans | the document has `externalDocs` | practice |
 | Licence or terms of use | Humans | `info` has a licence or terms of use | practice |
 
+## What Foundry and Microcks add
+
+A total of its own, under the points: **With Foundry and Microcks**. It is the same for the agents and for the humans, and it
+changes neither the points of the contract nor the status.
+
+| Need | Points | What is counted |
+| --- | --- | --- |
+| A mock answers for each operation | 10 | Operations with at least one example in Microcks |
+| Examples reviewed by a person for each operation | 10 | Operations with an example that a person reviewed, delivered by a merged pull request and imported in Microcks. One accepted automatically is not reviewed |
+| Contract compared with observed traffic | 10 | All or nothing: every divergence is accepted, or corrected and no longer seen in the recent calls |
+| Changes since the previous version told | 5 | All or nothing: API Foundry compared the version with the one before |
+| Owner team known | 5 | A team owns the API |
+| Typed client | 5 | An SDK repository is linked to the API |
+
+An API can gain 45 points there, or 40 without a previous version. The card of the catalogue shows the total too.
+
 ## Who reads what
 
 | Reader | What they read |
 | --- | --- |
-| The owner team, and its agents | Both totals, each criterion, what to correct, why the points moved |
-| Anyone else in the company | Both totals with their status, when and why they moved, without the criteria |
+| The owner team, and its agents | Both totals, the points of each family and of each criterion, what to correct, why the points moved, and what each need adds |
+| Anyone else in the company, and their agents | Both totals with their status, the points of each family, when and why they moved, and the total of what Foundry and Microcks add |
 | A partner company, a visitor who is not signed in | Nothing |
 
 An API without owner team shows no points. Neither does an API of events, GraphQL or gRPC.

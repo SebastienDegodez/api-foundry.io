@@ -24,14 +24,15 @@ partez d'Order API, déjà présente dans l'exemple. Vous corrigez ce que la pag
 2. Ouvrez **Catalogue**. La carte d'**Order API** affiche « Agents Base · 56 % » et « Humains Prête · 76 % ».
 3. Cliquez sur **Opérations** sur cette carte, puis ouvrez l'onglet **Qualité**.
 
-La page donne les deux totaux, puis **Comment gagner des points** : les trois corrections qui rapportent le plus.
+La page donne les deux totaux, puis **À corriger en premier** : la correction qui rapporte le plus. **Où sont les points** vient
+ensuite, avec une barre pour les agents et une pour les humains dans chaque famille de critères.
 
 ![Order API a 65 points sur 115 pour les agents et 80 sur 105 pour les humains ; décrire 7 champs apporterait 15 points à chacun](../../../../../../static/img/fr/points-start.png)
 
 ## 2. Dire ce que veulent dire les champs
 
-Cliquez sur la première ligne, **Décrire 7 champs ou paramètres**. Elle ouvre son critère dans le détail, plus bas : pourquoi
-il compte, quoi faire et où dans le contrat.
+Sous **À corriger en premier**, cliquez sur **Décrire 7 champs ou paramètres**. Son critère s'ouvre dans sa famille, plus bas :
+pourquoi il compte, quoi faire et où dans le contrat.
 
 ![Le critère « Champs et paramètres décrits », ouvert : 0 point sur 15, 7 champs à décrire et les cinq premiers](../../../../../../static/img/fr/points-criterion.png)
 
@@ -111,12 +112,21 @@ quelque chose à juger : la connexion est-elle chiffrée, et l'authentification 
 
 ## 5. Lire pourquoi la note a bougé
 
-En bas de la note, **Pourquoi la note a bougé** garde une ligne pour chaque changement. Cliquez sur une ligne pour lire les
-points avant et après, et les critères en cause.
+En bas de la note, ouvrez **Pourquoi la note a bougé**. La liste garde une ligne pour chaque changement. Cliquez sur une ligne
+pour lire les points avant et après, et les critères en cause.
 
 ![Trois lignes ouvertes, une pour chaque version : 1.6, 1.5 et 1.4, chacune avec ses critères et ses points](../../../../../../static/img/fr/points-moves.png)
 
 Un contrat qui se dégrade perd ses points de la même façon, tout de suite, et la ligne nomme ce qu'il a perdu.
+
+## 6. Voir ce qui est compté à part
+
+Sous la note, **Avec Foundry et Microcks : +5** a son propre total. Order API a une équipe propriétaire, et c'est tout :
+Microcks n'a aucun exemple pour faire répondre un mock, et personne n'en a relu.
+
+![Order API gagne 5 points sur 40 avec Foundry et Microcks : son équipe propriétaire est connue, les quatre autres besoins n'apportent encore rien](../../../../../../static/img/fr/points-contribution.png)
+
+Ce total ne change jamais les points du contrat. Il montre à votre équipe ce qu'il reste à activer.
 
 ## Ce que les points ne disent pas
 

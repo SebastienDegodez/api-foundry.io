@@ -15,11 +15,12 @@ Correct first what helps the agents and the people who call your API the most.
 
 ## 1. Read what to correct
 
-Open the API in the **Catalogue**, then the tab **Quality**. **How to earn points** gives the three corrections that
-bring the most. Click one to open its criterion.
+Open the API in the **Catalogue**, then the tab **Quality**. **Correct first** gives the correction that brings the most: click
+it to open its criterion.
 
-Below, the detail goes family by family. Each criterion says **Earned**, **Partial** or **To do**; open it to read why it
-counts, what to do, and the places in the contract. A bonus you do not have says **Extra**: its absence costs nothing.
+**Where the points are** goes family by family, with what is left to correct in each. Open a family to see its criteria:
+**Earned**, **Partial** or **To do**. Open a criterion to read why it counts, what to do, and the places in the contract. A bonus
+you do not have says **Extra**: its absence costs nothing.
 
 A correction marked **Lifts the status** comes with a limit: the status stays lower until you correct it, whatever the points.
 
@@ -50,7 +51,24 @@ next time the catalogue reads Microcks.
 
 - In the **Catalogue**, set **Sort** to **points for the agents** or **points for the humans**.
 - In a terminal, `foundry apis` shows the status for the agents of each API, and `foundry apis --json` gives both.
-- Your own agent, connected to API Foundry, reads the points and what to correct with the tool `get_contract_score`.
+
+## 5. Ask your agent
+
+Connect your agent from the page **For agents**, then ask it, for example:
+
+> Read the points of Order API and correct its contract, starting with what brings the most.
+
+| Tool | What the agent reads |
+| --- | --- |
+| `search_apis` | The two statuses of each API found, to choose the one that is ready |
+| `get_contract_score` | What the tab **Quality** shows, with your rights: what to correct, why and where if your team owns the API |
+
+The agent changes the contract in your repository. You review the change, and the points move once the contract is in Microcks.
+
+## 6. Switch on what is around the contract
+
+**With Foundry and Microcks** counts apart what is not written in the contract: a mock that answers, reviewed examples, a
+contract compared with the traffic. The owner team reads there the points of each need, to know what to switch on.
 
 ## Troubleshooting
 
