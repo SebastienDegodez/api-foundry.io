@@ -34,8 +34,8 @@ One grid for everyone is a choice. Two APIs of the catalogue compare only when n
 ## Every criterion has a reason
 
 A criterion is in the grid because a standard defines it, or because a study measured its effect. The
-[reference](../references/contract-points.md) links each one to its proof. What rests on a habit alone only gives a bonus:
-having it brings points, and its absence costs nothing.
+[reference](../references/contract-points.md) links each one to its proof. What rests on a habit alone weighs little:
+2 points, when a criterion with a proof is worth 5 or more.
 
 The studies on agents are recent and often small. They say what to look at. They do not promise a rate of success. And how the
 points are shared out between the criteria stays our choice: no study compares them all.
@@ -60,7 +60,8 @@ get different points because of the tools around them. Kept apart, one total say
 A team controls its contract, not the grid. This is why a change of the grid leaves time to follow, and a change of the
 contract does not. In both cases the page gives the cause.
 
-A published criterion never loses its points. A new version of the grid only adds criteria.
+The grid is still young: a new version may add a criterion or change one. **Why the points moved** then names the grid, not your
+contract.
 
 ## What a machine cannot see
 

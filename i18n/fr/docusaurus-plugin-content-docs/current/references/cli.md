@@ -18,6 +18,7 @@ Elles lisent des fichiers, ou une API importée dans Microcks, et n'ont pas beso
 | --- | --- |
 | `foundry generate` | Génère les exemples d'un contrat et les contrôle |
 | `foundry audit` | Audite un contrat avec le jeu de règles intégré, ou celui d'une équipe, et écrit un rapport SARIF 2.1.0 avec `--sarif` |
+| `foundry score` | Compte les [points](contract-points.md) d'un fichier de contrat, et liste quoi corriger ; `--json` les écrit pour un script |
 | `foundry client generate --contract` | Génère le client typé d'un contrat, depuis un fichier ou une adresse `https` |
 
 Pour `generate` et `audit`, `--contract` prend un chemin de fichier, ou `microcks:<nom de l'API>:<version>`.

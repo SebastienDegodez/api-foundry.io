@@ -1,6 +1,6 @@
 ---
 title: "Earn the points of a contract"
-description: "Take a contract from 56% to 100% for the agents that call it, in three corrections, and read what each one brings."
+description: "Take a contract from 46% to 92% for the agents that call it, in three corrections, and read what each one brings."
 sidebar_position: 2
 ---
 
@@ -11,7 +11,7 @@ Take a contract from « Basic » to « Agentic native » in three corrections, a
 API Foundry counts how easy a contract is to use, once for an AI agent and once for a person. You start from Order API, which
 the sample already holds. You correct what the page asks for, and read the points again.
 
-![Order API goes from 56% to 73%, 88%, then 100% for the agents, and the page says why the points moved](../../../static/img/en/contract-points.gif)
+![Order API goes from 46% to 64%, 78%, then 92% for the agents, and the page says why the points moved](../../../static/img/en/contract-points.gif)
 
 > **Before you start**
 >
@@ -21,13 +21,13 @@ the sample already holds. You correct what the page asks for, and read the point
 
 1. Open http://localhost:8084. Sign out if you are still `karim`, then sign in as `nadia`, password `nadia-password`. Her
    team, `payments-team`, owns Order API.
-2. Open **Catalogue**. The card of **Order API** shows « Agents Basic · 56% » and « Humans Ready · 76% ».
+2. Open **Catalogue**. The card of **Order API** shows « Agents Basic · 46% » and « Humans Almost ready · 65% ».
 3. Click **Operations** on that card, then open the tab **Quality**.
 
 The page gives both totals, then **Correct first**: the correction that brings the most. **Where the points are** follows, with
 one bar for the agents and one for the humans in each family of criteria.
 
-![Order API has 65 points of 115 for the agents and 80 of 105 for the humans; describing 7 fields would bring 15 points to each](../../../static/img/en/points-start.png)
+![Order API has 65 points of 139 for the agents and 80 of 123 for the humans; describing 7 fields would bring 15 points to each](../../../static/img/en/points-start.png)
 
 ## 2. Say what the fields mean
 
@@ -38,7 +38,7 @@ what to do, and where in the contract.
 
 An agent chooses the value of a field from its description, and a person asks your team when there is none.
 
-Version 1.4 describes them all. It also states what two texts can hold:
+Version 1.4 describes them all, and explains the operation in more than its summary. It also states what two texts can hold:
 
 ```yaml
 id:
@@ -54,27 +54,28 @@ curl -fsSLO https://raw.githubusercontent.com/SebastienDegodez/api-foundry.io/ma
 curl -F "file=@order-api-1.4.yaml" "http://localhost:8585/api/artifact/upload?mainArtifact=true"
 ```
 
-On the page of Order API, open **Operations**, then **Quality** again:
+API Foundry reads Microcks every minute on this sample, and scores what changed. Wait a minute, then load the page of Order API
+again and open **Quality**:
 
 | | Before | After | What brought the points |
 | --- | --- | --- | --- |
-| Agents | 65 / 115, Basic | 85 / 115, Almost ready | 15 for the descriptions, 5 for the permitted values |
-| Humans | 80 / 105, Ready | 95 / 105, Exemplary | 15 for the descriptions |
+| Agents | 65 / 139, Basic | 90 / 139, Almost ready | 15 for the fields, 5 for the operation, 5 for the permitted values |
+| Humans | 80 / 123, Almost ready | 100 / 123, Ready | 15 for the fields, 5 for the operation |
 
-![Order API 1.4 has 85 points of 115 for the agents and 95 of 105 for the humans](../../../static/img/en/points-described.png)
+![Order API 1.4 has 90 points of 139 for the agents and 100 of 123 for the humans](../../../static/img/en/points-described.png)
 
-The top of the page still says `v1.3`: the catalogue reads Microcks again every ten minutes, but the points are those of the
-version you have just imported, as the line under them says.
+The line under the points names the version they come from. While API Foundry counts the points of a newer one, the page says so.
 
 ## 3. Let an agent recover
 
 An agent tries again when a call fails. Without a key, it may create the order twice; without a stable error, it does not
-know what to correct. Version 1.5 adds three things to `POST /orders`:
+know what to correct. Version 1.5 adds four things to `POST /orders`:
 
 | Added | What it changes |
 | --- | --- |
 | A header `Idempotency-Key` | The same order sent twice is created once |
 | Errors in `application/problem+json` | The reason is always in the same field |
+| A response 409 | After a doubt, one knows that the order exists already |
 | A response 429 with `Retry-After` | The agent knows that it must wait, and how long |
 
 ```sh
@@ -82,14 +83,16 @@ curl -fsSLO https://raw.githubusercontent.com/SebastienDegodez/api-foundry.io/ma
 curl -F "file=@order-api-1.5.yaml" "http://localhost:8585/api/artifact/upload?mainArtifact=true"
 ```
 
-Open **Operations**, then **Quality**. The agents go from 85 to 102 points of 115: **Ready · 88%**. The humans stay at 95:
-nothing here helps a reader more.
+A minute later, load **Quality** again. The agents go from 64% to 78%, **Ready**: 115 points of 146. The humans win 5 points, for the
+409 alone: the rest helps a program more than a reader.
 
 ## 4. Say where to call, and with which token
 
-The contract still gives no address and no way to sign in. Version 1.6 adds both, with a contact:
+The contract still gives no address and no way to sign in. Version 1.6 adds both, with a contact, and moves to
+OpenAPI 3.1, whose schemas the tools of agents read as they are:
 
 ```yaml
+openapi: 3.1.0
 servers:
   - url: https://orders.example.com
     description: Production
@@ -104,9 +107,10 @@ curl -fsSLO https://raw.githubusercontent.com/SebastienDegodez/api-foundry.io/ma
 curl -F "file=@order-api-1.6.yaml" "http://localhost:8585/api/artifact/upload?mainArtifact=true"
 ```
 
-Open **Operations**, then **Quality**. The agents reach **125 / 125, Agentic native**, and the humans **105 / 105, Exemplary**.
+A minute later, load **Quality** again. The agents reach **145 / 156, Agentic native · 92%**, and the humans **121 / 127,
+Exemplary · 95%**. What is left is worth less: a group for the operation, a link to a guide, a licence.
 
-The total for the agents grew from 115 to 125. Now that the contract declares an address and a scheme, there is something to
+The total for the agents grew from 146 to 156. Now that the contract declares an address and a scheme, there is something to
 judge: is the connection encrypted, and is the authentication safe?
 
 ## 5. Read why the points moved
@@ -121,16 +125,23 @@ A contract that gets worse loses its points the same way, at once, and the line 
 ## 6. See what is counted apart
 
 Under the points, **With Foundry and Microcks: +5** has a total of its own. Order API has an owner team, and that is all: Microcks
-holds no example a mock could answer with, and nobody reviewed one.
+holds no example a mock could answer with, nobody reviewed one, and no repository tells API Foundry what changed between two versions.
 
-![Order API gains 5 points of 40 with Foundry and Microcks: its owner team is known, the four other needs bring nothing yet](../../../static/img/en/points-contribution.png)
+![Order API gains 5 points of 45 with Foundry and Microcks: its owner team is known, the five other needs bring nothing yet](../../../static/img/en/points-contribution.png)
 
 The examples written in the contract count in its own points. This need counts the ones Microcks can answer with.
 
-Once the catalogue has read the new versions, a sixth need joins the table: the changes since the previous version. The total is
-then out of 45.
-
 This total never changes the points of the contract. It shows your team what is left to switch on.
+
+## 7. Score a contract before you import it
+
+With the command `foundry` ([command line](../../references/cli.md)), read the same points from a file. Nothing is sent, nothing is kept:
+
+```sh
+foundry score order-api-1.6.yaml
+```
+
+It gives the two totals, then what is left to correct, the most useful first.
 
 ## What the points do not say
 

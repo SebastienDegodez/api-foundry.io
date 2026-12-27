@@ -33,5 +33,5 @@ or go straight to the one that matches your situation.
 
 - [Find the security risks of a contract](check-your-contracts/find-security-risks.md): read one finding for each category
   of the OWASP API Security Top 10, then correct them.
-- [Earn the points of a contract](check-your-contracts/earn-contract-points.md): take a contract from 56% to 100% for the
+- [Earn the points of a contract](check-your-contracts/earn-contract-points.md): take a contract from 46% to 92% for the
   agents that call it.

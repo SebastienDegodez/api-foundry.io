@@ -34,8 +34,8 @@ Une seule grille pour tous est un choix. Deux API du catalogue ne se comparent q
 ## Chaque critère a une raison
 
 Un critère est dans la grille parce qu'une norme le définit, ou parce qu'une étude a mesuré son effet. La
-[référence](../references/contract-points.md) relie chacun à sa preuve. Ce qui repose sur une simple habitude ne donne qu'un
-bonus : l'avoir apporte des points, et son absence ne coûte rien.
+[référence](../references/contract-points.md) relie chacun à sa preuve. Ce qui repose sur une simple habitude pèse
+peu : 2 points, quand un critère prouvé en vaut 5 ou plus.
 
 Les études sur les agents sont récentes et souvent petites. Elles disent où regarder. Elles ne promettent pas un taux de
 réussite. Et la répartition des points entre les critères reste notre choix : aucune étude ne les compare tous.
@@ -60,7 +60,8 @@ auraient des points différents à cause des outils qui les entourent. Séparés
 Une équipe maîtrise son contrat, pas la grille. C'est pourquoi un changement de la grille laisse le temps de suivre, et pas un
 changement du contrat. Dans les deux cas, la page donne la cause.
 
-Un critère publié ne perd jamais ses points. Une nouvelle version de la grille ne fait qu'ajouter des critères.
+La grille est encore jeune : une nouvelle version peut ajouter un critère ou en changer un. **Pourquoi la note a bougé** nomme alors
+la grille, pas votre contrat.
 
 ## Ce qu'une machine ne voit pas
 
