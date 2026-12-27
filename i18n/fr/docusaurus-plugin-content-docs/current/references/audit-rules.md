@@ -48,6 +48,7 @@ Ce que ces règles laissent passer :
 | --- | --- |
 | Elles lisent le contrat et n'appellent jamais l'API | Un 403 déclaré ne prouve pas que le code refuse quelqu'un |
 | `unbounded-inputs` et `url-inputs` ne suivent un `$ref` qu'à l'intérieur du document | Elles ratent un corps de requête décrit dans un autre fichier |
+| `unbounded-inputs` et `url-inputs` sautent une propriété `readOnly: true` et ce qu'elle contient | Elles ne vérifient pas que le serveur ignore celle qu'un appelant envoie quand même |
 | `url-inputs` lit les noms : `url`, `uri`, `callback`, `webhook` ou `redirect` en dernier mot | Elle rate une adresse nommée `target` |
 | Aucun constat de sécurité n'est corrigé pour vous | Vous changez le contrat, puis relancez l'audit |
 
