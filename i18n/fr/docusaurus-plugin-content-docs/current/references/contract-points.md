@@ -154,7 +154,7 @@ Une API peut y gagner 45 points, ou 40 sans version précédente. La carte du ca
 | Lecteur | Ce qu'il lit |
 | --- | --- |
 | L'équipe propriétaire, et ses agents | Les deux totaux, les points de chaque famille et de chaque critère, quoi corriger, pourquoi la note a bougé, et ce qu'ajoute chaque besoin |
-| Les autres personnes de l'entreprise, et leurs agents | Les deux totaux avec leur statut, les points de chaque famille, quand et pourquoi ils ont bougé, et le total de ce que Foundry et Microcks ajoutent |
+| Les autres personnes de l'entreprise, et leurs agents | Les deux totaux avec leur statut, les points de chaque famille, quand et pourquoi ils ont bougé, et le total de ce que Foundry et Microcks ajoutent, avec les dates où il a bougé |
 | Une entreprise partenaire, un visiteur non connecté | Rien |
 
 Une API sans équipe propriétaire n'affiche pas de points. Une API d'événements, GraphQL ou gRPC non plus.

@@ -126,6 +126,11 @@ Microcks n'a aucun exemple pour faire répondre un mock, et personne n'en a relu
 
 ![Order API gagne 5 points sur 40 avec Foundry et Microcks : son équipe propriétaire est connue, les quatre autres besoins n'apportent encore rien](../../../../../../static/img/fr/points-contribution.png)
 
+Les exemples écrits dans le contrat comptent dans ses propres points. Ce besoin compte ceux avec lesquels Microcks peut répondre.
+
+Une fois que le catalogue a lu les nouvelles versions, un sixième besoin rejoint le tableau : les changements depuis la version
+précédente. Le total est alors sur 45.
+
 Ce total ne change jamais les points du contrat. Il montre à votre équipe ce qu'il reste à activer.
 
 ## Ce que les points ne disent pas

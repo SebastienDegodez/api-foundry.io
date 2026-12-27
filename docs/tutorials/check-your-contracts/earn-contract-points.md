@@ -125,6 +125,11 @@ holds no example a mock could answer with, and nobody reviewed one.
 
 ![Order API gains 5 points of 40 with Foundry and Microcks: its owner team is known, the four other needs bring nothing yet](../../../static/img/en/points-contribution.png)
 
+The examples written in the contract count in its own points. This need counts the ones Microcks can answer with.
+
+Once the catalogue has read the new versions, a sixth need joins the table: the changes since the previous version. The total is
+then out of 45.
+
 This total never changes the points of the contract. It shows your team what is left to switch on.
 
 ## What the points do not say

@@ -154,7 +154,7 @@ An API can gain 45 points there, or 40 without a previous version. The card of t
 | Reader | What they read |
 | --- | --- |
 | The owner team, and its agents | Both totals, the points of each family and of each criterion, what to correct, why the points moved, and what each need adds |
-| Anyone else in the company, and their agents | Both totals with their status, the points of each family, when and why they moved, and the total of what Foundry and Microcks add |
+| Anyone else in the company, and their agents | Both totals with their status, the points of each family, when and why they moved, and the total of what Foundry and Microcks add, with when it moved |
 | A partner company, a visitor who is not signed in | Nothing |
 
 An API without owner team shows no points. Neither does an API of events, GraphQL or gRPC.
