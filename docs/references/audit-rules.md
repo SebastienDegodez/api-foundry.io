@@ -48,6 +48,7 @@ What these rules leave out:
 | --- | --- |
 | They read the contract and never call the API | A declared 403 does not prove that the code refuses anyone |
 | `unbounded-inputs` and `url-inputs` follow a `$ref` inside the document only | They miss a request body described in another file |
+| `unbounded-inputs` and `url-inputs` skip a `readOnly: true` property and what it holds | They do not check that the server ignores one a caller sends anyway |
 | `url-inputs` reads names: `url`, `uri`, `callback`, `webhook` or `redirect` as the last word | It misses an address called `target` |
 | No security finding is corrected for you | You change the contract, then run the audit again |
 
