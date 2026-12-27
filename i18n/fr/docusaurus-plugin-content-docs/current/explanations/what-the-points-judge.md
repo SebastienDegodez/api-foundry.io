@@ -40,6 +40,14 @@ bonus : l'avoir apporte des points, et son absence ne coûte rien.
 Les études sur les agents sont récentes et souvent petites. Elles disent où regarder. Elles ne promettent pas un taux de
 réussite. Et la répartition des points entre les critères reste notre choix : aucune étude ne les compare tous.
 
+## Ce qui entoure le contrat est compté à part
+
+Un mock à essayer, des exemples relus par une personne, un contrat comparé au trafic réel : tout cela aide celui qui appelle, et
+rien n'en est écrit dans le contrat. API Foundry le compte dans un autre total, **Avec Foundry et Microcks**.
+
+Mélanger les deux cacherait la question. Un contrat pauvre semblerait prêt parce que son mock répond, et deux contrats égaux
+auraient des points différents à cause des outils qui les entourent. Séparés, un total dit quoi écrire, l'autre quoi activer.
+
 ## Quand le statut monte ou descend
 
 | Ce qui arrive | Les points | Le statut |

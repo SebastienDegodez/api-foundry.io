@@ -24,14 +24,15 @@ the sample already holds. You correct what the page asks for, and read the point
 2. Open **Catalogue**. The card of **Order API** shows « Agents Basic · 56% » and « Humans Ready · 76% ».
 3. Click **Operations** on that card, then open the tab **Quality**.
 
-The page gives both totals, then **How to earn points**: the three corrections that bring the most.
+The page gives both totals, then **Correct first**: the correction that brings the most. **Where the points are** follows, with
+one bar for the agents and one for the humans in each family of criteria.
 
 ![Order API has 65 points of 115 for the agents and 80 of 105 for the humans; describing 7 fields would bring 15 points to each](../../../static/img/en/points-start.png)
 
 ## 2. Say what the fields mean
 
-Click the first line, **Describe 7 fields or parameters**. It opens its criterion in the detail below: why it counts, what to
-do, and where in the contract.
+Under **Correct first**, click **Describe 7 fields or parameters**. It opens its criterion in its family below: why it counts,
+what to do, and where in the contract.
 
 ![The criterion « Fields and parameters described », open: 0 points of 15, 7 fields to describe, and the first five of them](../../../static/img/en/points-criterion.png)
 
@@ -110,12 +111,26 @@ judge: is the connection encrypted, and is the authentication safe?
 
 ## 5. Read why the points moved
 
-At the bottom of the points, **Why the points moved** keeps one line for each change. Click a line to read the points before and
-after, and the criteria behind them.
+At the bottom of the points, open **Why the points moved**. It keeps one line for each change. Click a line to read the points
+before and after, and the criteria behind them.
 
 ![Three lines, open, one for each version: 1.6, 1.5 and 1.4, each with its criteria and its points](../../../static/img/en/points-moves.png)
 
 A contract that gets worse loses its points the same way, at once, and the line names what it lost.
+
+## 6. See what is counted apart
+
+Under the points, **With Foundry and Microcks: +5** has a total of its own. Order API has an owner team, and that is all: Microcks
+holds no example a mock could answer with, and nobody reviewed one.
+
+![Order API gains 5 points of 40 with Foundry and Microcks: its owner team is known, the four other needs bring nothing yet](../../../static/img/en/points-contribution.png)
+
+The examples written in the contract count in its own points. This need counts the ones Microcks can answer with.
+
+Once the catalogue has read the new versions, a sixth need joins the table: the changes since the previous version. The total is
+then out of 45.
+
+This total never changes the points of the contract. It shows your team what is left to switch on.
 
 ## What the points do not say
 

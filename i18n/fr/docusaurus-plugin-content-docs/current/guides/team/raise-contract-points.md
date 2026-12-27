@@ -15,12 +15,12 @@ Corrigez d'abord ce qui aide le plus les agents et les personnes qui appellent v
 
 ## 1. Lire ce qu'il faut corriger
 
-Ouvrez l'API dans le **Catalogue**, puis l'onglet **Qualité**. **Comment gagner des points** donne les trois
-corrections qui rapportent le plus. Cliquez sur l'une d'elles pour ouvrir son critère.
+Ouvrez l'API dans le **Catalogue**, puis l'onglet **Qualité**. **À corriger en premier** donne la correction qui rapporte le
+plus : cliquez dessus pour ouvrir son critère.
 
-En dessous, le détail va famille par famille. Chaque critère dit **Acquis**, **Partiel** ou **À faire** ; ouvrez-le pour lire
-pourquoi il compte, quoi faire et les endroits du contrat. Un bonus que vous n'avez pas dit **En plus** : son absence ne coûte
-rien.
+**Où sont les points** va famille par famille, avec ce qu'il reste à corriger dans chacune. Ouvrez une famille pour voir ses
+critères : **Acquis**, **Partiel** ou **À faire**. Ouvrez un critère pour lire pourquoi il compte, quoi faire et les endroits du
+contrat. Un bonus que vous n'avez pas dit **En plus** : son absence ne coûte rien.
 
 Une correction marquée **Débloque le statut** correspond à une limite : le statut reste plus bas tant que vous ne la
 corrigez pas, quels que soient les points.
@@ -52,7 +52,24 @@ page, il change la prochaine fois que le catalogue lit Microcks.
 
 - Dans le **Catalogue**, réglez **Trier** sur **note pour les agents** ou **note pour les humains**.
 - Dans un terminal, `foundry apis` montre le statut pour les agents de chaque API, et `foundry apis --json` donne les deux.
-- Votre agent, connecté à API Foundry, lit les points et ce qu'il faut corriger avec l'outil `get_contract_score`.
+
+## 5. Demander à votre agent
+
+Connectez votre agent depuis la page **Pour les agents**, puis demandez-lui par exemple :
+
+> Lis la note d'Order API et corrige son contrat, en commençant par ce qui rapporte le plus.
+
+| Outil | Ce que lit l'agent |
+| --- | --- |
+| `search_apis` | Les deux statuts de chaque API trouvée, pour choisir celle qui est prête |
+| `get_contract_score` | Ce que montre l'onglet **Qualité**, avec vos droits : quoi corriger, pourquoi et où si votre équipe possède l'API |
+
+L'agent change le contrat dans votre dépôt. Vous relisez le changement, et les points bougent une fois le contrat dans Microcks.
+
+## 6. Activer ce qui entoure le contrat
+
+**Avec Foundry et Microcks** compte à part ce qui n'est pas écrit dans le contrat : un mock qui répond, des exemples relus, un
+contrat comparé au trafic. L'équipe propriétaire y lit les points de chaque besoin, pour savoir quoi activer.
 
 ## En cas de problème
 
