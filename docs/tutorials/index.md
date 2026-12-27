@@ -28,3 +28,8 @@ or go straight to the one that matches your situation.
 
 - [Read an API and try it](document-your-apis/read-and-try.md): get a first answer from an API, without code.
 - [Generate the client of an API](document-your-apis/generate-a-client.md): get typed code that calls the mock first.
+
+## 4. Check your contracts
+
+- [Find the security risks of a contract](check-your-contracts/find-security-risks.md): read one finding for each category
+  of the OWASP API Security Top 10, then correct them.

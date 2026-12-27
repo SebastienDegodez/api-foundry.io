@@ -62,4 +62,6 @@ docker compose -p foundry-sample -f samples/docker-compose/compose.yaml --profil
 - [A contract from the traffic](discover-your-apis/contract-from-traffic.md): document a service that has no contract.
 - [Examples from a feature](build-examples/examples-from-a-feature.md): give Claims API the examples it lacks.
 - [Read an API and try it](document-your-apis/read-and-try.md): find an API in the portal and call its mock.
+- [Find the security risks of a contract](check-your-contracts/find-security-risks.md): audit a contract with ten security
+  problems.
 - [Main concepts](../overview/main-concepts.md): put words on what you saw.

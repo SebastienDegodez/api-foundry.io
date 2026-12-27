@@ -38,6 +38,19 @@ Inspirées de l'OWASP API Security Top 10. Inactives tant que l'équipe n'active
 | `security.server-inventory` | API9:2023 | warning | Un serveur sans description |
 | `security.remote-references` | API10:2023 | warning | Un `$ref` récupéré en HTTP simple |
 
+Chaque constat nomme sa catégorie et son endroit dans le contrat :
+
+![Dix constats sur un contrat, un pour chaque catégorie de API1:2023 à API10:2023](../../../../../static/img/fr/security-findings.png)
+
+Ce que ces règles laissent passer :
+
+| Limite | Conséquence |
+| --- | --- |
+| Elles lisent le contrat et n'appellent jamais l'API | Un 403 déclaré ne prouve pas que le code refuse quelqu'un |
+| `unbounded-inputs` et `url-inputs` ne suivent pas un `$ref` vers un schéma | Elles ratent un corps de requête décrit sous `components/schemas` |
+| `url-inputs` lit les noms : `url`, `uri`, `callback`, `webhook` ou `redirect` en dernier mot | Elle rate une adresse nommée `target` |
+| Aucun constat de sécurité n'est corrigé pour vous | Vous changez le contrat, puis relancez l'audit |
+
 ## `.foundry/rules/audit.yaml`
 
 ```yaml
@@ -60,5 +73,7 @@ Un nom inconnu est refusé, jamais ignoré. L'écran **Audit** applique ce fichi
 
 ## Voir aussi
 
-- [Auditer un contrat dans une pipeline](../guides/automation/audit-a-contract.md)
-- [Ligne de commande](cli.md)
+- [Trouver les risques de sécurité d'un contrat](../tutorials/check-your-contracts/find-security-risks.md) : corriger les dix
+  constats sur l'exemple.
+- [Auditer un contrat dans une pipeline](../guides/automation/audit-a-contract.md) : faire échouer un build sur une erreur.
+- [Ligne de commande](cli.md) : chercher les options de `foundry audit`.

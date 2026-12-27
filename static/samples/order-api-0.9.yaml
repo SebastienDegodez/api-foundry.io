@@ -1,0 +1,81 @@
+openapi: 3.0.3
+info:
+  title: Order API
+  version: "0.9"
+  description: >-
+    A first draft of Order API, weak on purpose: the audit of API Foundry finds one problem for each category of the
+    OWASP API Security Top 10. The corrected version is order-api-1.0.yaml.
+servers:
+  - url: http://orders.example.com # API8: plain HTTP
+    description: Production
+  - url: https://orders-old.example.com # API9: which environment is it?
+paths:
+  /orders/{orderId}:
+    get: # API2: no security scheme
+      summary: Read an order
+      parameters:
+        - name: orderId
+          in: path
+          required: true
+          schema:
+            type: integer # API1: 1042, then 1043
+      responses:
+        "200":
+          description: The order
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Order"
+              example:
+                orderId: 1042
+                status: PENDING
+        "404":
+          description: No such order
+  /refunds:
+    post: # API5: no 403; API6: no 429
+      summary: Refund an order
+      security:
+        - bearer: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: true # API3: any extra property
+              required: [orderId, reason]
+              properties:
+                orderId:
+                  type: integer
+                reason:
+                  type: string # API4: no maximum length
+                callbackUrl: # API7: the server calls the address it receives
+                  type: string
+                  format: uri
+            example:
+              orderId: 1042
+              reason: Damaged parcel
+              callbackUrl: https://shop.example.com/refunds
+      responses:
+        "202":
+          description: The refund is accepted
+        "400":
+          description: The refund is invalid
+        "401":
+          description: The caller is not signed in
+components:
+  securitySchemes:
+    bearer:
+      type: http
+      scheme: bearer
+  schemas:
+    Order:
+      type: object
+      properties:
+        orderId:
+          type: integer
+        status:
+          type: string
+          enum: [PENDING, SHIPPED]
+        address:
+          $ref: "http://schemas.example.com/address.yaml" # API10: read over plain HTTP

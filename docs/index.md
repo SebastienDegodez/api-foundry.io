@@ -34,6 +34,8 @@ Every page has an **Agent** button that copies it as Markdown. You can also add 
 - [Build your examples](tutorials/build-examples/examples-from-a-feature.md): turn scenarios into examples, with or without
   AI.
 - [Document your APIs](tutorials/document-your-apis/read-and-try.md): read an API, try it on its mock, generate its client.
+- [Check your contracts](tutorials/check-your-contracts/find-security-risks.md): find the security risks of a contract, from
+  the OWASP API Security Top 10.
 
 ## Find your way
 

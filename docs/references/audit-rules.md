@@ -38,6 +38,19 @@ Inspired by the OWASP API Security Top 10. Off until the team turns on the set `
 | `security.server-inventory` | API9:2023 | warning | A server without description |
 | `security.remote-references` | API10:2023 | warning | A `$ref` fetched over plain HTTP |
 
+Each finding names its category and its place in the contract:
+
+![Ten findings on one contract, one for each category from API1:2023 to API10:2023](../../static/img/en/security-findings.png)
+
+What these rules leave out:
+
+| Limit | Consequence |
+| --- | --- |
+| They read the contract and never call the API | A declared 403 does not prove that the code refuses anyone |
+| `unbounded-inputs` and `url-inputs` do not follow a `$ref` to a schema | They miss a request body described under `components/schemas` |
+| `url-inputs` reads names: `url`, `uri`, `callback`, `webhook` or `redirect` as the last word | It misses an address called `target` |
+| No security finding is corrected for you | You change the contract, then run the audit again |
+
 ## `.foundry/rules/audit.yaml`
 
 ```yaml
@@ -60,5 +73,7 @@ An unknown name is refused, never ignored. The **Audit** screen applies this fil
 
 ## See also
 
-- [Audit a contract in a pipeline](../guides/automation/audit-a-contract.md)
-- [Command line](cli.md)
+- [Find the security risks of a contract](../tutorials/check-your-contracts/find-security-risks.md): correct the ten findings
+  on the sample.
+- [Audit a contract in a pipeline](../guides/automation/audit-a-contract.md): fail a build on an error.
+- [Command line](cli.md): look up the options of `foundry audit`.

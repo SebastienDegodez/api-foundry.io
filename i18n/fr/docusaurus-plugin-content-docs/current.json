@@ -16,5 +16,8 @@
   },
   "sidebar.docs.category.Document your APIs": {
     "message": "Documenter ses API"
+  },
+  "sidebar.docs.category.Check your contracts": {
+    "message": "Vérifier ses contrats"
   }
 }

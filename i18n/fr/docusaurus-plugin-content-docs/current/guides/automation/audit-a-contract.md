@@ -62,6 +62,9 @@ steps:
 Votre équipe a son propre `.foundry/rules/audit.yaml`. L'écran le lit ; la ligne de commande applique toujours le jeu de
 règles intégré, `foundry v1`.
 
+La pipeline ne remonte donc jamais les règles de sécurité. Pour garder ces constats, ouvrez **Audit** et cliquez sur
+**Télécharger le SARIF**.
+
 ## Et ensuite
 
 - [Choisir les règles d'audit de votre équipe](../team/choose-audit-rules.md)
