@@ -15,10 +15,13 @@ Correct first what helps the agents and the people who call your API the most.
 
 ## 1. Read what to correct
 
-Open the API in the **Catalogue**, then the tab **Quality**. **How to earn points** lists the corrections, the most useful
-first. Each line gives the points for the agents and for the humans, and the places in the contract.
+Open the API in the **Catalogue**, then the tab **Quality**. **How to earn points** gives the three corrections that
+bring the most. Click one to open its criterion.
 
-A line marked **Lifts the status** comes with a limit: the status stays lower until you correct it, whatever the points.
+Below, the detail goes family by family. Each criterion says **Earned**, **Partial** or **To do**; open it to read why it
+counts, what to do, and the places in the contract. A bonus you do not have says **Extra**: its absence costs nothing.
+
+A correction marked **Lifts the status** comes with a limit: the status stays lower until you correct it, whatever the points.
 
 ## 2. Correct the contract
 
@@ -31,13 +34,14 @@ Change the contract in its repository, not in Microcks. These four often bring t
 | A content without example | `example` or `examples`, accepted by the schema |
 | An operation without its expected errors | the responses `400`, `401`, `403` and `404` that apply |
 
-For the examples, **Generate the examples** opens the screen that proposes them. Examples that stay in a separate file for
+For the examples, **Generate the examples**, in their criterion, opens the screen that proposes them. Examples that stay in a separate file for
 Microcks do not count: the points look at the contract alone.
 
 ## 3. Check the points
 
 Import the new contract in Microcks as you do today, then open **Operations** and **Quality** again. The points are counted when a member of the
-owner team opens the page. **Why the points moved** names each criterion that changed.
+owner team opens the page. **Why the points moved** names each criterion that changed,
+once you open its line.
 
 The other people of the company see the new status at once after that. When nobody of your team opens the page, it changes the
 next time the catalogue reads Microcks.

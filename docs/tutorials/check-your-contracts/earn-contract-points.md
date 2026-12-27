@@ -24,14 +24,18 @@ the sample already holds. You correct what the page asks for, and read the point
 2. Open **Catalogue**. The card of **Order API** shows « Agents Basic · 56% » and « Humans Ready · 76% ».
 3. Click **Operations** on that card, then open the tab **Quality**.
 
-The page gives both totals, then **How to earn points**: what to correct, where, and for how many points.
+The page gives both totals, then **How to earn points**: the three corrections that bring the most.
 
 ![Order API has 65 points of 115 for the agents and 80 of 105 for the humans; describing 7 fields would bring 15 points to each](../../../static/img/en/points-start.png)
 
 ## 2. Say what the fields mean
 
-The first line asks you to describe 7 fields. An agent chooses the value of a field from its description, and a person asks
-your team when there is none.
+Click the first line, **Describe 7 fields or parameters**. It opens its criterion in the detail below: why it counts, what to
+do, and where in the contract.
+
+![The criterion « Fields and parameters described », open: 0 points of 15, 7 fields to describe, and the first five of them](../../../static/img/en/points-criterion.png)
+
+An agent chooses the value of a field from its description, and a person asks your team when there is none.
 
 Version 1.4 describes them all. It also states what two texts can hold:
 
@@ -106,10 +110,10 @@ judge: is the connection encrypted, and is the authentication safe?
 
 ## 5. Read why the points moved
 
-Under the totals, **Why the points moved** keeps one line for each change: the version, the points before and after, and the
-criteria behind them.
+At the bottom of the points, **Why the points moved** keeps one line for each change. Click a line to read the points before and
+after, and the criteria behind them.
 
-![Three lines, one for each version: 1.6, 1.5 and 1.4, each with its criteria and its points](../../../static/img/en/points-moves.png)
+![Three lines, open, one for each version: 1.6, 1.5 and 1.4, each with its criteria and its points](../../../static/img/en/points-moves.png)
 
 A contract that gets worse loses its points the same way, at once, and the line names what it lost.
 

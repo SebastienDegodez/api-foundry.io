@@ -15,10 +15,14 @@ Corrigez d'abord ce qui aide le plus les agents et les personnes qui appellent v
 
 ## 1. Lire ce qu'il faut corriger
 
-Ouvrez l'API dans le **Catalogue**, puis l'onglet **Qualité**. **Comment gagner des points** liste les corrections, la plus
-utile d'abord. Chaque ligne donne les points pour les agents et pour les humains, et les endroits du contrat.
+Ouvrez l'API dans le **Catalogue**, puis l'onglet **Qualité**. **Comment gagner des points** donne les trois
+corrections qui rapportent le plus. Cliquez sur l'une d'elles pour ouvrir son critère.
 
-Une ligne marquée **Débloque le statut** correspond à une limite : le statut reste plus bas tant que vous ne la
+En dessous, le détail va famille par famille. Chaque critère dit **Acquis**, **Partiel** ou **À faire** ; ouvrez-le pour lire
+pourquoi il compte, quoi faire et les endroits du contrat. Un bonus que vous n'avez pas dit **En plus** : son absence ne coûte
+rien.
+
+Une correction marquée **Débloque le statut** correspond à une limite : le statut reste plus bas tant que vous ne la
 corrigez pas, quels que soient les points.
 
 ## 2. Corriger le contrat
@@ -32,13 +36,14 @@ Changez le contrat dans son dépôt, pas dans Microcks. Ces quatre corrections a
 | Un contenu sans exemple | `example` ou `examples`, accepté par le schéma |
 | Une opération sans ses erreurs attendues | les réponses `400`, `401`, `403` et `404` qui s'appliquent |
 
-Pour les exemples, **Générer les exemples** ouvre l'écran qui en propose. Des exemples gardés dans un fichier
+Pour les exemples, **Générer les exemples**, dans leur critère, ouvre l'écran qui en propose. Des exemples gardés dans un fichier
 à part pour Microcks ne comptent pas : les points ne regardent que le contrat.
 
 ## 3. Vérifier les points
 
 Importez le nouveau contrat dans Microcks comme d'habitude, puis rouvrez **Opérations** et **Qualité**. Les points
-sont comptés quand un membre de l'équipe propriétaire ouvre la page. **Pourquoi la note a bougé** nomme chaque critère qui a changé.
+sont comptés quand un membre de l'équipe propriétaire ouvre la page. **Pourquoi la note a bougé** nomme chaque critère qui a changé,
+une fois sa ligne ouverte.
 
 Les autres personnes de l'entreprise voient ensuite le nouveau statut tout de suite. Si personne de votre équipe n'ouvre la
 page, il change la prochaine fois que le catalogue lit Microcks.

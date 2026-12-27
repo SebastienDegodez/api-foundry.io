@@ -24,14 +24,18 @@ partez d'Order API, déjà présente dans l'exemple. Vous corrigez ce que la pag
 2. Ouvrez **Catalogue**. La carte d'**Order API** affiche « Agents Base · 56 % » et « Humains Prête · 76 % ».
 3. Cliquez sur **Opérations** sur cette carte, puis ouvrez l'onglet **Qualité**.
 
-La page donne les deux totaux, puis **Comment gagner des points** : quoi corriger, à quel endroit, et pour combien de points.
+La page donne les deux totaux, puis **Comment gagner des points** : les trois corrections qui rapportent le plus.
 
 ![Order API a 65 points sur 115 pour les agents et 80 sur 105 pour les humains ; décrire 7 champs apporterait 15 points à chacun](../../../../../../static/img/fr/points-start.png)
 
 ## 2. Dire ce que veulent dire les champs
 
-La première ligne demande de décrire 7 champs. Un agent choisit la valeur d'un champ d'après sa description, et une personne
-interroge votre équipe quand il n'y en a pas.
+Cliquez sur la première ligne, **Décrire 7 champs ou paramètres**. Elle ouvre son critère dans le détail, plus bas : pourquoi
+il compte, quoi faire et où dans le contrat.
+
+![Le critère « Champs et paramètres décrits », ouvert : 0 point sur 15, 7 champs à décrire et les cinq premiers](../../../../../../static/img/fr/points-criterion.png)
+
+Un agent choisit la valeur d'un champ d'après sa description, et une personne interroge votre équipe quand il n'y en a pas.
 
 La version 1.4 les décrit tous. Elle dit aussi ce que deux textes peuvent contenir :
 
@@ -107,10 +111,10 @@ quelque chose à juger : la connexion est-elle chiffrée, et l'authentification 
 
 ## 5. Lire pourquoi la note a bougé
 
-Sous les totaux, **Pourquoi la note a bougé** garde une ligne pour chaque changement : la version, les points avant et après,
-et les critères en cause.
+En bas de la note, **Pourquoi la note a bougé** garde une ligne pour chaque changement. Cliquez sur une ligne pour lire les
+points avant et après, et les critères en cause.
 
-![Trois lignes, une pour chaque version : 1.6, 1.5 et 1.4, chacune avec ses critères et ses points](../../../../../../static/img/fr/points-moves.png)
+![Trois lignes ouvertes, une pour chaque version : 1.6, 1.5 et 1.4, chacune avec ses critères et ses points](../../../../../../static/img/fr/points-moves.png)
 
 Un contrat qui se dégrade perd ses points de la même façon, tout de suite, et la ligne nomme ce qu'il a perdu.
 
