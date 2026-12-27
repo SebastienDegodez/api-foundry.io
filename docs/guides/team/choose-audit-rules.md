@@ -26,9 +26,16 @@ levels:
 
 A rule you do not name keeps its default level.
 
+Open **Context** to check the result. The table **Audit rules** shows each rule, the OWASP category of the security ones, and
+the level your team gave it.
+
+![The audit rules of payments-team: the ten security rules are on, audit.naming is disabled](../../../static/img/en/audit-rules.png)
+
 ## 2. Run the audit
 
 Open **Audit** and click **Run audit**. The ruleset shown is now the one of your team, such as `payments-team v1`.
+
+A finding of a security rule names its category, such as `API2:2023`.
 
 ## 3. Raise the version at each change
 
@@ -47,4 +54,6 @@ A rule, a set or a level is misspelt, or you set the level of a `security.*` rul
 
 ## Next steps
 
-- [Audit rules](../../references/audit-rules.md): the full list
+- [Find the security risks of a contract](../../tutorials/check-your-contracts/find-security-risks.md): see the ten security
+  rules at work on the sample.
+- [Audit rules](../../references/audit-rules.md): look up what each rule finds.

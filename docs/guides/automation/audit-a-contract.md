@@ -61,6 +61,8 @@ steps:
 Your team has its own `.foundry/rules/audit.yaml`. The screen reads it; the command line always runs
 the built-in ruleset, `foundry v1`.
 
+So the pipeline never reports the security rules. To keep those findings, open **Audit** and click **Download SARIF**.
+
 ## Next steps
 
 - [Choose the audit rules of your team](../team/choose-audit-rules.md)

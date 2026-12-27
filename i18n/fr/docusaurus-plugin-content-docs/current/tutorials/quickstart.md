@@ -63,4 +63,6 @@ docker compose -p foundry-sample -f samples/docker-compose/compose.yaml --profil
 - [Des exemples depuis une feature](build-examples/examples-from-a-feature.md) : donner à Claims API les exemples qui lui
   manquent.
 - [Lire une API et l'essayer](document-your-apis/read-and-try.md) : trouver une API dans le portail et appeler son mock.
+- [Trouver les risques de sécurité d'un contrat](check-your-contracts/find-security-risks.md) : auditer un contrat qui a dix
+  problèmes de sécurité.
 - [Les notions principales](../overview/main-concepts.md) : mettre des mots sur ce que vous avez vu.

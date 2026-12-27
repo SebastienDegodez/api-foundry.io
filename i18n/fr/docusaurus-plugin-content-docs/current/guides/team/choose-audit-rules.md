@@ -26,10 +26,17 @@ levels:
 
 Une règle que vous ne nommez pas garde son niveau par défaut.
 
+Ouvrez **Contexte** pour vérifier le résultat. Le tableau **Règles d'audit** montre chaque règle, la catégorie OWASP de celles
+de sécurité, et le niveau que votre équipe lui donne.
+
+![Les règles d'audit de payments-team : les dix règles de sécurité sont actives, audit.naming est désactivée](../../../../../../static/img/fr/audit-rules.png)
+
 ## 2. Lancer l'audit
 
 Ouvrez **Audit** et cliquez sur **Lancer l'audit**. Le jeu de règles affiché est maintenant celui de votre équipe, comme
 `payments-team v1`.
+
+Le constat d'une règle de sécurité nomme sa catégorie, comme `API2:2023`.
 
 ## 3. Monter la version à chaque changement
 
@@ -48,4 +55,6 @@ Une règle, un jeu ou un niveau est mal écrit, ou vous réglez le niveau d'une 
 
 ## Et ensuite
 
-- [Règles d'audit](../../references/audit-rules.md) : la liste complète
+- [Trouver les risques de sécurité d'un contrat](../../tutorials/check-your-contracts/find-security-risks.md) : voir les dix
+  règles de sécurité à l'œuvre sur l'exemple.
+- [Règles d'audit](../../references/audit-rules.md) : chercher ce que chaque règle trouve.

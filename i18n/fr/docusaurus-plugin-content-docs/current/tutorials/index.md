@@ -29,3 +29,8 @@ les parcours dans l'ordre, ou allez droit à celui qui ressemble à votre situat
 
 - [Lire une API et l'essayer](document-your-apis/read-and-try.md) : obtenir une première réponse d'une API, sans code.
 - [Générer le client d'une API](document-your-apis/generate-a-client.md) : obtenir du code typé qui appelle d'abord le mock.
+
+## 4. Vérifier ses contrats
+
+- [Trouver les risques de sécurité d'un contrat](check-your-contracts/find-security-risks.md) : lire un constat pour chaque
+  catégorie de l'OWASP API Security Top 10, puis les corriger.

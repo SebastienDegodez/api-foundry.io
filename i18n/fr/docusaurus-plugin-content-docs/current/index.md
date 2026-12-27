@@ -36,6 +36,8 @@ Chaque page a un bouton **Agent** qui la copie en Markdown. Vous pouvez aussi aj
   avec ou sans IA.
 - [Documenter ses API](tutorials/document-your-apis/read-and-try.md) : lisez une API, essayez-la sur son mock, générez son
   client.
+- [Vérifier ses contrats](tutorials/check-your-contracts/find-security-risks.md) : trouvez les risques de sécurité d'un
+  contrat, d'après l'OWASP API Security Top 10.
 
 ## Trouver son chemin
 

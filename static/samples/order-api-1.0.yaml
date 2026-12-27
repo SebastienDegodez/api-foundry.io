@@ -1,0 +1,98 @@
+openapi: 3.0.3
+info:
+  title: Order API
+  version: "1.0"
+  description: Order API once the ten security findings of order-api-0.9.yaml are corrected.
+servers:
+  - url: https://orders.example.com
+    description: Production
+  - url: https://orders-staging.example.com
+    description: Staging
+security:
+  - bearer: []
+paths:
+  /orders/{orderId}:
+    get:
+      summary: Read an order
+      parameters:
+        - name: orderId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        "200":
+          description: The order
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Order"
+              example:
+                orderId: 7d9f3c52-4a0e-4b6f-9a38-2f1c5e8b6d10
+                status: PENDING
+        "401":
+          description: The caller is not signed in
+        "403":
+          description: The order belongs to someone else
+        "404":
+          description: No such order
+  /refunds:
+    post:
+      summary: Refund an order
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [orderId, reason]
+              properties:
+                orderId:
+                  type: string
+                  format: uuid
+                reason:
+                  type: string
+                  maxLength: 200
+                subscriber: # a caller registered beforehand, in place of a free address
+                  type: string
+                  maxLength: 40
+            example:
+              orderId: 7d9f3c52-4a0e-4b6f-9a38-2f1c5e8b6d10
+              reason: Damaged parcel
+              subscriber: shop
+      responses:
+        "202":
+          description: The refund is accepted
+        "400":
+          description: The refund is invalid
+        "401":
+          description: The caller is not signed in
+        "403":
+          description: The caller may not refund this order
+        "429":
+          description: Too many refunds, try again later
+components:
+  securitySchemes:
+    bearer:
+      type: http
+      scheme: bearer
+  schemas:
+    Order:
+      type: object
+      properties:
+        orderId:
+          type: string
+          format: uuid
+        status:
+          type: string
+          enum: [PENDING, SHIPPED]
+        address:
+          $ref: "#/components/schemas/Address"
+    Address:
+      type: object
+      properties:
+        city:
+          type: string
+          maxLength: 80
