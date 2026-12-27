@@ -9,7 +9,7 @@ sidebar_position: 5
 La grille qui note chaque contrat OpenAPI et AsyncAPI du catalogue, pour les agents et pour les humains. Elle est la même pour toutes les
 API, et aucun réglage ne la change.
 
-Un contrat OpenAPI peut gagner jusqu'à 188 points pour les agents et 134 pour les humains ; les
+Un contrat OpenAPI peut gagner jusqu'à 195 points pour les agents et 141 pour les humains ; les
 [événements](#événements) ont leurs propres critères. Un critère qui n'a rien à juger sort du
 total : une API en lecture seule n'a pas à prévoir l'idempotence.
 
@@ -39,18 +39,21 @@ Une limite retient le statut plus bas, quels que soient les points. La page nomm
 Un critère prouvé par un standard ou par une mesure vaut 5 points ou plus. Un critère qui repose sur un usage ou sur un
 brouillon en vaut 2.
 
+Chaque preuve est citée, avec sa référence complète, dans [Preuves des points d'un contrat](contract-points-proofs.md).
+
 ### Comprendre
 
 | Critère | Agents | Humains | Pourquoi | Preuve |
 | --- | --- | --- | --- | --- |
-| Valeurs permises indiquées | 15 | non compté | Une règle écrite en toutes lettres passe inaperçue, et le résultat est faux sans erreur | [Essai sur 27 fournisseurs](https://arxiv.org/pdf/2609.00035) |
-| Champs et paramètres décrits | 15 | 15 | La valeur d'un champ se choisit d'après sa description | [Descriptions améliorées](https://arxiv.org/pdf/2602.14878), [étude chez Microsoft](https://www.microsoft.com/en-us/research/?p=354776) |
-| Opérations décrites | 10 | 15 | Ce texte décide de l'opération appelée | [Descriptions réécrites](https://arxiv.org/html/2602.20426), [étude chez Microsoft](https://www.microsoft.com/en-us/research/?p=354776) |
-| Exemples conformes au contrat | 10 | 20 | Un exemple montre la forme exacte d'un appel | [Exemples ajoutés](https://arxiv.org/html/2503.14432v2), [étude chez Microsoft](https://www.microsoft.com/en-us/research/?p=354776) ; [une autre étude](https://arxiv.org/pdf/2602.14878) ne voit pas de perte pour les agents sans eux |
-| Opérations avec un identifiant unique | 5 | non compté | Il devient souvent le nom de l'outil de l'agent | [OpenAPI](https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.0.3.md#operation-object) |
-| API présentée | non compté | 10 | On sait à quoi sert l'API avant de la lire | [Étude chez Microsoft](https://www.microsoft.com/en-us/research/?p=354776) |
-| Résumé et description | 5 | 5 | Le résumé aide à choisir l'opération, la description aide à bien l'appeler | [OpenAPI](https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.0.3.md#operation-object), [Descriptions réécrites](https://arxiv.org/html/2602.20426) |
-| OpenAPI 3.1 ou plus récent | 5 | non compté | Depuis la 3.1, les schémas sont ceux de JSON Schema, que les outils des agents lisent tels quels | [OpenAPI 3.1](https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.1.1.md#schema-object) |
+| Valeurs permises indiquées | 15 | non compté | Une règle écrite en toutes lettres passe inaperçue, et le résultat est faux sans erreur | [Essai sur 27 fournisseurs](contract-points-proofs.md#silent-failure) |
+| Champs et paramètres décrits | 15 | 15 | La valeur d'un champ se choisit d'après sa description | [Descriptions améliorées](contract-points-proofs.md#improved-descriptions), [étude chez Microsoft](contract-points-proofs.md#learning-obstacles) |
+| Opérations décrites | 10 | 15 | Ce texte décide de l'opération appelée | [Descriptions réécrites](contract-points-proofs.md#rewritten-descriptions), [étude chez Microsoft](contract-points-proofs.md#learning-obstacles) |
+| Exemples conformes au contrat | 10 | 20 | Un exemple montre la forme exacte d'un appel | [Exemples ajoutés](contract-points-proofs.md#added-examples), [étude chez Microsoft](contract-points-proofs.md#learning-obstacles) ; [une autre étude](contract-points-proofs.md#improved-descriptions) ne voit pas de perte pour les agents sans eux |
+| Opérations avec un identifiant unique | 5 | non compté | Il devient souvent le nom de l'outil de l'agent | [OpenAPI](contract-points-proofs.md#openapi) |
+| API présentée | non compté | 10 | On sait à quoi sert l'API avant de la lire | [Étude chez Microsoft](contract-points-proofs.md#learning-obstacles) |
+| Résumé et description | 5 | 5 | Le résumé aide à choisir l'opération, la description aide à bien l'appeler | [OpenAPI](contract-points-proofs.md#openapi), [Descriptions réécrites](contract-points-proofs.md#rewritten-descriptions) |
+| OpenAPI 3.1 ou plus récent | 5 | non compté | Depuis la 3.1, les schémas sont ceux de JSON Schema, que les outils des agents lisent tels quels | [OpenAPI 3.1](contract-points-proofs.md#openapi) |
+| Dates avec leur format | 5 | 5 | Sans format, 03/04 est un jour de mars pour les uns et d'avril pour les autres | [RFC 3339](contract-points-proofs.md#rfc-3339), [OpenAPI, data types](contract-points-proofs.md#openapi) |
 | Noms cohérents | non compté | 2 | Un nom se devine d'après les autres | usage |
 | Opérations rangées en groupes | non compté | 2 | On trouve plus vite l'opération cherchée | usage |
 | Lien vers un guide | non compté | 2 | Le guide explique ce que le contrat ne peut pas dire | usage |
@@ -59,38 +62,39 @@ brouillon en vaut 2.
 
 | Critère | Agents | Humains | Pourquoi | Preuve |
 | --- | --- | --- | --- | --- |
-| Réponse de succès décrite | 10 | 10 | On sait ce qui revient sans appeler | [OpenAPI](https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.0.3.md#responses-object) |
-| Adresse de serveur complète | 5 | non compté | Une adresse relative ou absente rend l'appel impossible | [Étude de 80 contrats](https://arxiv.org/html/2507.16044v4) |
-| Méthodes HTTP bien employées | 5 | 5 | Un corps sur un GET peut être ignoré | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.3.1), [105 participants](https://link.springer.com/10.1007/s10664-023-10367-y) |
-| Chemins sans verbe | non compté | 10 | Le chemin nomme la ressource, la méthode l'action | [105 participants](https://link.springer.com/10.1007/s10664-023-10367-y) |
-| Liens entre opérations | 5 | non compté | La réponse montre l'appel suivant | [OpenAPI, Link](https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.0.3.md#link-object) |
-| Listes données par pages | 2 | non compté | Une longue liste se lit morceau par morceau | [AIP-158](https://google.aip.dev/158) |
+| Réponse de succès décrite | 10 | 10 | On sait ce qui revient sans appeler | [OpenAPI](contract-points-proofs.md#openapi) |
+| Adresse de serveur complète | 5 | non compté | Une adresse relative ou absente rend l'appel impossible | [Étude de 80 contrats](contract-points-proofs.md#eighty-contracts) |
+| Méthodes HTTP bien employées | 5 | 5 | Un corps sur un GET peut être ignoré | [RFC 9110](contract-points-proofs.md#rfc-9110), [105 participants](contract-points-proofs.md#rest-rules) |
+| Chemins sans verbe | non compté | 10 | Le chemin nomme la ressource, la méthode l'action | [105 participants](contract-points-proofs.md#rest-rules) |
+| Liens entre opérations | 5 | non compté | La réponse montre l'appel suivant | [OpenAPI, Link](contract-points-proofs.md#openapi) |
+| Listes données par pages | 2 | non compté | Une longue liste se lit morceau par morceau | [AIP-158](contract-points-proofs.md#aip-158) |
+| Une seule façon de paginer | 2 | 2 | Ce qu'on apprend sur une liste sert pour toutes les autres | [AIP-158](contract-points-proofs.md#aip-158) |
 | Serveurs décrits | non compté | 2 | On sait quel serveur sert aux essais et lequel est le vrai | usage |
 
 ### Se rattraper après une erreur
 
 | Critère | Agents | Humains | Pourquoi | Preuve |
 | --- | --- | --- | --- | --- |
-| Erreurs attendues déclarées | 10 | 10 | Sinon l'échec se découvre en production | [OpenAPI](https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.0.3.md#responses-object) |
-| Erreurs stables | 10 | non compté | La cause se lit dans un champ fixe, et l'appel est corrigé | [RFC 9457](https://www.rfc-editor.org/rfc/rfc9457), [erreurs structurées](https://arxiv.org/html/2606.05037v1) |
-| Idempotence | 5 | non compté | Un agent réessaie ; sans clé, il peut payer deux fois | [RFC 9110, § 9.2.2](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2) |
-| Limite d'appels annoncée | 5 | non compté | L'agent sait qu'il doit ralentir | [RFC 6585](https://www.rfc-editor.org/rfc/rfc6585) |
-| Suivi des traitements longs | 5 | non compté | Un `202` ne dit pas si le travail a réussi | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.3) |
-| Doublon prévu à la création | 5 | 5 | Après un doute, l'agent sait si la ressource existe déjà au lieu de la créer encore | [RFC 9110, § 15.5.10](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.5.10) |
-| Délai avant de réessayer | 5 | non compté | L'agent sait combien de temps attendre | [RFC 9110, § 10.2.3](https://www.rfc-editor.org/rfc/rfc9110.html#section-10.2.3), [RFC 6585](https://www.rfc-editor.org/rfc/rfc6585) |
-| Rythme des appels | 2 | non compté | L'agent règle son rythme avant d'être refusé | [brouillon IETF](https://datatracker.ietf.org/doc/draft-ietf-httpapi-ratelimit-headers/) |
+| Erreurs attendues déclarées | 10 | 10 | Sinon l'échec se découvre en production | [OpenAPI](contract-points-proofs.md#openapi) |
+| Erreurs stables | 10 | non compté | La cause se lit dans un champ fixe, et l'appel est corrigé | [RFC 9457](contract-points-proofs.md#rfc-9457), [erreurs structurées](contract-points-proofs.md#structured-errors) |
+| Idempotence | 5 | non compté | Un agent réessaie ; sans clé, il peut payer deux fois | [RFC 9110, § 9.2.2](contract-points-proofs.md#rfc-9110) |
+| Limite d'appels annoncée | 5 | non compté | L'agent sait qu'il doit ralentir | [RFC 6585](contract-points-proofs.md#rfc-6585) |
+| Suivi des traitements longs | 5 | non compté | Un `202` ne dit pas si le travail a réussi | [RFC 9110](contract-points-proofs.md#rfc-9110) |
+| Doublon prévu à la création | 5 | 5 | Après un doute, l'agent sait si la ressource existe déjà au lieu de la créer encore | [RFC 9110, § 15.5.10](contract-points-proofs.md#rfc-9110) |
+| Délai avant de réessayer | 5 | non compté | L'agent sait combien de temps attendre | [RFC 9110, § 10.2.3](contract-points-proofs.md#rfc-9110), [RFC 6585](contract-points-proofs.md#rfc-6585) |
+| Rythme des appels | 2 | non compté | L'agent règle son rythme avant d'être refusé | [brouillon IETF](contract-points-proofs.md#ratelimit-draft) |
 
 ### Agir en sécurité
 
 | Critère | Agents | Humains | Pourquoi | Preuve |
 | --- | --- | --- | --- | --- |
-| Authentification déclarée | 10 | 10 | Personne ne devine quel jeton envoyer | [Étude de 80 contrats](https://arxiv.org/html/2507.16044v4), [OpenAPI](https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.0.3.md#security-requirement-object) |
-| Authentification sûre | 5 | non compté | Un secret dans une adresse finit dans les journaux | [RFC 9700](https://www.rfc-editor.org/rfc/rfc9700) |
-| Droit précis pour chaque opération | 5 | non compté | Un jeton porte le minimum utile | [RFC 9700](https://www.rfc-editor.org/rfc/rfc9700) |
-| Connexion chiffrée | 5 | non compté | Le jeton voyage à chaque appel | [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html#section-4.2.2), [OWASP](https://api-security.owasp.org/editions/2023/en/0x11-t10/) |
-| Agir au nom d'une personne | 5 | non compté | L'agent agit avec les droits de la personne, pas avec les siens | [RFC 6749, § 4.1](https://www.rfc-editor.org/rfc/rfc6749#section-4.1) |
-| Protection contre l'écrasement | 5 | non compté | Deux changements en même temps ne s'effacent pas | [RFC 9110, § 13](https://www.rfc-editor.org/rfc/rfc9110.html#section-13) |
-| Essai à blanc d'un changement | 2 | non compté | L'agent vérifie un changement avant de le faire | [AIP-163](https://google.aip.dev/163) |
+| Authentification déclarée | 10 | 10 | Personne ne devine quel jeton envoyer | [Étude de 80 contrats](contract-points-proofs.md#eighty-contracts), [OpenAPI](contract-points-proofs.md#openapi) |
+| Authentification sûre | 5 | non compté | Un secret dans une adresse finit dans les journaux | [RFC 9700](contract-points-proofs.md#rfc-9700) |
+| Droit précis pour chaque opération | 5 | non compté | Un jeton porte le minimum utile | [RFC 9700](contract-points-proofs.md#rfc-9700) |
+| Connexion chiffrée | 5 | non compté | Le jeton voyage à chaque appel | [RFC 9110](contract-points-proofs.md#rfc-9110), [OWASP](contract-points-proofs.md#owasp) |
+| Agir au nom d'une personne | 5 | non compté | L'agent agit avec les droits de la personne, pas avec les siens | [RFC 6749, § 4.1](contract-points-proofs.md#rfc-6749) |
+| Protection contre l'écrasement | 5 | non compté | Deux changements en même temps ne s'effacent pas | [RFC 9110, § 13](contract-points-proofs.md#rfc-9110) |
+| Essai à blanc d'un changement | 2 | non compté | L'agent vérifie un changement avant de le faire | [AIP-163](contract-points-proofs.md#aip-163) |
 | Actions réversibles | 2 | non compté | Une erreur d'un agent peut être rattrapée | usage |
 | Authentification expliquée | non compté | 2 | On sait comment obtenir un accès | usage |
 
@@ -98,8 +102,8 @@ brouillon en vaut 2.
 
 | Critère | Agents | Humains | Pourquoi | Preuve |
 | --- | --- | --- | --- | --- |
-| Fin de vie annoncée | 5 | 5 | On quitte l'ancienne version avant son arrêt | [RFC 9745](https://www.rfc-editor.org/rfc/rfc9745), [fonctions dépréciées](https://arxiv.org/html/2406.09834v3) |
-| Événements envoyés | 5 | non compté | On est prévenu sans interroger l'API en boucle | [OpenAPI, webhooks](https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.1.1.md#fixed-fields) |
+| Fin de vie annoncée | 5 | 5 | On quitte l'ancienne version avant son arrêt | [RFC 9745](contract-points-proofs.md#rfc-9745), [fonctions dépréciées](contract-points-proofs.md#deprecated-functions) |
+| Événements envoyés | 5 | non compté | On est prévenu sans interroger l'API en boucle | [OpenAPI, webhooks](contract-points-proofs.md#openapi) |
 | Contact | non compté | 2 | On sait à qui poser une question | usage |
 | Licence ou conditions d'usage | non compté | 2 | On sait ce qu'on a le droit de faire de l'API | usage |
 
@@ -131,11 +135,13 @@ Les points suivent la part qui passe, arrondie vers le bas : 7 opérations sur 1
 | Fin de vie annoncée | Opérations dépréciées avec un en-tête `Deprecation` ou `Sunset` sur une réponse |
 | Résumé et description | Opérations avec un `summary` et une `description` différents |
 | OpenAPI 3.1 ou plus récent | La version dans `openapi` est 3.1 ou plus récente |
+| Dates avec leur format | Champs et paramètres de date écrits en texte, reconnus à leur format ou à leur nom comme `createdAt`, avec un `format` ou un `pattern` |
 | Noms cohérents | Tout ou rien : les champs et les paramètres joignent leurs mots d'une seule façon (`claimId`), hors en-têtes et cookies |
 | Opérations rangées en groupes | Opérations avec un tag |
 | Lien vers un guide | `externalDocs` a une adresse |
 | Liens entre opérations | Une réponse a un lien OpenAPI ; demandé quand un POST répond `201` |
 | Listes données par pages | GET qui répondent une liste et prennent une page, une limite ou un curseur |
+| Une seule façon de paginer | Tout ou rien : toutes les listes se parcourent de la même façon, par un curseur, un décalage ou un numéro de page ; demandé à partir de deux listes |
 | Serveurs décrits | Serveurs avec une description |
 | Doublon prévu à la création | POST qui répondent `201` et déclarent `409` ou `4XX` |
 | Délai avant de réessayer | Opérations qui déclarent `429` ou `503`, chacun avec `Retry-After` |
@@ -161,20 +167,20 @@ trouvée : presque tous les critères reposent sur la spécification.
 
 | Critère | Agents | Humains | Pourquoi | Preuve |
 | --- | --- | --- | --- | --- |
-| AsyncAPI 3 | 5 | 5 | Il dit clairement qui envoie et qui reçoit : avant, chaque outil le devinait selon le côté où il lisait le contrat | [AsyncAPI, operation](https://github.com/asyncapi/spec/blob/v3.1.0/spec/asyncapi.md#operationObjectAction) |
-| Canaux décrits | 5 | 10 | On sait quel canal écouter sans demander à l'équipe | [AsyncAPI, channel](https://github.com/asyncapi/spec/blob/v3.1.0/spec/asyncapi.md#channelObjectDescription) |
-| Messages expliqués | 10 | 10 | On choisit le bon message parmi ceux qui se ressemblent | [AsyncAPI, message](https://github.com/asyncapi/spec/blob/v3.1.0/spec/asyncapi.md#messageObject) |
-| Contenus définis | 10 | 10 | Sans schéma, le contenu se découvre au premier message reçu | [AsyncAPI, payload](https://github.com/asyncapi/spec/blob/v3.1.0/spec/asyncapi.md#messageObjectPayload) |
-| Champs décrits | 15 | 10 | La valeur d'un champ se comprend d'après sa description | [Descriptions améliorées](https://arxiv.org/pdf/2602.14878), mesuré sur des appels, pas sur des événements |
-| Exemples conformes | 5 | 10 | Un exemple montre la forme exacte d'un message, sans en attendre un vrai | [Exemples ajoutés](https://arxiv.org/html/2503.14432v2), mesuré sur des appels, pas sur des événements |
-| Opérations expliquées | 10 | 5 | On sait si l'application envoie ou reçoit, et pourquoi | [AsyncAPI, operation](https://github.com/asyncapi/spec/blob/v3.1.0/spec/asyncapi.md#operationObject) |
-| Serveur complet | 5 | 5 | Sans adresse ou sans protocole, rien ne peut se connecter | [AsyncAPI, server](https://github.com/asyncapi/spec/blob/v3.1.0/spec/asyncapi.md#serverObject) |
-| Format du contenu | 5 | non compté | Le contenu se lit avec le bon format au lieu d'être deviné | [AsyncAPI, default content type](https://github.com/asyncapi/spec/blob/v3.1.0/spec/asyncapi.md#defaultContentTypeString) |
-| Réglages du protocole | 2 | non compté | Une clé ou une file oubliée change l'ordre ou la livraison des messages | [AsyncAPI, bindings](https://github.com/asyncapi/spec/blob/v3.1.0/spec/asyncapi.md#definitionsBindings) |
-| Messages suivis | 5 | non compté | On retrouve la réponse à un message, et on suit une panne de bout en bout | [AsyncAPI, correlation](https://github.com/asyncapi/spec/blob/v3.1.0/spec/asyncapi.md#correlationIdObject) |
-| Doublons reconnus | 5 | non compté | Un même message peut être livré deux fois : son identifiant évite de le traiter deux fois | [CloudEvents](https://github.com/cloudevents/spec/blob/main/cloudevents/spec.md#id) |
-| Accès déclaré | 10 | 10 | Personne ne devine quel compte utiliser | [AsyncAPI, security](https://github.com/asyncapi/spec/blob/v3.1.0/spec/asyncapi.md#serverObjectSecurity) |
-| Connexion chiffrée | 5 | non compté | Le compte et les messages traversent le réseau : sans chiffrement, ils peuvent être lus | [AsyncAPI, protocol](https://github.com/asyncapi/spec/blob/v3.1.0/spec/asyncapi.md#serverObjectProtocol) |
+| AsyncAPI 3 | 5 | 5 | Il dit clairement qui envoie et qui reçoit : avant, chaque outil le devinait selon le côté où il lisait le contrat | [AsyncAPI, operation](contract-points-proofs.md#asyncapi) |
+| Canaux décrits | 5 | 10 | On sait quel canal écouter sans demander à l'équipe | [AsyncAPI, channel](contract-points-proofs.md#asyncapi) |
+| Messages expliqués | 10 | 10 | On choisit le bon message parmi ceux qui se ressemblent | [AsyncAPI, message](contract-points-proofs.md#asyncapi) |
+| Contenus définis | 10 | 10 | Sans schéma, le contenu se découvre au premier message reçu | [AsyncAPI, payload](contract-points-proofs.md#asyncapi) |
+| Champs décrits | 15 | 10 | La valeur d'un champ se comprend d'après sa description | [Descriptions améliorées](contract-points-proofs.md#improved-descriptions), mesuré sur des appels, pas sur des événements |
+| Exemples conformes | 5 | 10 | Un exemple montre la forme exacte d'un message, sans en attendre un vrai | [Exemples ajoutés](contract-points-proofs.md#added-examples), mesuré sur des appels, pas sur des événements |
+| Opérations expliquées | 10 | 5 | On sait si l'application envoie ou reçoit, et pourquoi | [AsyncAPI, operation](contract-points-proofs.md#asyncapi) |
+| Serveur complet | 5 | 5 | Sans adresse ou sans protocole, rien ne peut se connecter | [AsyncAPI, server](contract-points-proofs.md#asyncapi) |
+| Format du contenu | 5 | non compté | Le contenu se lit avec le bon format au lieu d'être deviné | [AsyncAPI, default content type](contract-points-proofs.md#asyncapi) |
+| Réglages du protocole | 2 | non compté | Une clé ou une file oubliée change l'ordre ou la livraison des messages | [AsyncAPI, bindings](contract-points-proofs.md#asyncapi) |
+| Messages suivis | 5 | non compté | On retrouve la réponse à un message, et on suit une panne de bout en bout | [AsyncAPI, correlation](contract-points-proofs.md#asyncapi) |
+| Doublons reconnus | 5 | non compté | Un même message peut être livré deux fois : son identifiant évite de le traiter deux fois | [CloudEvents](contract-points-proofs.md#cloudevents) |
+| Accès déclaré | 10 | 10 | Personne ne devine quel compte utiliser | [AsyncAPI, security](contract-points-proofs.md#asyncapi) |
+| Connexion chiffrée | 5 | non compté | Le compte et les messages traversent le réseau : sans chiffrement, ils peuvent être lus | [AsyncAPI, protocol](contract-points-proofs.md#asyncapi) |
 | Contact | non compté | 2 | On sait à qui poser une question | usage |
 | Licence ou conditions d'usage | non compté | 2 | On sait ce qu'on a le droit de faire des événements | usage |
 
