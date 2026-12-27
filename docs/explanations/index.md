@@ -12,3 +12,5 @@ Understand why API Foundry works the way it does.
 - [When the contract and the traffic disagree](contract-and-traffic.md): why API Foundry shows a gap and never picks the
   winner.
 - [Why a person always decides](why-a-person-decides.md): what a team can automate, and what stays reviewed.
+- [What the points of a contract judge](what-the-points-judge.md): how they differ from the audit, and when a status rises
+  or falls.

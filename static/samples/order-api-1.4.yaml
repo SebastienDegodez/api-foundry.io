@@ -1,0 +1,89 @@
+openapi: 3.0.3
+info:
+  title: Order API
+  version: "1.4"
+  description: Create an order for a customer.
+paths:
+  /orders:
+    post:
+      operationId: createOrder
+      summary: Create an order
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/OrderRequest"
+            example:
+              customer:
+                email: lea.durand@example.com
+              reference: ORD-104233
+      responses:
+        "201":
+          description: The created order
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Order"
+              example:
+                id: C-1042
+                status: PENDING
+        "400":
+          description: The order is invalid
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Problem"
+              example:
+                title: Invalid order
+                status: 400
+components:
+  schemas:
+    OrderRequest:
+      type: object
+      required:
+        - customer
+      properties:
+        customer:
+          type: object
+          description: The person who pays the order.
+          required:
+            - email
+          properties:
+            email:
+              type: string
+              format: email
+              description: The address the confirmation is sent to.
+        reference:
+          type: string
+          pattern: "^ORD-[0-9]{6}$"
+          description: The number of the order in the shop, when it has one already.
+    Order:
+      type: object
+      required:
+        - id
+        - status
+      properties:
+        id:
+          type: string
+          pattern: "^C-[0-9]+$"
+          description: The number to give to follow the order.
+        status:
+          type: string
+          description: PENDING until the payment is received, then PAID.
+          enum:
+            - PENDING
+            - PAID
+    Problem:
+      type: object
+      required:
+        - title
+        - status
+      properties:
+        title:
+          type: string
+          maxLength: 80
+          description: What went wrong, in a few words.
+        status:
+          type: integer
+          description: The HTTP status, repeated.

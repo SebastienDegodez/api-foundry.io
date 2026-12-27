@@ -14,3 +14,5 @@ Comprenez pourquoi API Foundry marche ainsi.
   gagnant.
 - [Pourquoi une personne décide toujours](why-a-person-decides.md) : ce qu'une équipe peut automatiser, et ce qui reste
   relu.
+- [Ce que jugent les points d'un contrat](what-the-points-judge.md) : en quoi ils diffèrent de l'audit, et quand un statut
+  monte ou descend.

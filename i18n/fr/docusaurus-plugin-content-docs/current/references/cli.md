@@ -32,7 +32,7 @@ Pour `generate` et `audit`, `--contract` prend un chemin de fichier, ou `microck
 | `foundry divergences` | Liste les écarts entre les contrats et leur trafic |
 | `foundry workflows` | Construit des workflows Arazzo depuis le trafic, ou complète les exemples d'un document Arazzo |
 | `foundry correction` | Prévisualise la version corrigée d'un contrat audité ; `--open` ouvre sa pull request |
-| `foundry apis` | Liste les API du catalogue |
+| `foundry apis` | Liste les API du catalogue, avec le [statut](contract-points.md) de chaque contrat |
 | `foundry call` | Appelle une opération sur sa simulation, ou sur son environnement de test avec `--target recette` |
 | `foundry client generate` | Génère le client typé d'une API du catalogue, dirigé vers son mock |
 | `foundry migrate` | Liste les lignes de votre code touchées par un changement cassant ; `--apply` écrit les corrections |

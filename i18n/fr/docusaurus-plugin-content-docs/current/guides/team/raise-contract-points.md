@@ -1,0 +1,81 @@
+---
+title: "Augmenter les points de votre API"
+description: "Trouver ce qui apporte le plus de points à un contrat, le corriger et vérifier le nouveau statut."
+sidebar_position: 3
+---
+
+# Augmenter les points de votre API
+
+Corrigez d'abord ce qui aide le plus les agents et les personnes qui appellent votre API.
+
+## Prérequis
+
+- Un contrat OpenAPI, importé dans Microcks et présent dans le catalogue.
+- Votre équipe possède l'API. Les autres personnes de l'entreprise lisent les totaux et le statut, pas ce qu'il faut corriger.
+
+## 1. Lire ce qu'il faut corriger
+
+Ouvrez l'API dans le **Catalogue**, puis l'onglet **Qualité**. **Comment gagner des points** donne les trois
+corrections qui rapportent le plus. Cliquez sur l'une d'elles pour ouvrir son critère.
+
+En dessous, le détail va famille par famille. Chaque critère dit **Acquis**, **Partiel** ou **À faire** ; ouvrez-le pour lire
+pourquoi il compte, quoi faire et les endroits du contrat. Un bonus que vous n'avez pas dit **En plus** : son absence ne coûte
+rien.
+
+Une correction marquée **Débloque le statut** correspond à une limite : le statut reste plus bas tant que vous ne la
+corrigez pas, quels que soient les points.
+
+## 2. Corriger le contrat
+
+Changez le contrat dans son dépôt, pas dans Microcks. Ces quatre corrections apportent souvent le plus de points :
+
+| À corriger | Dans le contrat |
+| --- | --- |
+| Un champ sans description | `description`, sur le champ ou sur son schéma |
+| Une règle écrite seulement en toutes lettres | `enum`, `pattern`, `format` ou `maxLength` |
+| Un contenu sans exemple | `example` ou `examples`, accepté par le schéma |
+| Une opération sans ses erreurs attendues | les réponses `400`, `401`, `403` et `404` qui s'appliquent |
+
+Pour les exemples, **Générer les exemples**, dans leur critère, ouvre l'écran qui en propose. Des exemples gardés dans un fichier
+à part pour Microcks ne comptent pas : les points ne regardent que le contrat.
+
+## 3. Vérifier les points
+
+Importez le nouveau contrat dans Microcks comme d'habitude, puis rouvrez **Opérations** et **Qualité**. Les points
+sont comptés quand un membre de l'équipe propriétaire ouvre la page. **Pourquoi la note a bougé** nomme chaque critère qui a changé,
+une fois sa ligne ouverte.
+
+Les autres personnes de l'entreprise voient ensuite le nouveau statut tout de suite. Si personne de votre équipe n'ouvre la
+page, il change la prochaine fois que le catalogue lit Microcks.
+
+## 4. Suivre plusieurs API
+
+- Dans le **Catalogue**, réglez **Trier** sur **note pour les agents** ou **note pour les humains**.
+- Dans un terminal, `foundry apis` montre le statut pour les agents de chaque API, et `foundry apis --json` donne les deux.
+- Votre agent, connecté à API Foundry, lit les points et ce qu'il faut corriger avec l'outil `get_contract_score`.
+
+## En cas de problème
+
+### L'API n'affiche pas de points
+
+Elle n'a pas de contrat OpenAPI, ou pas d'équipe propriétaire. Les points ne couvrent ni les API d'événements, ni GraphQL, ni
+gRPC.
+
+### Les points n'ont pas bougé après l'import
+
+Vérifiez la version sous les totaux. La page note la version la plus récente que Microcks sert : un numéro plus ancien ne la
+remplace pas.
+
+Les derniers points restent aussi quand le nouveau contrat est illisible, ou quand Microcks met trop de temps à répondre. Dans
+le second cas, rouvrez la page.
+
+### Le statut dit « à confirmer »
+
+La grille demande plus qu'avant. La page donne le dernier jour du statut, et ce qu'il faut pour le garder.
+
+## Et ensuite
+
+- [Points d'un contrat](../../references/contract-points.md) : chercher ce que chaque critère vérifie.
+- [Ce que jugent les points d'un contrat](../../explanations/what-the-points-judge.md) : comprendre quand un statut monte ou
+  descend.
+- [Choisir les règles d'audit de votre équipe](choose-audit-rules.md) : demander plus que la grille, avec vos propres règles.

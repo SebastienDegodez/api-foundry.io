@@ -24,6 +24,8 @@ Vous découvrez API Foundry ? Commencez par le [Démarrage rapide](../tutorials/
 - [Choisir les règles d'audit de votre équipe](team/choose-audit-rules.md) : changer un niveau, ou activer les règles de
   sécurité.
 - [Utiliser les valeurs de votre équipe](team/use-team-values.md) : faire ressembler les exemples à votre domaine.
+- [Augmenter les points de votre API](team/raise-contract-points.md) : corriger d'abord ce qui aide le plus ceux qui
+  l'appellent.
 
 ## Trafic
 
