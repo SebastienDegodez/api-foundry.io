@@ -18,8 +18,8 @@ Corrigez d'abord ce qui aide le plus les agents et les personnes qui appellent v
 Ouvrez l'API dans le **Catalogue**, puis l'onglet **Qualité**. **Comment gagner des points** liste les corrections, la plus
 utile d'abord. Chaque ligne donne les points pour les agents et pour les humains, et les endroits du contrat.
 
-Une ligne marquée **Débloque le statut** correspond à une limite : le statut reste plus bas tant que vous ne la corrigez pas, quels que
-soient les points.
+Une ligne marquée **Débloque le statut** correspond à une limite : le statut reste plus bas tant que vous ne la
+corrigez pas, quels que soient les points.
 
 ## 2. Corriger le contrat
 
@@ -32,20 +32,20 @@ Changez le contrat dans son dépôt, pas dans Microcks. Ces quatre corrections a
 | Un contenu sans exemple | `example` ou `examples`, accepté par le schéma |
 | Une opération sans ses erreurs attendues | les réponses `400`, `401`, `403` et `404` qui s'appliquent |
 
-Pour les exemples, **Générer les exemples** ouvre l'écran qui en propose. Des exemples gardés dans un fichier à part pour Microcks ne
-comptent pas : les points ne regardent que le contrat.
+Pour les exemples, **Générer les exemples** ouvre l'écran qui en propose. Des exemples gardés dans un fichier
+à part pour Microcks ne comptent pas : les points ne regardent que le contrat.
 
 ## 3. Vérifier les points
 
-Importez le nouveau contrat dans Microcks comme d'habitude, puis rouvrez **Qualité**. Les points sont comptés quand un membre
-de l'équipe propriétaire ouvre la page. **Pourquoi la note a bougé** nomme chaque critère qui a changé.
+Importez le nouveau contrat dans Microcks comme d'habitude, puis rouvrez **Opérations** et **Qualité**. Les points
+sont comptés quand un membre de l'équipe propriétaire ouvre la page. **Pourquoi la note a bougé** nomme chaque critère qui a changé.
 
 Les autres personnes de l'entreprise voient ensuite le nouveau statut tout de suite. Si personne de votre équipe n'ouvre la
 page, il change la prochaine fois que le catalogue lit Microcks.
 
 ## 4. Suivre plusieurs API
 
-- Dans le **Catalogue**, triez les API par points.
+- Dans le **Catalogue**, réglez **Trier** sur **note pour les agents** ou **note pour les humains**.
 - Dans un terminal, `foundry apis` montre le statut pour les agents de chaque API, et `foundry apis --json` donne les deux.
 - Votre agent, connecté à API Foundry, lit les points et ce qu'il faut corriger avec l'outil `get_contract_score`.
 
@@ -60,6 +60,9 @@ gRPC.
 
 Vérifiez la version sous les totaux. La page note la version la plus récente que Microcks sert : un numéro plus ancien ne la
 remplace pas.
+
+Les derniers points restent aussi quand le nouveau contrat est illisible, ou quand Microcks met trop de temps à répondre. Dans
+le second cas, rouvrez la page.
 
 ### Le statut dit « à confirmer »
 

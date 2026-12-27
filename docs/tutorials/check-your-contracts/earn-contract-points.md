@@ -99,7 +99,7 @@ curl -fsSLO https://raw.githubusercontent.com/SebastienDegodez/api-foundry.io/ma
 curl -F "file=@order-api-1.6.yaml" "http://localhost:8585/api/artifact/upload?mainArtifact=true"
 ```
 
-Open **Operations**, then **Quality**. The agents read **125 / 125, Agentic native**, and the humans **105 / 105, Exemplary**.
+Open **Operations**, then **Quality**. The agents reach **125 / 125, Agentic native**, and the humans **105 / 105, Exemplary**.
 
 The total for the agents grew from 115 to 125. Now that the contract declares an address and a scheme, there is something to
 judge: is the connection encrypted, and is the authentication safe?

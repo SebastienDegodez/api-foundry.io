@@ -86,25 +86,25 @@ Les points suivent la part qui passe, arrondie vers le bas : 7 opérations sur 1
 
 | Critère | Ce qui est compté |
 | --- | --- |
-| Valeurs permises indiquées | Champs et paramètres au schéma précis : `enum`, `format`, `pattern`, `maxLength`, un nombre, un booléen, un objet avec ses propriétés |
+| Valeurs permises indiquées | Champs et paramètres au schéma précis : `enum`, `const`, `format`, `pattern`, `maxLength`, un nombre, un booléen, un objet avec ses propriétés, une liste de ceux-ci. Un contenu JSON sans schéma compte comme un champ de plus, non précis |
 | Champs et paramètres décrits | Champs et paramètres avec une description, la leur ou celle de leur schéma |
-| Opérations décrites | Opérations avec un `summary` ou une `description` qu'aucune autre n'a |
-| Exemples conformes au contrat | Contenus des requêtes et des réponses avec un exemple, tous acceptés par le schéma |
+| Opérations décrites | Opérations dont le `summary`, à défaut la `description`, n'est celui d'aucune autre, sans tenir compte de la casse ni de la ponctuation |
+| Exemples conformes au contrat | Contenus des requêtes et des réponses avec un exemple, dont tous les exemples sont acceptés par le schéma |
 | Opérations avec un identifiant unique | Opérations avec un `operationId` qu'aucune autre n'a |
 | API présentée | `info.description` est présent |
 | Réponse de succès décrite | Opérations avec une réponse `2xx` dont les contenus JSON ont un schéma ; le `200` d'un GET doit avoir un contenu |
 | Adresse de serveur complète | Serveurs dont l'`url` commence par `http://` ou `https://`, leurs variables ayant une valeur par défaut |
 | Méthodes HTTP bien employées | Opérations autres qu'un GET, un HEAD ou un DELETE avec un corps de requête |
 | Chemins sans verbe | Opérations dont le chemin n'a pas de segment qui commence par le mot `get`, `create`, `update` ou `delete` |
-| Erreurs attendues déclarées | Opérations qui déclarent chaque erreur attendue : `400` pour un corps avec des contraintes, `401` si elle est protégée, `403` si un droit est nommé, `404` si le chemin nomme une ressource |
+| Erreurs attendues déclarées | Opérations qui déclarent chaque erreur attendue : `400` pour un corps avec des contraintes, `401` si l'opération est protégée, `403` si un droit est nommé, `404` si le chemin a un paramètre ; une plage comme `4XX` compte |
 | Erreurs stables | Tous les points pour des erreurs en `application/problem+json`, la moitié pour un schéma commun |
 | Idempotence | POST qui répondent `201` ou `202` avec un paramètre dont le nom contient `idempoten` |
 | Limite d'appels annoncée | POST, PUT, PATCH et DELETE qui déclarent `429` ou `4XX` |
 | Suivi des traitements longs | Réponses `202` avec un en-tête `Location` ou un lien OpenAPI |
-| Authentification déclarée | Opérations avec un `security` qui nomme des schémas déclarés, ou `security: []` si elle est publique |
+| Authentification déclarée | Opérations avec un `security` qui nomme des schémas déclarés, ou `security: []` si l'opération est publique |
 | Authentification sûre | Schémas de sécurité sans flux `password` ni `implicit`, et sans clé dans l'adresse |
 | Droit précis pour chaque opération | Opérations sous OAuth 2.0 ou OpenID Connect qui nomment un scope |
-| Connexion chiffrée | Adresses complètes en `https`, ou sur `localhost` |
+| Connexion chiffrée | Adresses complètes en `https`, ou sur la machine elle-même (`localhost`, `127.0.0.1`) |
 | Fin de vie annoncée | Opérations dépréciées avec un en-tête `Deprecation` ou `Sunset` sur une réponse |
 
 - Un champ compte une fois, là où il est déclaré, quel que soit le nombre d'opérations qui l'utilisent.
@@ -138,13 +138,15 @@ Chacun donne 2 points. Son absence ne coûte rien, et le total ne dépasse jamai
 | Lecteur | Ce qu'il lit |
 | --- | --- |
 | L'équipe propriétaire, et ses agents | Les deux totaux, chaque critère, quoi corriger, pourquoi la note a bougé |
-| Les autres personnes de l'entreprise | Les deux totaux, le statut, et quand la note a bougé |
+| Les autres personnes de l'entreprise | Les deux totaux avec leur statut, quand et pourquoi ils ont bougé, sans les critères |
 | Une entreprise partenaire, un visiteur non connecté | Rien |
 
 Une API sans équipe propriétaire n'affiche pas de points. Une API d'événements, GraphQL ou gRPC non plus.
 
 ## Voir aussi
 
-- [Gagner les points d'un contrat](../tutorials/check-your-contracts/earn-contract-points.md)
-- [Ce que jugent les points d'un contrat](../explanations/what-the-points-judge.md)
-- [Règles d'audit](audit-rules.md)
+- [Gagner les points d'un contrat](../tutorials/check-your-contracts/earn-contract-points.md) : faire passer un contrat de
+  56 % à 100 % sur l'exemple.
+- [Ce que jugent les points d'un contrat](../explanations/what-the-points-judge.md) : comprendre quand un statut monte ou
+  descend.
+- [Règles d'audit](audit-rules.md) : chercher les règles que votre équipe peut choisir.

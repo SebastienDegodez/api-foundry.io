@@ -86,9 +86,9 @@ The points follow the share that passes, rounded down: 7 operations out of 10 gi
 
 | Criterion | What is counted |
 | --- | --- |
-| Permitted values stated | Fields and parameters with a precise schema: `enum`, `format`, `pattern`, `maxLength`, a number, a boolean, an object with its properties |
+| Permitted values stated | Fields and parameters with a precise schema: `enum`, `const`, `format`, `pattern`, `maxLength`, a number, a boolean, an object with its properties, a list of these. A JSON content without schema counts as one field more, not precise |
 | Fields and parameters described | Fields and parameters with a description, their own or that of their schema |
-| Operations described | Operations with a `summary` or a `description` that no other operation has |
+| Operations described | Operations whose `summary`, or `description` when they have none, is no other operation's, whatever its case and punctuation |
 | Examples that match the contract | Contents of the requests and responses with an example, all accepted by the schema |
 | Operations with a unique identifier | Operations with an `operationId` that no other has |
 | API presented | `info.description` is there |
@@ -96,7 +96,7 @@ The points follow the share that passes, rounded down: 7 operations out of 10 gi
 | Complete server address | Servers whose `url` starts with `http://` or `https://`, their variables having a default value |
 | HTTP methods used as defined | Operations other than a GET, a HEAD or a DELETE with a request body |
 | Paths without a verb | Operations whose path has no segment starting with the word `get`, `create`, `update` or `delete` |
-| Expected errors declared | Operations that declare each error expected of them: `400` for a body with constraints, `401` when secured, `403` when a right is named, `404` when the path names a resource |
+| Expected errors declared | Operations that declare each error expected of them: `400` for a body with constraints, `401` when secured, `403` when a right is named, `404` when the path has a parameter; a range such as `4XX` counts |
 | Stable errors | All the points for errors in `application/problem+json`, half for one shared schema |
 | Idempotency | POST answering `201` or `202` with a parameter whose name contains `idempoten` |
 | Call limit announced | POST, PUT, PATCH and DELETE that declare `429` or `4XX` |
@@ -104,7 +104,7 @@ The points follow the share that passes, rounded down: 7 operations out of 10 gi
 | Authentication declared | Operations with a `security` that names declared schemes, or `security: []` for a public one |
 | Safe authentication | Security schemes without `password` nor `implicit` flow, and without a key in the query |
 | A precise right for each operation | Operations under OAuth 2.0 or OpenID Connect that name a scope |
-| Encrypted connection | Complete addresses in `https`, or on `localhost` |
+| Encrypted connection | Complete addresses in `https`, or on the machine itself (`localhost`, `127.0.0.1`) |
 | End of life announced | Deprecated operations with a `Deprecation` or `Sunset` header on a response |
 
 - A field counts once, where it is declared, however many operations use it.
@@ -138,13 +138,14 @@ Each one gives 2 points. Its absence costs nothing, and the total never goes bey
 | Reader | What they read |
 | --- | --- |
 | The owner team, and its agents | Both totals, each criterion, what to correct, why the points moved |
-| Anyone else in the company | Both totals, the status, and when the points moved |
+| Anyone else in the company | Both totals with their status, when and why they moved, without the criteria |
 | A partner company, a visitor who is not signed in | Nothing |
 
 An API without owner team shows no points. Neither does an API of events, GraphQL or gRPC.
 
 ## See also
 
-- [Earn the points of a contract](../tutorials/check-your-contracts/earn-contract-points.md)
-- [What the points of a contract judge](../explanations/what-the-points-judge.md)
-- [Audit rules](audit-rules.md)
+- [Earn the points of a contract](../tutorials/check-your-contracts/earn-contract-points.md): take a contract from 56% to 100%
+  on the sample.
+- [What the points of a contract judge](../explanations/what-the-points-judge.md): understand when a status rises or falls.
+- [Audit rules](audit-rules.md): look up the rules your team can choose.

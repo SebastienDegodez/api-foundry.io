@@ -36,7 +36,7 @@ Microcks do not count: the points look at the contract alone.
 
 ## 3. Check the points
 
-Import the new contract in Microcks as you do today, then open **Quality** again. The points are counted when a member of the
+Import the new contract in Microcks as you do today, then open **Operations** and **Quality** again. The points are counted when a member of the
 owner team opens the page. **Why the points moved** names each criterion that changed.
 
 The other people of the company see the new status at once after that. When nobody of your team opens the page, it changes the
@@ -44,7 +44,7 @@ next time the catalogue reads Microcks.
 
 ## 4. Follow several APIs
 
-- In the **Catalogue**, sort the APIs by points.
+- In the **Catalogue**, set **Sort** to **points for the agents** or **points for the humans**.
 - In a terminal, `foundry apis` shows the status for the agents of each API, and `foundry apis --json` gives both.
 - Your own agent, connected to API Foundry, reads the points and what to correct with the tool `get_contract_score`.
 
@@ -58,6 +58,9 @@ It has no OpenAPI contract, or it has no owner team. The points cover neither th
 
 Check the version under the totals. The page scores the most recent version that Microcks serves: an older number does not
 replace it.
+
+The last points also stay when the new contract cannot be read, or when Microcks takes too long to answer. In the second
+case, open the page again.
 
 ### The status says « to confirm »
 

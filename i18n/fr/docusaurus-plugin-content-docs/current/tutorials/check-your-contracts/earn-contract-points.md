@@ -99,7 +99,7 @@ curl -fsSLO https://raw.githubusercontent.com/SebastienDegodez/api-foundry.io/ma
 curl -F "file=@order-api-1.6.yaml" "http://localhost:8585/api/artifact/upload?mainArtifact=true"
 ```
 
-Ouvrez **Opérations**, puis **Qualité**. Les agents lisent **125 / 125, Agentic native**, et les humains **105 / 105,
+Ouvrez **Opérations**, puis **Qualité**. Les agents atteignent **125 / 125, Agentic native**, et les humains **105 / 105,
 Exemplaire**.
 
 Le total des agents est passé de 115 à 125. Maintenant que le contrat déclare une adresse et une authentification, il y a

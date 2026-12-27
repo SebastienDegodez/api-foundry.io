@@ -65,6 +65,7 @@ answer.
 
 ## See also
 
-- [Contract points](../references/contract-points.md)
-- [Earn the points of a contract](../tutorials/check-your-contracts/earn-contract-points.md)
-- [Audit rules](../references/audit-rules.md)
+- [Contract points](../references/contract-points.md): look up each criterion, its proof and its check.
+- [Earn the points of a contract](../tutorials/check-your-contracts/earn-contract-points.md): correct a contract on the
+  sample.
+- [Audit rules](../references/audit-rules.md): look up what each rule finds.

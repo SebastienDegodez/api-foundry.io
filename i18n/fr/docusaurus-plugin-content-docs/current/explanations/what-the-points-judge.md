@@ -65,6 +65,7 @@ répondent les tests de Microcks.
 
 ## Voir aussi
 
-- [Points d'un contrat](../references/contract-points.md)
-- [Gagner les points d'un contrat](../tutorials/check-your-contracts/earn-contract-points.md)
-- [Règles d'audit](../references/audit-rules.md)
+- [Points d'un contrat](../references/contract-points.md) : chercher chaque critère, sa preuve et sa vérification.
+- [Gagner les points d'un contrat](../tutorials/check-your-contracts/earn-contract-points.md) : corriger un contrat sur
+  l'exemple.
+- [Règles d'audit](../references/audit-rules.md) : chercher ce que chaque règle trouve.
