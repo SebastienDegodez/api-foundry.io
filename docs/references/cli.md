@@ -17,7 +17,7 @@ They read files, or an API imported in Microcks, and need no API Foundry server.
 | Command | What it does |
 | --- | --- |
 | `foundry generate` | Generates the examples of a contract and checks them |
-| `foundry audit` | Audits a contract with the built-in ruleset, and writes a SARIF 2.1.0 report with `--sarif` |
+| `foundry audit` | Audits a contract with the built-in ruleset, or the one of a team, and writes a SARIF 2.1.0 report with `--sarif` |
 | `foundry client generate --contract` | Generates the typed client of a contract, from a file or an `https` address |
 
 For `generate` and `audit`, `--contract` takes a file path, or `microcks:<API name>:<version>`.
@@ -53,6 +53,14 @@ For `generate` and `audit`, `--contract` takes a file path, or `microcks:<API na
 | `--out` | `files`, or `zip` for one archive | `files` |
 | `--merge-into` | The examples file the new examples are added to; not with `--out zip` | none |
 | `--report-json` | Where to write the report for a machine; `--report-schema` prints its schema | none |
+
+## Options of `foundry audit`
+
+| Option | Meaning | Default |
+| --- | --- | --- |
+| `--contract` | The contract file, or `microcks:<API name>:<version>` | required |
+| `--team-space` | The folder holding `.foundry/`, whose audit rules apply | none: `foundry v1` |
+| `--sarif` | Where to write the SARIF report | none |
 
 ## Options of `foundry client generate`
 

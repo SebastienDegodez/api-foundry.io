@@ -36,7 +36,18 @@ Each line gives the level, the rule and its version, the operation and its line 
 
 The command exits with `2` when a finding is an error, which fails the step. Warnings alone exit with `0`.
 
-## 2. Publish the findings
+## 2. Apply the rules of your team
+
+Give the folder that holds the `.foundry/` of your team. Its name is the name of the team space.
+
+```sh
+foundry audit --contract orders.yaml --team-space payments-team --sarif orders.sarif
+```
+
+The first line names the ruleset of your team, such as `payments-team v3`. The levels you chose apply, and so do the
+security rules when `sets` names `security`. Without `--team-space`, the ruleset is `foundry v1`.
+
+## 3. Publish the findings
 
 Upload `orders.sarif` to your code review tool, even when the audit fails. On GitHub Actions:
 
@@ -58,10 +69,13 @@ steps:
 
 ### The screen and the pipeline do not find the same things
 
-Your team has its own `.foundry/rules/audit.yaml`. The screen reads it; the command line always runs
-the built-in ruleset, `foundry v1`.
+The pipeline runs without `--team-space`, so it applies `foundry v1`. Give the folder of your team: the first line of the
+output then names the same ruleset as the screen.
 
-So the pipeline never reports the security rules. To keep those findings, open **Audit** and click **Download SARIF**.
+### The command exits with `64` or `1`
+
+`64`: the folder does not hold `.foundry/`, or its name is not a team space name. `1`: `.foundry/rules/audit.yaml` cannot be
+read, or names a rule, a set or a level that does not exist. The message names it.
 
 ## Next steps
 

@@ -47,7 +47,7 @@ What these rules leave out:
 | Limit | Consequence |
 | --- | --- |
 | They read the contract and never call the API | A declared 403 does not prove that the code refuses anyone |
-| `unbounded-inputs` and `url-inputs` do not follow a `$ref` to a schema | They miss a request body described under `components/schemas` |
+| `unbounded-inputs` and `url-inputs` follow a `$ref` inside the document only | They miss a request body described in another file |
 | `url-inputs` reads names: `url`, `uri`, `callback`, `webhook` or `redirect` as the last word | It misses an address called `target` |
 | No security finding is corrected for you | You change the contract, then run the audit again |
 
@@ -68,8 +68,8 @@ levels:
 | `sets` | `security` | none |
 | `levels.<rule>` | `error`, `warning`, `disabled` | the level above |
 
-An unknown name is refused, never ignored. The **Audit** screen applies this file; `foundry audit` always runs
-`foundry v1`.
+An unknown name is refused, never ignored. The **Audit** screen applies this file, and so does `foundry audit` with
+`--team-space`.
 
 ## See also
 
