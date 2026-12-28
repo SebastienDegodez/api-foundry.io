@@ -236,7 +236,7 @@ change ni les points du contrat ni le statut.
 | Équipe propriétaire connue | 5 | Une équipe possède l'API |
 | Client typé | 5 | Un dépôt SDK est relié à l'API |
 
-Une API peut y gagner 45 points, ou 40 sans version précédente. La carte du catalogue montre aussi ce total.
+Une API peut y gagner 45 points, ou 40 sans version précédente.
 
 ## Qui lit quoi
 
