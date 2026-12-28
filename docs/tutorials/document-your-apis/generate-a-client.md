@@ -19,11 +19,11 @@ The client calls the mock first, so you can start before the real API is ready.
 ## 1. Copy the command
 
 1. Open http://localhost:8084, signed in as `karim`, password `karim-password`.
-2. Open **Catalogue**, then click **Operations** on the card `Underwriting cases`.
+2. Open **Catalogue**, then click the card `Underwriting cases`.
 3. Open the tab **SDK**.
 4. Click **Copy the command**.
 
-![The SDK tab: the .NET client is ready, with the command to copy and what the client is made from](../../../static/img/en/portal-sdk.png)
+![The SDK tab: a card per language, C# chosen, the command to copy and what the client is made from](../../../static/img/en/portal-sdk.png)
 
 The command is short:
 

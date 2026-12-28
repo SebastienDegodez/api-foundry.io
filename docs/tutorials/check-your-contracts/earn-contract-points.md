@@ -21,8 +21,9 @@ the sample already holds. You correct what the page asks for, and read the point
 
 1. Open http://localhost:8084. Sign out if you are still `karim`, then sign in as `nadia`, password `nadia-password`. Her
    team, `payments-team`, owns Order API.
-2. Open **Catalogue**. The card of **Order API** shows « Agents Machine-readable · 46% » and « Humans Almost ready · 65% ».
-3. Click **Operations** on that card, then open the tab **Quality**.
+2. Open **Catalogue**, then **Quality**, at the top. The row of **Order API** shows « Machine-readable · 46% » under
+   **Agent points** and « Almost ready · 65% » under **Human points**.
+3. Click **Order API**. Its page opens on the tab **Quality**.
 
 The page gives both totals, then **Correct first**: the correction that brings the most. **Where the points are** follows, with
 one bar for the agents and one for the humans in each family of criteria.

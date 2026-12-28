@@ -235,7 +235,7 @@ changes neither the points of the contract nor the status.
 | Owner team known | 5 | A team owns the API |
 | Typed client | 5 | An SDK repository is linked to the API |
 
-An API can gain 45 points there, or 40 without a previous version. The card of the catalogue shows the total too.
+An API can gain 45 points there, or 40 without a previous version.
 
 ## Who reads what
 

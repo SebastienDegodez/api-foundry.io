@@ -22,12 +22,15 @@ une page avec ses opérations, ses exemples relus et son mock.
 1. Ouvrez http://localhost:8084 et connectez-vous avec `karim`, mot de passe `karim-password`.
 2. Ouvrez **Catalogue**.
 
-![Le catalogue : une carte par API, avec ce que l'on sait de son trafic, de ses exemples et de son audit](../../../../../../static/img/fr/portal-catalogue.png)
+![Le catalogue : une carte par API, avec son nom, son type, son équipe et sa version](../../../../../../static/img/fr/portal-catalogue.png)
 
-Chaque carte dit ce qui est vérifié : le trafic vu, les exemples livrés, l'audit. Vos cartes peuvent différer un peu,
-selon les tutoriels que vous avez déjà faits.
+Chaque carte dit de quelle API il s'agit : son nom, son type, son équipe et sa version. Vos cartes peuvent différer un peu,
+selon les tutoriels que vous avez déjà faits. Une carte n'a qu'une alerte, « changement cassant », quand une version proposée
+casse un consommateur.
 
-Sur la carte `Underwriting cases`, cliquez sur **Opérations**.
+Le reste se consulte à la demande. **Qualité**, en haut, compare la note, les exemples et l'audit des API.
+
+Cliquez sur la carte `Underwriting cases`.
 
 ## 2. Lire une opération
 
@@ -58,8 +61,8 @@ de celui-ci.
 Cliquez sur **Copier le contexte pour un agent**, puis collez-le dans un éditeur de texte. Vous obtenez l'opération, ses
 règles, ses exemples et l'adresse de son mock, en Markdown : ce qu'il faut à un agent IA pour écrire un appel juste.
 
-Revenez au catalogue et ouvrez **Index pour les agents IA (llms.txt)**. Il liste toutes les API, pour un agent qui en
-cherche une par lui-même.
+Cliquez ensuite sur **Pour les agents**, en haut, et ouvrez **Index du catalogue pour les agents (llms.txt)**. Il liste les
+API publiques, pour un agent qui en cherche une par lui-même. Les API de l'exemple sont internes : sa liste est vide.
 
 ## Et ensuite
 

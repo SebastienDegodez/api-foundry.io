@@ -53,7 +53,8 @@ changé, une fois sa ligne ouverte.
 
 ## 4. Suivre plusieurs API
 
-- Dans le **Catalogue**, réglez **Trier** sur **note pour les agents** ou **note pour les humains**.
+- Ouvrez **Catalogue**, puis **Qualité**, en haut. Les API y sont côte à côte. Réglez **Trier** sur **note pour les agents** ou
+  **note pour les humains**.
 - Dans un terminal, `foundry apis` montre le statut pour les agents de chaque API, et `foundry apis --json` donne les deux.
 
 ## 5. Demander à votre agent

@@ -50,7 +50,8 @@ minutes by default: nobody has to open the page. **Why the points moved** names 
 
 ## 4. Follow several APIs
 
-- In the **Catalogue**, set **Sort** to **points for the agents** or **points for the humans**.
+- Open **Catalogue**, then **Quality**, at the top. It shows the APIs side by side. Set **Sort** to **points for the agents** or
+  **points for the humans**.
 - In a terminal, `foundry apis` shows the status for the agents of each API, and `foundry apis --json` gives both.
 
 ## 5. Ask your agent

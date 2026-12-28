@@ -22,12 +22,14 @@ its operations, its reviewed examples and its mock.
 1. Open http://localhost:8084 and sign in as `karim`, password `karim-password`.
 2. Open **Catalogue**.
 
-![The catalogue: one card per API, with what is known of its traffic, its examples and its audit](../../../static/img/en/portal-catalogue.png)
+![The catalogue: one card per API, with its name, its type, its team and its version](../../../static/img/en/portal-catalogue.png)
 
-Each card tells what is verified: the traffic seen, the examples delivered, the audit. Your own cards may differ a little,
-depending on the tutorials you did before.
+Each card says which API it is: its name, its type, its team and its version. Your own cards may differ a little, depending on
+the tutorials you did before. A card has one alert, « breaking change », when a proposed version breaks a consumer.
 
-On the card `Underwriting cases`, click **Operations**.
+The rest is on demand. **Quality**, at the top, compares the points, the examples and the audit of the APIs.
+
+Click the card `Underwriting cases`.
 
 ## 2. Read an operation
 
@@ -57,8 +59,8 @@ The mock answers 202, with the case `UW-1002`. You called no real system, and yo
 Click **Copy the context for an agent**, then paste it in a text editor. You get the operation, its rules, its examples
 and the address of its mock, in Markdown: what an AI agent needs to write a correct call.
 
-Go back to the catalogue and open **Index for AI agents (llms.txt)**. It lists every API, for an agent that looks for one
-by itself.
+Then click **For agents**, at the top, and open **Catalogue index for agents (llms.txt)**. It lists the public APIs, for an
+agent that looks for one by itself. The APIs of the sample are internal, so its list is empty.
 
 ## Next steps
 
