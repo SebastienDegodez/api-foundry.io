@@ -113,6 +113,16 @@ Justus Bogner, Sebastian Kotstein, Timo Pfaff. *Do RESTful API design rules have
 - **Limit**: Measured on people, not on agents.
 - **Criteria**: HTTP methods used as defined, Paths without a verb
 
+### Long responses {#long-responses}
+
+Kiran Kate, Tejaswini Pedapati, Kinjal Basu, Yara Rizk, Vijil Chenthamarakshan, Subhajit Chaudhury, Mayank Agarwal, Ibrahim Abdelaziz. *LongFuncEval: Measuring the effectiveness of long context models for function calling*. arXiv:2505.10570v1, 30 April 2025. [Source](https://arxiv.org/abs/2505.10570)
+
+> a 7% to 91% degradation in answer retrieval as the tool responses length increases
+
+- **Found**: The longer the response of a tool, the fewer right answers an agent finds in it.
+- **Limit**: The loss depends a lot on the model. 10,000 tokens is the smallest size tried, not a proven breaking point.
+- **Alert**: Lower the maximum of the pages that are too long
+
 ## Standards
 
 ### OpenAPI {#openapi}
@@ -222,10 +232,11 @@ G. Klyne, C. Newman. *Date and Time on the Internet: Timestamps*. RFC 3339, July
 
 ### OWASP {#owasp}
 
-OWASP. *API Security Top 10*, 2023, API8:2023 Security Misconfiguration.
+OWASP. *API Security Top 10*, 2023, API4:2023 Unrestricted Resource Consumption and API8:2023 Security Misconfiguration.
 
 | Place | Passage | Criteria |
 | --- | --- | --- |
+| [API4:2023](https://github.com/OWASP/API-Security/blob/master/editions/2023/en/0xa4-unrestricted-resource-consumption.md) | An API is vulnerable if at least one of the following limits is missing […] Number of records per page to return in a single request-response | Alert: Write the maximum of each list |
 | [API8:2023](https://github.com/OWASP/API-Security/blob/master/editions/2023/en/0xa8-security-misconfiguration.md) | Transport Layer Security (TLS) is missing | Encrypted connection |
 
 ## Practices and drafts
@@ -247,6 +258,14 @@ Google. *API Improvement Proposal 163: Change validation*, 2019.
 | Place | Passage | Criteria |
 | --- | --- | --- |
 | [AIP-163](https://google.aip.dev/163) | a user wants to validate an intended change to see what the result will be before actually making the change | Dry run of a change |
+
+### Azure OpenAI {#azure-openai}
+
+Microsoft. *Structured outputs*, Azure OpenAI documentation, read on 28 December 2026.
+
+| Place | Passage | Criteria |
+| --- | --- | --- |
+| [Nesting depth](https://learn.microsoft.com/azure/foundry/openai/how-to/structured-outputs#json-schema-support-and-limitations) | A schema can have up to 100 object properties total, with up to five levels of nesting. | Alert: Lighten what is too large to send |
 
 ### RateLimit {#ratelimit-draft}
 

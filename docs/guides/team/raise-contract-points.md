@@ -23,6 +23,9 @@ it to open its criterion.
 
 A correction marked **Lifts the status** comes with a limit: the status stays lower until you correct it, whatever the points.
 
+**[Too heavy for an agent](../../references/contract-points.md#too-heavy-for-an-agent)** lists what makes an agent read or send too
+much. It costs no points.
+
 ## 2. Correct the contract
 
 Change the contract in its repository, not in Microcks. These four often bring the most points:
