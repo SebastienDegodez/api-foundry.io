@@ -15,22 +15,33 @@ total : une API en lecture seule n'a pas à prévoir l'idempotence.
 
 ## Statut
 
-| Part des points | Agents | Humains |
+Pour les agents, le statut dit ce qu'un agent peut faire de l'API. Ses noms restent en anglais :
+
+| Part des points | Agents | Ce que ça veut dire |
 | --- | --- | --- |
-| 90 % et plus | Agentic native | Exemplaire |
-| 75 à 89 % | Prête | Prête |
-| 60 à 74 % | Presque prête | Presque prête |
-| 40 à 59 % | Base | Base |
-| Moins de 40 % | Pas prête | Pas prête |
+| 90 % et plus | Agent-native | L'agent l'utilise seul, sans risque |
+| 75 à 89 % | Agent-ready | L'agent l'utilise, avec quelques manques |
+| 40 à 74 % | Machine-readable | L'agent la lit, mais peut se tromper |
+| Moins de 40 % | Human-only | Il faut un humain pour la comprendre |
+
+Pour les humains, il dit si le contrat est prêt :
+
+| Part des points | Humains |
+| --- | --- |
+| 90 % et plus | Exemplaire |
+| 75 à 89 % | Prête |
+| 60 à 74 % | Presque prête |
+| 40 à 59 % | Base |
+| Moins de 40 % | Pas prête |
 
 Une limite retient le statut plus bas, quels que soient les points. La page nomme chacune de celles qui s'appliquent :
 
 | Limite | Meilleur statut possible | Pour |
 | --- | --- | --- |
-| Une référence du contrat ne mène à rien | Pas prête | les deux |
-| Un serveur est en `http` non chiffré, hors `localhost` | Base | les deux |
-| Une création n'a pas de clé d'idempotence | Prête | agents |
-| Moins de la moitié des points de « Erreurs stables » | Prête | agents |
+| Une référence du contrat ne mène à rien | Human-only pour les agents, Pas prête pour les humains | les deux |
+| Un serveur est en `http` non chiffré, hors `localhost` | Machine-readable pour les agents, Base pour les humains | les deux |
+| Une création n'a pas de clé d'idempotence | Agent-ready | agents |
+| Moins de la moitié des points de « Erreurs stables » | Agent-ready | agents |
 | Une opération n'est pas décrite | Prête | humains |
 | Moins de la moitié des contenus ont un exemple | Prête | humains |
 
@@ -205,9 +216,9 @@ trouvée : presque tous les critères reposent sur la spécification.
 
 | Limite | Meilleur statut possible | Pour |
 | --- | --- | --- |
-| Une référence du contrat ne mène à rien | Pas prête | les deux |
-| Un serveur a un protocole non chiffré | Base | les deux |
-| Un message n'a pas de schéma de son contenu | Prête | agents |
+| Une référence du contrat ne mène à rien | Human-only pour les agents, Pas prête pour les humains | les deux |
+| Un serveur a un protocole non chiffré | Machine-readable pour les agents, Base pour les humains | les deux |
+| Un message n'a pas de schéma de son contenu | Agent-ready | agents |
 
 Ce que Foundry et Microcks ajoutent n'est pas compté pour une API d'événements.
 
