@@ -66,7 +66,7 @@ For `generate` and `audit`, `--contract` takes a file path, or `microcks:<API na
 
 | Option | Meaning | Default |
 | --- | --- | --- |
-| `--lang` | `csharp`, `python` or `java` | required |
+| `--lang` | `csharp`, `java`, `python`, `typescript`, `go`, `php`, `ruby` or `dart` | required |
 | `--contract` | A contract file or an `https` address, read without a server | the contract of the catalogue |
 | `--ops` | The operations to generate, by `operationId`, separated by commas | those of the lock, else all |
 | `--update` | Moves the client to the contract in force; not with `--contract` | the version of the lock |

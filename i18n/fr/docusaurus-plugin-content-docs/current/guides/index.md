@@ -27,6 +27,11 @@ Vous découvrez API Foundry ? Commencez par le [Démarrage rapide](../tutorials/
 - [Augmenter les points de votre API](team/raise-contract-points.md) : corriger d'abord ce qui aide le plus ceux qui
   l'appellent.
 
+## Réglages de l'instance
+
+- [Choisir les langages des clients de votre instance](instance/choose-client-languages.md) : ne proposer que les langages
+  de votre entreprise.
+
 ## Trafic
 
 - [Envoyer du trafic depuis un OpenTelemetry Collector](traffic/send-traffic.md) : laisser API Foundry observer un

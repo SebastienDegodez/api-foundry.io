@@ -5,6 +5,9 @@
   "sidebar.docs.category.Team settings": {
     "message": "Réglages de l'équipe"
   },
+  "sidebar.docs.category.Instance settings": {
+    "message": "Réglages de l'instance"
+  },
   "sidebar.docs.category.Traffic": {
     "message": "Trafic"
   },

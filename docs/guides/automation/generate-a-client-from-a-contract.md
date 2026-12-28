@@ -1,12 +1,12 @@
 ---
 title: "Generate a client from a contract"
-description: "Write the typed C#, Python or Java client of an API from a contract file or address, without an API Foundry server."
+description: "Write the typed client of an API, in one of eight languages, from a contract file or address, without a server."
 sidebar_position: 3
 ---
 
 # Generate a client from a contract
 
-Write the typed client of an API from its contract alone, in C#, Python or Java.
+Write the typed client of an API from its contract alone, in the language of your project.
 
 You need no API Foundry server and no token: a file on your machine, or an address anyone can read, is enough.
 
@@ -15,8 +15,6 @@ You need no API Foundry server and no token: a file on your machine, or an addre
 ## Prerequisites
 
 - The `foundry` binary in the `PATH`. To build it: `dotnet publish src/Foundry.Cli -c Release -r linux-x64`.
-- [Kiota](https://learn.microsoft.com/openapi/kiota/install) in the `PATH`, at the version `foundry` pins. The command
-  names that version when it does not find it.
 - An OpenAPI 3.x contract in one file.
 
 ## 1. Generate the client
@@ -48,6 +46,17 @@ The output also gives the version of Kiota and of each package.
 | `csharp` | `src/Generated/<Api>/` |
 | `python` | `src/generated/<api>/` |
 | `java` | `src/main/java/generated/<api>/` |
+| `typescript` | `src/api/generated/<api>/` |
+| `go` | `internal/generated/<api>/` |
+| `php` | `generated/<Api>/` |
+| `ruby` | `lib/generated/<api>/` |
+| `dart` | `lib/src/generated/<api>/` |
+
+Three languages need one more thing from your project:
+
+- **Go**: run the command in the folder of your `go.mod`. The code imports itself by the name of your module.
+- **TypeScript**: set `"exactOptionalPropertyTypes": false` in `tsconfig.json`, or the code does not compile.
+- **PHP**: add `"Generated\\": "generated/"` to `autoload.psr-4` in `composer.json`.
 
 ## 2. Add the packages
 
@@ -88,4 +97,6 @@ Bundle it into one file first.
 
 - [Generate the client of an API](../../tutorials/document-your-apis/generate-a-client.md): start from the portal, against
   the mock.
+- [Choose the client languages of your instance](../instance/choose-client-languages.md): offer only the languages your
+  company supports.
 - [Command line](../../references/cli.md): see every command and exit code.
