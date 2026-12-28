@@ -171,7 +171,7 @@ trouvée : presque tous les critères reposent sur la spécification.
 | Canaux décrits | 5 | 10 | On sait quel canal écouter sans demander à l'équipe | [AsyncAPI, channel](contract-points-proofs.md#asyncapi) |
 | Messages expliqués | 10 | 10 | On choisit le bon message parmi ceux qui se ressemblent | [AsyncAPI, message](contract-points-proofs.md#asyncapi) |
 | Contenus définis | 10 | 10 | Sans schéma, le contenu se découvre au premier message reçu | [AsyncAPI, payload](contract-points-proofs.md#asyncapi) |
-| Champs décrits | 15 | 10 | La valeur d'un champ se comprend d'après sa description | [Descriptions améliorées](contract-points-proofs.md#improved-descriptions), mesuré sur des appels, pas sur des événements |
+| Champs décrits | 15 | 10 | La valeur d'un champ se comprend d'après sa description | [Descriptions améliorées](contract-points-proofs.md#improved-descriptions), mesuré sur des outils d'agents, pas sur des événements |
 | Exemples conformes | 5 | 10 | Un exemple montre la forme exacte d'un message, sans en attendre un vrai | [Exemples ajoutés](contract-points-proofs.md#added-examples), mesuré sur des appels, pas sur des événements |
 | Opérations expliquées | 10 | 5 | On sait si l'application envoie ou reçoit, et pourquoi | [AsyncAPI, operation](contract-points-proofs.md#asyncapi) |
 | Serveur complet | 5 | 5 | Sans adresse ou sans protocole, rien ne peut se connecter | [AsyncAPI, server](contract-points-proofs.md#asyncapi) |

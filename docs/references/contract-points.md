@@ -170,7 +170,7 @@ every criterion rests on the specification.
 | Channels described | 5 | 10 | You know which channel to listen to without asking the team | [AsyncAPI, channel](contract-points-proofs.md#asyncapi) |
 | Messages explained | 10 | 10 | You choose the right message among those that look alike | [AsyncAPI, message](contract-points-proofs.md#asyncapi) |
 | Contents defined | 10 | 10 | Without a schema, the content is discovered on the first message received | [AsyncAPI, payload](contract-points-proofs.md#asyncapi) |
-| Fields described | 15 | 10 | The value of a field is understood from its description | [Improved descriptions](contract-points-proofs.md#improved-descriptions), measured on calls, not on events |
+| Fields described | 15 | 10 | The value of a field is understood from its description | [Improved descriptions](contract-points-proofs.md#improved-descriptions), measured on tools of agents, not on events |
 | Examples that match | 5 | 10 | An example shows the exact shape of a message without waiting for a real one | [Added examples](contract-points-proofs.md#added-examples), measured on calls, not on events |
 | Operations explained | 10 | 5 | You know whether the application sends or receives, and what for | [AsyncAPI, operation](contract-points-proofs.md#asyncapi) |
 | Complete server | 5 | 5 | Without an address or a protocol, nothing can connect | [AsyncAPI, server](contract-points-proofs.md#asyncapi) |
