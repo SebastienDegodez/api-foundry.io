@@ -59,8 +59,8 @@ The mock answers 202, with the case `UW-1002`. You called no real system, and yo
 Click **Copy the context for an agent**, then paste it in a text editor. You get the operation, its rules, its examples
 and the address of its mock, in Markdown: what an AI agent needs to write a correct call.
 
-Then click **For agents**, at the top, and open **Catalogue index for agents (llms.txt)**. It lists the APIs, for an agent that
-looks for one by itself.
+Then click **For agents**, at the top, and open **Catalogue index for agents (llms.txt)**. It lists the public APIs, for an
+agent that looks for one by itself. The APIs of the sample are internal, so its list is empty.
 
 ## Next steps
 

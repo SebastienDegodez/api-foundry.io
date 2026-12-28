@@ -62,7 +62,7 @@ Cliquez sur **Copier le contexte pour un agent**, puis collez-le dans un éditeu
 règles, ses exemples et l'adresse de son mock, en Markdown : ce qu'il faut à un agent IA pour écrire un appel juste.
 
 Cliquez ensuite sur **Pour les agents**, en haut, et ouvrez **Index du catalogue pour les agents (llms.txt)**. Il liste les
-API, pour un agent qui en cherche une par lui-même.
+API publiques, pour un agent qui en cherche une par lui-même. Les API de l'exemple sont internes : sa liste est vide.
 
 ## Et ensuite
 
