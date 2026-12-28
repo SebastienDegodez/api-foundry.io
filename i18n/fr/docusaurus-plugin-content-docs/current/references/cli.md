@@ -66,7 +66,7 @@ Pour `generate` et `audit`, `--contract` prend un chemin de fichier, ou `microck
 
 | Option | Sens | Défaut |
 | --- | --- | --- |
-| `--lang` | `csharp`, `python` ou `java` | obligatoire |
+| `--lang` | `csharp`, `java`, `python`, `typescript`, `go`, `php`, `ruby` ou `dart` | obligatoire |
 | `--contract` | Un contrat en fichier ou à une adresse `https`, lu sans serveur | le contrat du catalogue |
 | `--ops` | Les opérations à générer, par `operationId`, séparées par des virgules | celles du verrou, sinon toutes |
 | `--update` | Fait passer le client au contrat en vigueur ; pas avec `--contract` | la version du verrou |

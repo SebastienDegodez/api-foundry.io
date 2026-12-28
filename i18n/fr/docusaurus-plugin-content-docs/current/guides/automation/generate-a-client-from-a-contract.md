@@ -1,12 +1,12 @@
 ---
 title: "Générer un client depuis un contrat"
-description: "Écrire le client C#, Python ou Java typé d'une API depuis un contrat en fichier ou en adresse, sans serveur API Foundry."
+description: "Écrire le client typé d'une API, dans un des huit langages, depuis un contrat en fichier ou en adresse, sans serveur."
 sidebar_position: 3
 ---
 
 # Générer un client depuis un contrat
 
-Écrivez le client typé d'une API à partir de son seul contrat, en C#, en Python ou en Java.
+Écrivez le client typé d'une API à partir de son seul contrat, dans le langage de votre projet.
 
 Il ne faut ni serveur API Foundry ni jeton : un fichier sur votre poste, ou une adresse lisible par tous, suffit.
 
@@ -15,8 +15,6 @@ Il ne faut ni serveur API Foundry ni jeton : un fichier sur votre poste, ou une 
 ## Prérequis
 
 - Le binaire `foundry` dans le `PATH`. Pour le construire : `dotnet publish src/Foundry.Cli -c Release -r linux-x64`.
-- [Kiota](https://learn.microsoft.com/openapi/kiota/install) dans le `PATH`, à la version qu'épingle `foundry`. La commande
-  nomme cette version quand elle ne la trouve pas.
 - Un contrat OpenAPI 3.x en un seul fichier.
 
 ## 1. Générer le client
@@ -48,6 +46,17 @@ La sortie donne aussi la version de Kiota et de chaque paquet.
 | `csharp` | `src/Generated/<Api>/` |
 | `python` | `src/generated/<api>/` |
 | `java` | `src/main/java/generated/<api>/` |
+| `typescript` | `src/api/generated/<api>/` |
+| `go` | `internal/generated/<api>/` |
+| `php` | `generated/<Api>/` |
+| `ruby` | `lib/generated/<api>/` |
+| `dart` | `lib/src/generated/<api>/` |
+
+Trois langages demandent une chose de plus à votre projet :
+
+- **Go** : lancez la commande dans le dossier de votre `go.mod`. Le code s'importe par le nom de votre module.
+- **TypeScript** : mettez `"exactOptionalPropertyTypes": false` dans `tsconfig.json`, sinon le code ne compile pas.
+- **PHP** : ajoutez `"Generated\\": "generated/"` à `autoload.psr-4` dans `composer.json`.
 
 ## 2. Ajouter les paquets
 
@@ -87,4 +96,6 @@ Réunissez-le d'abord en un seul fichier.
 ## Et ensuite
 
 - [Générer le client d'une API](../../tutorials/document-your-apis/generate-a-client.md) : partir du portail, contre le mock.
+- [Choisir les langages des clients de votre instance](../instance/choose-client-languages.md) : ne proposer que les
+  langages de votre entreprise.
 - [Ligne de commande](../../references/cli.md) : voir chaque commande et chaque code de sortie.

@@ -23,6 +23,11 @@ New to API Foundry? Start with the [Quickstart](../tutorials/quickstart.md).
 - [Use your team's own values](team/use-team-values.md): make the examples look like your domain.
 - [Raise the points of your own API](team/raise-contract-points.md): correct first what helps its callers the most.
 
+## Instance settings
+
+- [Choose the client languages of your instance](instance/choose-client-languages.md): offer only the languages your
+  company supports.
+
 ## Traffic
 
 - [Send traffic from an OpenTelemetry Collector](traffic/send-traffic.md): let API Foundry observe a test environment.
