@@ -113,6 +113,16 @@ Justus Bogner, Sebastian Kotstein, Timo Pfaff. *Do RESTful API design rules have
 - **Limite** : Mesuré sur des personnes, pas sur des agents.
 - **Critères** : Méthodes HTTP bien employées, Chemins sans verbe
 
+### Réponses longues {#long-responses}
+
+Kiran Kate, Tejaswini Pedapati, Kinjal Basu, Yara Rizk, Vijil Chenthamarakshan, Subhajit Chaudhury, Mayank Agarwal, Ibrahim Abdelaziz. *LongFuncEval: Measuring the effectiveness of long context models for function calling*. arXiv:2505.10570v1, 30 avril 2025. [Source](https://arxiv.org/abs/2505.10570)
+
+> a 7% to 91% degradation in answer retrieval as the tool responses length increases
+
+- **Constat** : Plus la réponse d'un outil est longue, moins un agent y trouve la bonne information.
+- **Limite** : La perte dépend beaucoup du modèle. 10 000 tokens est la plus petite taille essayée, pas un seuil de rupture prouvé.
+- **Alerte** : Abaisser le maximum des pages trop longues
+
 ## Standards
 
 ### OpenAPI {#openapi}
@@ -222,10 +232,11 @@ G. Klyne, C. Newman. *Date and Time on the Internet: Timestamps*. RFC 3339, juil
 
 ### OWASP {#owasp}
 
-OWASP. *API Security Top 10*, 2023, API8:2023 Security Misconfiguration.
+OWASP. *API Security Top 10*, 2023, API4:2023 Unrestricted Resource Consumption et API8:2023 Security Misconfiguration.
 
 | Endroit | Passage | Critères |
 | --- | --- | --- |
+| [API4:2023](https://github.com/OWASP/API-Security/blob/master/editions/2023/en/0xa4-unrestricted-resource-consumption.md) | An API is vulnerable if at least one of the following limits is missing […] Number of records per page to return in a single request-response | Alerte : Écrire le maximum de chaque liste |
 | [API8:2023](https://github.com/OWASP/API-Security/blob/master/editions/2023/en/0xa8-security-misconfiguration.md) | Transport Layer Security (TLS) is missing | Connexion chiffrée |
 
 ## Usages et brouillons
@@ -247,6 +258,14 @@ Google. *API Improvement Proposal 163: Change validation*, 2019.
 | Endroit | Passage | Critères |
 | --- | --- | --- |
 | [AIP-163](https://google.aip.dev/163) | a user wants to validate an intended change to see what the result will be before actually making the change | Essai à blanc d'un changement |
+
+### Azure OpenAI {#azure-openai}
+
+Microsoft. *Structured outputs*, Azure OpenAI documentation, lue le 28 décembre 2026.
+
+| Endroit | Passage | Critères |
+| --- | --- | --- |
+| [Nesting depth](https://learn.microsoft.com/azure/foundry/openai/how-to/structured-outputs#json-schema-support-and-limitations) | A schema can have up to 100 object properties total, with up to five levels of nesting. | Alerte : Alléger les envois trop gros |
 
 ### RateLimit {#ratelimit-draft}
 

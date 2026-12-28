@@ -25,6 +25,9 @@ contrat.
 Une correction marquée **Débloque le statut** correspond à une limite : le statut reste plus bas tant que vous ne la
 corrigez pas, quels que soient les points.
 
+**[Trop lourd pour un agent](../../references/contract-points.md#trop-lourd-pour-un-agent)** donne ce qui fait trop lire ou trop
+envoyer à un agent. Cela ne coûte aucun point.
+
 ## 2. Corriger le contrat
 
 Changez le contrat dans son dépôt, pas dans Microcks. Ces quatre corrections apportent souvent le plus de points :

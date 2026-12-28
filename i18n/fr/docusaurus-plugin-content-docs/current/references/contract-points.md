@@ -222,6 +222,22 @@ trouvée : presque tous les critères reposent sur la spécification.
 
 Ce que Foundry et Microcks ajoutent n'est pas compté pour une API d'événements.
 
+## Trop lourd pour un agent
+
+Un agent lit tout ce qu'il reçoit, et remplit lui-même tout ce qu'il envoie. La page prévient l'équipe propriétaire quand un
+contrat OpenAPI lui en demande trop. L'alerte ne change ni les points ni le statut.
+
+| Correction | Affichée quand | Quoi faire | Preuve |
+| --- | --- | --- | --- |
+| Alléger les envois trop gros | Un corps de requête a plus de 100 champs, ou plus de 5 niveaux d'objets | Découper l'opération, ou ne garder que les champs utiles | [Azure OpenAI](contract-points-proofs.md#azure-openai), la limite d'un outil réel |
+| Écrire le maximum de chaque liste | Rien ne dit combien de lignes une page contient au plus | `maxItems` sur la liste, ou `maximum` sur le paramètre qui donne la taille de page | [OWASP](contract-points-proofs.md#owasp) |
+| Abaisser le maximum des pages trop longues | Une page pleine dépasse 10 000 tokens | Un `maximum` plus bas, ou moins de champs par ligne | [Réponses longues](contract-points-proofs.md#long-responses) |
+
+- Les opérations sont données de la plus lourde à la plus légère, et chaque liste vient avec le maximum à écrire.
+- Le poids d'une ligne vient de l'exemple du contrat, ou de son schéma quand il n'en a pas. Un token compte pour quatre
+  caractères.
+- Seules les listes renvoyées par un GET sont lues, et la taille réelle des réponses n'est pas mesurée.
+
 ## Ce que Foundry et Microcks ajoutent
 
 Un total à part, sous la note : **Avec Foundry et Microcks**. Il est le même pour les agents et pour les humains, et il ne
