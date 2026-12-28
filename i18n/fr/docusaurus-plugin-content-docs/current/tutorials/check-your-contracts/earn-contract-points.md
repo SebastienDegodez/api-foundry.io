@@ -6,7 +6,7 @@ sidebar_position: 2
 
 # Gagner les points d'un contrat
 
-Faites passer un contrat de « Base » à « Agentic native » en trois corrections, et voyez les points que chacune apporte.
+Faites passer un contrat de « Machine-readable » à « Agent-native » en trois corrections, et voyez les points que chacune apporte.
 
 API Foundry compte si un contrat est facile à utiliser, une fois pour un agent d'IA et une fois pour une personne. Vous
 partez d'Order API, déjà présente dans l'exemple. Vous corrigez ce que la page demande, puis vous relisez les points.
@@ -21,7 +21,7 @@ partez d'Order API, déjà présente dans l'exemple. Vous corrigez ce que la pag
 
 1. Ouvrez http://localhost:8084. Déconnectez-vous si vous êtes encore `karim`, puis connectez-vous en tant que `nadia`,
    mot de passe `nadia-password`. Son équipe, `payments-team`, possède Order API.
-2. Ouvrez **Catalogue**. La carte d'**Order API** affiche « Agents Base · 46 % » et « Humains Presque prête · 65 % ».
+2. Ouvrez **Catalogue**. La carte d'**Order API** affiche « Agents Machine-readable · 46 % » et « Humains Presque prête · 65 % ».
 3. Cliquez sur **Opérations** sur cette carte, puis ouvrez l'onglet **Qualité**.
 
 La page donne les deux totaux, puis **À corriger en premier** : la correction qui rapporte le plus. **Où sont les points** vient
@@ -59,7 +59,7 @@ d'Order API et ouvrez **Qualité** :
 
 | | Avant | Après | Ce qui a apporté les points |
 | --- | --- | --- | --- |
-| Agents | 65 / 139, Base | 90 / 139, Presque prête | 15 pour les champs, 5 pour l'opération, 5 pour les valeurs permises |
+| Agents | 65 / 139, Machine-readable | 90 / 139, Machine-readable | 15 pour les champs, 5 pour l'opération, 5 pour les valeurs permises |
 | Humains | 80 / 123, Presque prête | 100 / 123, Prête | 15 pour les champs, 5 pour l'opération |
 
 ![Order API 1.4 a 90 points sur 139 pour les agents et 100 sur 123 pour les humains](../../../../../../static/img/fr/points-described.png)
@@ -83,7 +83,7 @@ curl -fsSLO https://raw.githubusercontent.com/SebastienDegodez/api-foundry.io/ma
 curl -F "file=@order-api-1.5.yaml" "http://localhost:8585/api/artifact/upload?mainArtifact=true"
 ```
 
-Une minute plus tard, rechargez **Qualité**. Les agents passent de 64 % à 78 %, **Prête** : 115 points sur 146. Les humains gagnent
+Une minute plus tard, rechargez **Qualité**. Les agents passent de 64 % à 78 %, **Agent-ready** : 115 points sur 146. Les humains gagnent
 5 points, pour le 409 seulement : le reste aide un programme plus qu'un lecteur.
 
 ## 4. Dire où appeler, et avec quel jeton
@@ -107,7 +107,7 @@ curl -fsSLO https://raw.githubusercontent.com/SebastienDegodez/api-foundry.io/ma
 curl -F "file=@order-api-1.6.yaml" "http://localhost:8585/api/artifact/upload?mainArtifact=true"
 ```
 
-Une minute plus tard, rechargez **Qualité**. Les agents atteignent **145 / 156, Agentic native · 92 %**, et les humains **121 / 127,
+Une minute plus tard, rechargez **Qualité**. Les agents atteignent **145 / 156, Agent-native · 92 %**, et les humains **121 / 127,
 Exemplaire · 95 %**. Ce qui reste rapporte moins : un groupe pour l'opération, un lien vers un guide, une licence.
 
 Le total des agents est passé de 146 à 156. Maintenant que le contrat déclare une adresse et une authentification, il y a

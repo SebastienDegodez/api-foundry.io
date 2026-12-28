@@ -15,22 +15,33 @@ total: a read-only API is not asked for idempotency.
 
 ## Status
 
-| Share of the points | Agents | Humans |
+For the agents, the status says what an agent can do with the API:
+
+| Share of the points | Agents | What it means |
 | --- | --- | --- |
-| 90% and more | Agentic native | Exemplary |
-| 75 to 89% | Ready | Ready |
-| 60 to 74% | Almost ready | Almost ready |
-| 40 to 59% | Basic | Basic |
-| Under 40% | Not ready | Not ready |
+| 90% and more | Agent-native | The agent uses it alone, without risk |
+| 75 to 89% | Agent-ready | The agent uses it, with a few gaps |
+| 40 to 74% | Machine-readable | The agent reads it, but may be wrong |
+| Under 40% | Human-only | A person is needed to understand it |
+
+For the humans, it says how ready the contract is:
+
+| Share of the points | Humans |
+| --- | --- |
+| 90% and more | Exemplary |
+| 75 to 89% | Ready |
+| 60 to 74% | Almost ready |
+| 40 to 59% | Basic |
+| Under 40% | Not ready |
 
 A limit keeps the status lower, whatever the points. The page names each one that applies:
 
 | Limit | Best status left | For |
 | --- | --- | --- |
-| A reference of the contract leads to nothing | Not ready | both |
-| A server is in clear `http`, `localhost` aside | Basic | both |
-| A creation has no idempotency key | Ready | agents |
-| Less than half of the points of « Stable errors » | Ready | agents |
+| A reference of the contract leads to nothing | Human-only for the agents, Not ready for the humans | both |
+| A server is in clear `http`, `localhost` aside | Machine-readable for the agents, Basic for the humans | both |
+| A creation has no idempotency key | Agent-ready | agents |
+| Less than half of the points of « Stable errors » | Agent-ready | agents |
 | An operation is not described | Ready | humans |
 | Less than half of the contents have an example | Ready | humans |
 
@@ -204,9 +215,9 @@ every criterion rests on the specification.
 
 | Limit | Best status left | For |
 | --- | --- | --- |
-| A reference of the contract leads to nothing | Not ready | both |
-| A server has a protocol that is not encrypted | Basic | both |
-| A message has no schema of its content | Ready | agents |
+| A reference of the contract leads to nothing | Human-only for the agents, Not ready for the humans | both |
+| A server has a protocol that is not encrypted | Machine-readable for the agents, Basic for the humans | both |
+| A message has no schema of its content | Agent-ready | agents |
 
 What Foundry and Microcks add is not counted for an API of events.
 

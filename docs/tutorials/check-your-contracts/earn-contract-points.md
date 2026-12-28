@@ -6,7 +6,7 @@ sidebar_position: 2
 
 # Earn the points of a contract
 
-Take a contract from « Basic » to « Agentic native » in three corrections, and see the points each one brings.
+Take a contract from « Machine-readable » to « Agent-native » in three corrections, and see the points each one brings.
 
 API Foundry counts how easy a contract is to use, once for an AI agent and once for a person. You start from Order API, which
 the sample already holds. You correct what the page asks for, and read the points again.
@@ -21,7 +21,7 @@ the sample already holds. You correct what the page asks for, and read the point
 
 1. Open http://localhost:8084. Sign out if you are still `karim`, then sign in as `nadia`, password `nadia-password`. Her
    team, `payments-team`, owns Order API.
-2. Open **Catalogue**. The card of **Order API** shows « Agents Basic · 46% » and « Humans Almost ready · 65% ».
+2. Open **Catalogue**. The card of **Order API** shows « Agents Machine-readable · 46% » and « Humans Almost ready · 65% ».
 3. Click **Operations** on that card, then open the tab **Quality**.
 
 The page gives both totals, then **Correct first**: the correction that brings the most. **Where the points are** follows, with
@@ -59,7 +59,7 @@ again and open **Quality**:
 
 | | Before | After | What brought the points |
 | --- | --- | --- | --- |
-| Agents | 65 / 139, Basic | 90 / 139, Almost ready | 15 for the fields, 5 for the operation, 5 for the permitted values |
+| Agents | 65 / 139, Machine-readable | 90 / 139, Machine-readable | 15 for the fields, 5 for the operation, 5 for the permitted values |
 | Humans | 80 / 123, Almost ready | 100 / 123, Ready | 15 for the fields, 5 for the operation |
 
 ![Order API 1.4 has 90 points of 139 for the agents and 100 of 123 for the humans](../../../static/img/en/points-described.png)
@@ -83,7 +83,7 @@ curl -fsSLO https://raw.githubusercontent.com/SebastienDegodez/api-foundry.io/ma
 curl -F "file=@order-api-1.5.yaml" "http://localhost:8585/api/artifact/upload?mainArtifact=true"
 ```
 
-A minute later, load **Quality** again. The agents go from 64% to 78%, **Ready**: 115 points of 146. The humans win 5 points, for the
+A minute later, load **Quality** again. The agents go from 64% to 78%, **Agent-ready**: 115 points of 146. The humans win 5 points, for the
 409 alone: the rest helps a program more than a reader.
 
 ## 4. Say where to call, and with which token
@@ -107,7 +107,7 @@ curl -fsSLO https://raw.githubusercontent.com/SebastienDegodez/api-foundry.io/ma
 curl -F "file=@order-api-1.6.yaml" "http://localhost:8585/api/artifact/upload?mainArtifact=true"
 ```
 
-A minute later, load **Quality** again. The agents reach **145 / 156, Agentic native · 92%**, and the humans **121 / 127,
+A minute later, load **Quality** again. The agents reach **145 / 156, Agent-native · 92%**, and the humans **121 / 127,
 Exemplary · 95%**. What is left is worth less: a group for the operation, a link to a guide, a licence.
 
 The total for the agents grew from 146 to 156. Now that the contract declares an address and a scheme, there is something to
