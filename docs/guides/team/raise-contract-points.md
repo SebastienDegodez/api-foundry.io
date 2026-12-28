@@ -10,7 +10,7 @@ Correct first what helps the agents and the people who call your API the most.
 
 ## Prerequisites
 
-- An OpenAPI contract, imported in Microcks and listed in the catalogue.
+- An OpenAPI or AsyncAPI contract, imported in Microcks and listed in the catalogue.
 - Your team owns the API. Anyone else in the company reads the totals and the status, not what to correct.
 
 ## 1. Read what to correct
@@ -19,8 +19,7 @@ Open the API in the **Catalogue**, then the tab **Quality**. **Correct first** g
 it to open its criterion.
 
 **Where the points are** goes family by family, with what is left to correct in each. Open a family to see its criteria:
-**Earned**, **Partial** or **To do**. Open a criterion to read why it counts, what to do, and the places in the contract. A bonus
-you do not have says **Extra**: its absence costs nothing.
+**Earned**, **Partial** or **To do**. Open a criterion to read why it counts, what to do, and the places in the contract.
 
 A correction marked **Lifts the status** comes with a limit: the status stays lower until you correct it, whatever the points.
 
@@ -40,12 +39,14 @@ Microcks do not count: the points look at the contract alone.
 
 ## 3. Check the points
 
-Import the new contract in Microcks as you do today, then open **Operations** and **Quality** again. The points are counted when a member of the
-owner team opens the page. **Why the points moved** names each criterion that changed,
-once you open its line.
+Before the import, read the points of your file. Nothing is sent, nothing is kept:
 
-The other people of the company see the new status at once after that. When nobody of your team opens the page, it changes the
-next time the catalogue reads Microcks.
+```sh
+foundry score my-contract.yaml
+```
+
+Then import the contract in Microcks as you do today. API Foundry scores it the next time the catalogue reads Microcks, within ten
+minutes by default: nobody has to open the page. **Why the points moved** names each criterion that changed, once you open its line.
 
 ## 4. Follow several APIs
 
@@ -62,8 +63,9 @@ Connect your agent from the page **For agents**, then ask it, for example:
 | --- | --- |
 | `search_apis` | The two statuses of each API found, to choose the one that is ready |
 | `get_contract_score` | What the tab **Quality** shows, with your rights: what to correct, why and where if your team owns the API |
+| `score_contract` | The points of a contract it has just changed, before anyone imports it |
 
-The agent changes the contract in your repository. You review the change, and the points move once the contract is in Microcks.
+The agent changes the contract in your repository, and scores it until nothing useful is left. You review the change, and the points move once the contract is in Microcks.
 
 ## 6. Switch on what is around the contract
 
@@ -74,15 +76,17 @@ contract compared with the traffic. The owner team reads there the points of eac
 
 ### The API shows no points
 
-It has no OpenAPI contract, or it has no owner team. The points cover neither the APIs of events nor GraphQL nor gRPC.
+It has no OpenAPI nor AsyncAPI contract, or it has no owner team. The points cover neither GraphQL nor gRPC.
 
 ### The points did not move after the import
 
 Check the version under the totals. The page scores the most recent version that Microcks serves: an older number does not
 replace it.
 
-The last points also stay when the new contract cannot be read, or when Microcks takes too long to answer. In the second
-case, open the page again.
+### The page says that the points are not up to date
+
+API Foundry could not score the last contract, and tried five times in an hour. Check that the contract is valid, then click **Try
+again**. Until then the page keeps the last known points.
 
 ### The status says « to confirm »
 

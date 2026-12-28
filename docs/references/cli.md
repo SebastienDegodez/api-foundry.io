@@ -18,6 +18,7 @@ They read files, or an API imported in Microcks, and need no API Foundry server.
 | --- | --- |
 | `foundry generate` | Generates the examples of a contract and checks them |
 | `foundry audit` | Audits a contract with the built-in ruleset, or the one of a team, and writes a SARIF 2.1.0 report with `--sarif` |
+| `foundry score` | Counts the [points](contract-points.md) of a contract file, and lists what to correct; `--json` writes them for a script |
 | `foundry client generate --contract` | Generates the typed client of a contract, from a file or an `https` address |
 
 For `generate` and `audit`, `--contract` takes a file path, or `microcks:<API name>:<version>`.

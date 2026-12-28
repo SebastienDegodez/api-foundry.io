@@ -1,4 +1,4 @@
-openapi: 3.0.3
+openapi: 3.1.0
 info:
   title: Order API
   version: "1.6"
@@ -16,6 +16,8 @@ paths:
     post:
       operationId: createOrder
       summary: Create an order
+      description: >-
+        Creates one order for one customer. The order waits for its payment: follow it with the number in the answer.
       parameters:
         - name: Idempotency-Key
           in: header
@@ -62,6 +64,15 @@ paths:
               example:
                 title: Sign in first
                 status: 401
+        "409":
+          description: An order with this reference exists already
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/Problem"
+              example:
+                title: This order exists already
+                status: 409
         "429":
           description: Too many orders in a short time
           headers:

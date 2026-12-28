@@ -10,7 +10,7 @@ Corrigez d'abord ce qui aide le plus les agents et les personnes qui appellent v
 
 ## Prérequis
 
-- Un contrat OpenAPI, importé dans Microcks et présent dans le catalogue.
+- Un contrat OpenAPI ou AsyncAPI, importé dans Microcks et présent dans le catalogue.
 - Votre équipe possède l'API. Les autres personnes de l'entreprise lisent les totaux et le statut, pas ce qu'il faut corriger.
 
 ## 1. Lire ce qu'il faut corriger
@@ -20,7 +20,7 @@ plus : cliquez dessus pour ouvrir son critère.
 
 **Où sont les points** va famille par famille, avec ce qu'il reste à corriger dans chacune. Ouvrez une famille pour voir ses
 critères : **Acquis**, **Partiel** ou **À faire**. Ouvrez un critère pour lire pourquoi il compte, quoi faire et les endroits du
-contrat. Un bonus que vous n'avez pas dit **En plus** : son absence ne coûte rien.
+contrat.
 
 Une correction marquée **Débloque le statut** correspond à une limite : le statut reste plus bas tant que vous ne la
 corrigez pas, quels que soient les points.
@@ -41,12 +41,15 @@ Pour les exemples, **Générer les exemples**, dans leur critère, ouvre l'écra
 
 ## 3. Vérifier les points
 
-Importez le nouveau contrat dans Microcks comme d'habitude, puis rouvrez **Opérations** et **Qualité**. Les points
-sont comptés quand un membre de l'équipe propriétaire ouvre la page. **Pourquoi la note a bougé** nomme chaque critère qui a changé,
-une fois sa ligne ouverte.
+Avant l'import, lisez les points de votre fichier. Rien n'est envoyé, rien n'est gardé :
 
-Les autres personnes de l'entreprise voient ensuite le nouveau statut tout de suite. Si personne de votre équipe n'ouvre la
-page, il change la prochaine fois que le catalogue lit Microcks.
+```sh
+foundry score mon-contrat.yaml
+```
+
+Importez ensuite le contrat dans Microcks comme d'habitude. API Foundry le note la prochaine fois que le catalogue lit Microcks,
+dans les dix minutes par défaut : personne n'a besoin d'ouvrir la page. **Pourquoi la note a bougé** nomme chaque critère qui a
+changé, une fois sa ligne ouverte.
 
 ## 4. Suivre plusieurs API
 
@@ -63,8 +66,9 @@ Connectez votre agent depuis la page **Pour les agents**, puis demandez-lui par 
 | --- | --- |
 | `search_apis` | Les deux statuts de chaque API trouvée, pour choisir celle qui est prête |
 | `get_contract_score` | Ce que montre l'onglet **Qualité**, avec vos droits : quoi corriger, pourquoi et où si votre équipe possède l'API |
+| `score_contract` | Les points d'un contrat qu'il vient de changer, avant tout import |
 
-L'agent change le contrat dans votre dépôt. Vous relisez le changement, et les points bougent une fois le contrat dans Microcks.
+L'agent change le contrat dans votre dépôt, et le note jusqu'à ce qu'il ne reste rien d'utile. Vous relisez le changement, et les points bougent une fois le contrat dans Microcks.
 
 ## 6. Activer ce qui entoure le contrat
 
@@ -75,16 +79,17 @@ contrat comparé au trafic. L'équipe propriétaire y lit les points de chaque b
 
 ### L'API n'affiche pas de points
 
-Elle n'a pas de contrat OpenAPI, ou pas d'équipe propriétaire. Les points ne couvrent ni les API d'événements, ni GraphQL, ni
-gRPC.
+Elle n'a pas de contrat OpenAPI ni AsyncAPI, ou pas d'équipe propriétaire. Les points ne couvrent ni GraphQL, ni gRPC.
 
 ### Les points n'ont pas bougé après l'import
 
 Vérifiez la version sous les totaux. La page note la version la plus récente que Microcks sert : un numéro plus ancien ne la
 remplace pas.
 
-Les derniers points restent aussi quand le nouveau contrat est illisible, ou quand Microcks met trop de temps à répondre. Dans
-le second cas, rouvrez la page.
+### La page dit que la note n'est pas à jour
+
+API Foundry n'a pas pu noter le dernier contrat, après cinq essais en une heure. Vérifiez que le contrat est valide, puis cliquez
+sur **Relancer**. En attendant, la page garde la dernière note connue.
 
 ### Le statut dit « à confirmer »
 

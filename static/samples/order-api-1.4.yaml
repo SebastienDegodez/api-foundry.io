@@ -8,6 +8,8 @@ paths:
     post:
       operationId: createOrder
       summary: Create an order
+      description: >-
+        Creates one order for one customer. The order waits for its payment: follow it with the number in the answer.
       requestBody:
         required: true
         content:

@@ -14,3 +14,4 @@ Cherchez une commande, un fichier ou une règle pendant que vous travaillez.
 - [Algorithmes et origines des valeurs](algorithms-and-origins.md) : ce qui fait une proposition, et le poids de chaque
   origine
 - [Points d'un contrat](contract-points.md) : chaque critère, ses points, sa preuve et sa vérification
+- [Preuves des points d'un contrat](contract-points-proofs.md) : la source de chaque critère, citée
