@@ -56,13 +56,13 @@ changé, une fois sa ligne ouverte.
 
 ## 4. Suivre plusieurs API
 
-- Ouvrez **Catalogue**, puis **Qualité**, en haut. Les API y sont côte à côte. Réglez **Trier** sur **note pour les agents** ou
-  **note pour les humains**.
+- Ouvrez **Qualité**, puis le type **Agents**. Il liste ce qui manque à un agent dans chaque contrat de votre équipe. **Voir la
+  note** ouvre les points de l'API.
 - Dans un terminal, `foundry apis` montre le statut pour les agents de chaque API, et `foundry apis --json` donne les deux.
 
 ## 5. Demander à votre agent
 
-Connectez votre agent depuis la page **Pour les agents**, puis demandez-lui par exemple :
+Connectez votre agent avec **Connecter un agent**, en haut, puis demandez-lui par exemple :
 
 > Lis la note d'Order API et corrige son contrat, en commençant par ce qui rapporte le plus.
 

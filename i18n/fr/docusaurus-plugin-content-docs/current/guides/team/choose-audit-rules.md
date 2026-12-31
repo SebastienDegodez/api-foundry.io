@@ -1,12 +1,12 @@
 ---
 title: "Choisir les règles d'audit de votre équipe"
-description: "Changer le niveau d'une règle, en désactiver une ou activer les règles de sécurité pour l'écran Audit."
+description: "Changer le niveau d'une règle, en désactiver une ou activer les règles de sécurité pour l'écran Qualité."
 sidebar_position: 1
 ---
 
 # Choisir les règles d'audit de votre équipe
 
-Faites suivre à l'écran **Audit** les règles décidées par votre équipe.
+Faites suivre à l'écran **Qualité** les règles décidées par votre équipe.
 
 ## Prérequis
 
@@ -26,14 +26,14 @@ levels:
 
 Une règle que vous ne nommez pas garde son niveau par défaut.
 
-Ouvrez **Contexte** pour vérifier le résultat. Le tableau **Règles d'audit** montre chaque règle, la catégorie OWASP de celles
+Ouvrez **Réglages** › **Contexte** pour vérifier le résultat. Le tableau **Règles d'audit** montre chaque règle, la catégorie OWASP de celles
 de sécurité, et le niveau que votre équipe lui donne.
 
 ![Les règles d'audit de payments-team : les dix règles de sécurité sont actives, audit.naming est désactivée](../../../../../../static/img/fr/audit-rules.png)
 
 ## 2. Lancer l'audit
 
-Ouvrez **Audit** et cliquez sur **Lancer l'audit**. Le jeu de règles affiché est maintenant celui de votre équipe, comme
+Ouvrez **Qualité** et cliquez sur **Lancer l'audit**. Le jeu de règles affiché est maintenant celui de votre équipe, comme
 `payments-team v1`.
 
 Le constat d'une règle de sécurité nomme sa catégorie, comme `API2:2023`.
@@ -44,7 +44,7 @@ Montez `version` chaque fois que vous changez le fichier : chaque constat cite l
 
 ## En cas de problème
 
-### L'écran Audit refuse les règles
+### L'écran Qualité refuse les règles
 
 Une règle, un jeu ou un niveau est mal écrit, ou vous réglez le niveau d'une règle `security.*` sans activer le jeu
 `security`. Le message nomme l'entrée.

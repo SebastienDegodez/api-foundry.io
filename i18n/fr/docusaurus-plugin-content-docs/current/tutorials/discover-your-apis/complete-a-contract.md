@@ -32,25 +32,26 @@ Le contrat connaît trois statuts (`seedling`, `growing`, `ready`) et dit que ch
 
 ## 2. Voir les écarts
 
-Connectez-vous à http://localhost:8084 avec `nadia`, mot de passe `nadia-password`, et ouvrez **Contrat vs trafic**.
+Connectez-vous à http://localhost:8084 avec `nadia`, mot de passe `nadia-password`, puis ouvrez **Qualité** et
+cliquez sur le type **Trafic**.
 
-Vous voyez cinq écarts, de deux sortes :
+Vous voyez cinq écarts, sur trois niveaux :
 
-| Écart | Sorte |
+| Écart | Niveau |
 | --- | --- |
-| Le champ `moisture` n'est pas déclaré, sur deux opérations | Signal |
-| La réponse 404 n'est pas déclarée | Signal |
-| `status` contient `flowering`, hors de l'énumération | À décider |
-| `species` est nul pour une plante | À décider |
+| Le champ `moisture` n'est pas déclaré, sur deux opérations | Info |
+| La réponse 404 n'est pas déclarée | Avertissement |
+| `status` contient `flowering`, hors de l'énumération | Erreur |
+| `species` est nul pour une plante | Erreur |
 
-![Contrat vs trafic : cinq écarts, dont deux cassants pour les clients](../../../../../../static/img/fr/complete-gaps.png)
+![L'écran Qualité, type Trafic : cinq écarts, dont deux erreurs pour les clients](../../../../../../static/img/fr/complete-gaps.png)
 
-Dans **Couverture du contrat**, vous voyez aussi que `POST /plants/{plantId}/waterings` est appelée mais absente du
+Dans l'onglet **Couverture du trafic**, vous voyez aussi que `POST /plants/{plantId}/waterings` est appelée mais absente du
 contrat.
 
 ## 3. Décider qui a raison
 
-Cliquez sur **Examiner** sur une ligne de `GET /plants/{id}`. Tous les écarts de cette opération s'ouvrent ensemble, et
+De retour dans **Constats**, cliquez sur une ligne de `GET /plants/{id}`, puis sur **Examiner**. Tous les écarts de cette opération s'ouvrent ensemble, et
 **Qui a raison ?** les règle un par un.
 
 Commencez par l'espèce. Chaque plante devrait en avoir une : le service a tort.

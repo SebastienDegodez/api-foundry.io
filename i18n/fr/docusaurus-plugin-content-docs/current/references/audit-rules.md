@@ -69,7 +69,7 @@ levels:
 | `sets` | `security` | aucun |
 | `levels.<rule>` | `error`, `warning`, `disabled` | le niveau ci-dessus |
 
-Un nom inconnu est refusé, jamais ignoré. L'écran **Audit** applique ce fichier, et `foundry audit` aussi avec
+Un nom inconnu est refusé, jamais ignoré. L'écran **Qualité** applique ce fichier, et `foundry audit` aussi avec
 `--team-space`.
 
 ## Voir aussi

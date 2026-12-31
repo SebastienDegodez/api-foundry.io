@@ -40,7 +40,7 @@ Laissez le script ouvert sur cette pause.
 
 1. Ouvrez http://localhost:8084. Déconnectez-vous si vous êtes encore `karim`, puis connectez-vous avec `nadia`, mot de
    passe `nadia-password`.
-2. Ouvrez **Sources**, puis **Motifs de chemin**.
+2. Ouvrez **Réglages** › **Sources**, puis cherchez **Motifs de chemin**.
 
 API Foundry a lu des appels à des plantes précises et propose le motif qu'il y a derrière : `/plants/{id}`. Vous voyez
 aussi `/plants` et `/plants/{plantId}/waterings`.
@@ -51,7 +51,7 @@ Cliquez sur **Confirmer** pour chacun. Seul un motif confirmé devient une opér
 
 ## 3. Construire le contrat
 
-1. Ouvrez **Générer** et choisissez **Contrat depuis le trafic**.
+1. Ouvrez **Exemples** et choisissez **Contrat depuis le trafic**.
 2. Sous **Flux**, choisissez `greenhouse-lab`.
 3. Cliquez sur **Prévisualiser les changements**.
 

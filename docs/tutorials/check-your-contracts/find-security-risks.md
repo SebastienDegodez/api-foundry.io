@@ -35,17 +35,17 @@ Order API:0.9
 ## 2. Run the audit
 
 1. Open http://localhost:8084. Sign out if you are still `karim`, then sign in as `nadia`, password `nadia-password`.
-2. Open **Audit** and click **Run audit**.
-3. On the line **Order API 0.9**, click **Open**.
+2. Open **Quality** and click **Run audit**.
+3. Click the type **Security**, then **Order API 0.9** in the list.
 
-The badge shows the ruleset `payments-team v3`: this team turned the security rules on. The draft has two errors and eight
+The ruleset is `payments-team v3`: this team turned the security rules on. The draft has two errors and eight
 warnings.
 
 ![The ten findings of Order API 0.9, from API1:2023 to API10:2023, each with its place, its level and its reason](../../../static/img/en/security-findings.png)
 
 ## 3. Read the findings
 
-Each finding names its OWASP category, the place in the contract and the reason. Here is what the draft lets happen:
+Each finding names its OWASP category and the place in the contract. Click it to read the reason. Here is what the draft lets happen:
 
 | Category | In the draft | What can go wrong |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ curl -fsSLO https://raw.githubusercontent.com/SebastienDegodez/api-foundry.io/ma
 curl -F "file=@order-api-1.0.yaml" "http://localhost:8585/api/artifact/upload?mainArtifact=true"
 ```
 
-Click **Run audit** again, then **Open** on the line **Order API 1.0**. No finding is left.
+Click **Run audit** again, then the type **All** and **Order API 1.0** in the list. No finding is left.
 
 ![Order API 0.9 has two errors and eight warnings, Order API 1.0 has none](../../../static/img/en/security-corrected.png)
 

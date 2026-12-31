@@ -32,24 +32,25 @@ The contract knows three statuses (`seedling`, `growing`, `ready`) and says that
 
 ## 2. See the gaps
 
-Sign in to http://localhost:8084 as `nadia`, password `nadia-password`, and open **Contract vs traffic**.
+Sign in to http://localhost:8084 as `nadia`, password `nadia-password`, then open **Quality** and click the
+type **Traffic**.
 
-You see five divergences, of two kinds:
+You see five divergences, on three levels:
 
-| Gap | Kind |
+| Gap | Level |
 | --- | --- |
-| The field `moisture` is not declared, on two operations | Signal |
-| The 404 response is not declared | Signal |
-| `status` holds `flowering`, outside the enumeration | To decide |
-| `species` is null for one plant | To decide |
+| The field `moisture` is not declared, on two operations | Info |
+| The 404 response is not declared | Warning |
+| `status` holds `flowering`, outside the enumeration | Error |
+| `species` is null for one plant | Error |
 
-![Contract vs traffic: five divergences, two of them breaking for clients](../../../static/img/en/complete-gaps.png)
+![The Quality screen, type Traffic: five divergences, two of them errors for clients](../../../static/img/en/complete-gaps.png)
 
-In **Contract coverage**, you also see that `POST /plants/{plantId}/waterings` is called but not in the contract.
+In the tab **Traffic coverage**, you also see that `POST /plants/{plantId}/waterings` is called but not in the contract.
 
 ## 3. Decide who is right
 
-Click **Review** on a line of `GET /plants/{id}`. All the divergences of that operation open together, and **Who is
+Back in **Findings**, click a line of `GET /plants/{id}`, then **Examine**. All the divergences of that operation open together, and **Who is
 right?** settles one at a time.
 
 Start with the species. Every plant should have one: the service is wrong.

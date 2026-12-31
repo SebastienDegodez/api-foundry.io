@@ -43,14 +43,14 @@ Notice two things:
 ## 2. Generate the examples
 
 1. Sign in as `karim`, password `karim-password`. Karim belongs to `claims-team`.
-2. Open **Generate** and choose **Examples from a contract**.
+2. Open **Examples** and choose **Examples from a contract**.
 3. In the list **API imported in Microcks**, choose Claims API.
 4. Under **Scenarios**, drop `claims.feature`.
 5. Click **Generate examples**.
 
-![The Generate screen: Claims API chosen as the contract, claims.feature linked to three operations](../../../static/img/en/feature-generate.png)
+![The Examples screen: Claims API chosen as the contract, claims.feature linked to three operations](../../../static/img/en/feature-generate.png)
 
-The **Review** screen opens on your proposal.
+The tab **Review** opens on your proposal.
 
 ## 3. Review them
 
@@ -60,7 +60,7 @@ You see five examples, one per row of the feature:
 - `consulter-un-sinistre-1`;
 - `clore-un-sinistre-1`.
 
-![The Review screen: five examples, the origins of their values, and the content of the selected one](../../../static/img/en/feature-review.png)
+![The tab Review: five examples, the origins of their values, and the content of the selected one](../../../static/img/en/feature-review.png)
 
 Select one. Each value says where it comes from: a cell of the Gherkin table, the contract, or a generator.
 

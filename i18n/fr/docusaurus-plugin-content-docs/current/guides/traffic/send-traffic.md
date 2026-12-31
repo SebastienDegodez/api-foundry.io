@@ -46,7 +46,7 @@ service:
       exporters: [otlp_http/foundry]
 ```
 
-Masquez les données sensibles ici, avant leur départ. L'écran **Sources** vous donne cette configuration avec l'adresse
+Masquez les données sensibles ici, avant leur départ. L'écran **Réglages** › **Sources** vous donne cette configuration avec l'adresse
 de votre serveur et le retrait de l'en-tête d'autorisation.
 
 ## 2. Envoyer les corps
@@ -65,7 +65,7 @@ Sans corps, un appel est gardé et compté, mais il est incomplet.
 
 ## 3. Vérifier la réception
 
-Ouvrez **Sources**. L'état passe de **En attente de trafic** à **Réception en cours**.
+Ouvrez **Réglages** › **Sources**. L'état passe de **En attente de trafic** à **Réception en cours**.
 
 ## 4. Rattacher chaque service à son contrat
 

@@ -38,7 +38,7 @@ policyId:
 foundry generate --contract claims-api-1.0.yaml
 ```
 
-Every `policyId` the contract leaves open now takes a value of the dictionary. On the **Review** screen, those values
+Every `policyId` the contract leaves open now takes a value of the dictionary. Under **Examples** › **Review**, those values
 cite the file they come from.
 
 ## 3. Share it

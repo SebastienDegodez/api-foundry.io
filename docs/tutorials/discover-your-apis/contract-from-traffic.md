@@ -39,7 +39,7 @@ Leave the script open on that pause.
 ## 2. Confirm the paths
 
 1. Open http://localhost:8084. Sign out if you are still `karim`, then sign in as `nadia`, password `nadia-password`.
-2. Open **Sources**, then **Path patterns**.
+2. Open **Settings** › **Sources**, then find **Path patterns**.
 
 API Foundry read calls to individual plants and proposes the pattern behind them: `/plants/{id}`. You also see
 `/plants` and `/plants/{plantId}/waterings`.
@@ -50,7 +50,7 @@ Click **Confirm** on each one. Only a confirmed pattern becomes an operation of 
 
 ## 3. Build the contract
 
-1. Open **Generate** and choose **Contract from traffic**.
+1. Open **Examples** and choose **Contract from traffic**.
 2. Under **Flow**, choose `greenhouse-lab`.
 3. Click **Preview changes**.
 

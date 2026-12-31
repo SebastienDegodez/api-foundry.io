@@ -20,15 +20,13 @@ une page avec ses opérations, ses exemples relus et son mock.
 ## 1. Trouver l'API
 
 1. Ouvrez http://localhost:8084 et connectez-vous avec `karim`, mot de passe `karim-password`.
-2. Ouvrez **Catalogue**.
+2. Vous arrivez sur le **Catalogue**. Depuis une autre page, il est en haut.
 
 ![Le catalogue : une carte par API, avec son nom, son type, son équipe et sa version](../../../../../../static/img/fr/portal-catalogue.png)
 
 Chaque carte dit de quelle API il s'agit : son nom, son type, son équipe et sa version. Vos cartes peuvent différer un peu,
 selon les tutoriels que vous avez déjà faits. Une carte n'a qu'une alerte, « changement cassant », quand une version proposée
 casse un consommateur.
-
-Le reste se consulte à la demande. **Qualité**, en haut, compare la note, les exemples et l'audit des API.
 
 Cliquez sur la carte `Underwriting cases`.
 
@@ -61,7 +59,7 @@ de celui-ci.
 Cliquez sur **Copier le contexte pour un agent**, puis collez-le dans un éditeur de texte. Vous obtenez l'opération, ses
 règles, ses exemples et l'adresse de son mock, en Markdown : ce qu'il faut à un agent IA pour écrire un appel juste.
 
-Cliquez ensuite sur **Pour les agents**, en haut, et ouvrez **Index du catalogue pour les agents (llms.txt)**. Il liste les
+Cliquez ensuite sur **Connecter un agent**, en haut, puis sur **Voir ce que l'agent peut faire**, et ouvrez **Index du catalogue pour les agents (llms.txt)**. Il liste les
 API publiques, pour un agent qui en cherche une par lui-même. Les API de l'exemple sont internes : sa liste est vide.
 
 ## Et ensuite

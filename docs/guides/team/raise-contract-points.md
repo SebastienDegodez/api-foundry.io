@@ -53,13 +53,13 @@ minutes by default: nobody has to open the page. **Why the points moved** names 
 
 ## 4. Follow several APIs
 
-- Open **Catalogue**, then **Quality**, at the top. It shows the APIs side by side. Set **Sort** to **points for the agents** or
-  **points for the humans**.
+- Open **Quality**, then the type **Agents**. It lists what an agent misses in each contract of your team. **See the points** opens
+  the points of the API.
 - In a terminal, `foundry apis` shows the status for the agents of each API, and `foundry apis --json` gives both.
 
 ## 5. Ask your agent
 
-Connect your agent from the page **For agents**, then ask it, for example:
+Connect your agent with **Connect an agent**, at the top, then ask it, for example:
 
 > Read the points of Order API and correct its contract, starting with what brings the most.
 
