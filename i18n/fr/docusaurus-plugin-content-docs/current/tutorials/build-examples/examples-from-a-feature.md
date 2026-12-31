@@ -43,14 +43,14 @@ Remarquez deux choses :
 ## 2. Générer les exemples
 
 1. Connectez-vous avec `karim`, mot de passe `karim-password`. Karim appartient à `claims-team`.
-2. Ouvrez **Générer** et choisissez **Exemples depuis un contrat**.
+2. Ouvrez **Exemples** et choisissez **Exemples depuis un contrat**.
 3. Dans la liste **API importée dans Microcks**, choisissez Claims API.
 4. Sous **Scénarios**, déposez `claims.feature`.
 5. Cliquez sur **Générer les exemples**.
 
-![L'écran Générer : Claims API choisie comme contrat, claims.feature reliée à trois opérations](../../../../../../static/img/fr/feature-generate.png)
+![L'écran Exemples : Claims API choisie comme contrat, claims.feature reliée à trois opérations](../../../../../../static/img/fr/feature-generate.png)
 
-L'écran **Revue** s'ouvre sur votre proposition.
+L'onglet **Revue** s'ouvre sur votre proposition.
 
 ## 3. Les relire
 
@@ -60,7 +60,7 @@ Vous voyez cinq exemples, un par ligne de la feature :
 - `consulter-un-sinistre-1` ;
 - `clore-un-sinistre-1`.
 
-![L'écran Revue : cinq exemples, l'origine de leurs valeurs et le contenu de celui qui est choisi](../../../../../../static/img/fr/feature-review.png)
+![L'onglet Revue : cinq exemples, l'origine de leurs valeurs et le contenu de celui qui est choisi](../../../../../../static/img/fr/feature-review.png)
 
 Choisissez-en un. Chaque valeur dit d'où elle vient : une cellule du tableau Gherkin, le contrat ou un générateur.
 

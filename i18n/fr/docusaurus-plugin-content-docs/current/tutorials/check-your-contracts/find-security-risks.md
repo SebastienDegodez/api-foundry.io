@@ -37,17 +37,17 @@ Order API:0.9
 
 1. Ouvrez http://localhost:8084. Déconnectez-vous si vous êtes encore `karim`, puis connectez-vous en tant que `nadia`,
    mot de passe `nadia-password`.
-2. Ouvrez **Audit** et cliquez sur **Lancer l'audit**.
-3. Sur la ligne **Order API 0.9**, cliquez sur **Ouvrir**.
+2. Ouvrez **Qualité** et cliquez sur **Lancer l'audit**.
+3. Cliquez sur le type **Sécurité**, puis sur **Order API 0.9** dans la liste.
 
-L'étiquette affiche le jeu de règles `payments-team v3` : cette équipe a activé les règles de sécurité. Le brouillon a deux
+Le jeu de règles est `payments-team v3` : cette équipe a activé les règles de sécurité. Le brouillon a deux
 erreurs et huit avertissements.
 
 ![Les dix constats d'Order API 0.9, de API1:2023 à API10:2023, chacun avec son endroit, son niveau et sa raison](../../../../../../static/img/fr/security-findings.png)
 
 ## 3. Lire les constats
 
-Chaque constat nomme sa catégorie OWASP, l'endroit dans le contrat et la raison. Voici ce que le brouillon laisse arriver :
+Chaque constat nomme sa catégorie OWASP et l'endroit dans le contrat. Cliquez dessus pour lire la raison. Voici ce que le brouillon laisse arriver :
 
 | Catégorie | Dans le brouillon | Ce qui peut mal tourner |
 | --- | --- | --- |
@@ -84,7 +84,8 @@ curl -fsSLO https://raw.githubusercontent.com/SebastienDegodez/api-foundry.io/ma
 curl -F "file=@order-api-1.0.yaml" "http://localhost:8585/api/artifact/upload?mainArtifact=true"
 ```
 
-Cliquez encore sur **Lancer l'audit**, puis sur **Ouvrir** à la ligne **Order API 1.0**. Il ne reste aucun constat.
+Cliquez encore sur **Lancer l'audit**, puis sur le type **Tous** et sur **Order API 1.0** dans la liste. Il ne reste aucun
+constat.
 
 ![Order API 0.9 a deux erreurs et huit avertissements, Order API 1.0 n'en a aucun](../../../../../../static/img/fr/security-corrected.png)
 

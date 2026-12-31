@@ -11,7 +11,7 @@ API Foundry makes the contracts and the examples of your APIs from what you alre
 Microcks turns examples into mocks and tests. Writing those examples by hand is slow, and they go out of date as soon as
 the contract or the service changes. API Foundry writes them for you, and tells you where each value comes from.
 
-![The overview of a team: what waits for a decision, the contracts, and the gaps between contracts and traffic](../../static/img/en/start-overview.png)
+![The overview of a team: the findings that wait for it, sorted by type, then its deliveries and its decisions](../../static/img/en/start-overview.png)
 
 ## How it works
 
@@ -29,10 +29,9 @@ flowchart LR
 | Capability | You get |
 | --- | --- |
 | **Contracts from traffic** | The OpenAPI document of a service nobody documented |
-| **Contract vs traffic** | The gaps between a contract and its service, and a minimal update |
 | **Workflows** | The Arazzo document of a journey found in the calls |
 | **Examples** | Requests and responses for Microcks, from contracts, scenarios and traffic |
-| **Audit** | Explained findings on a contract, and a correction |
+| **Quality** | Explained findings on a contract, from its audit and from its traffic, and a correction |
 | **Portal** | A page per API, for developers and for agents |
 | **Clients** | Typed code for an API, generated from its contract |
 

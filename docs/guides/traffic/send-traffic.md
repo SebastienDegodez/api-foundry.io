@@ -46,7 +46,7 @@ service:
       exporters: [otlp_http/foundry]
 ```
 
-Mask sensitive data here, before it leaves. The **Sources** screen gives you this configuration with the address of
+Mask sensitive data here, before it leaves. The screen **Settings** › **Sources** gives you this configuration with the address of
 your server and the removal of the authorization header.
 
 ## 2. Send the bodies
@@ -65,7 +65,7 @@ Without a body, a call is kept and counted, but it is incomplete.
 
 ## 3. Check the reception
 
-Open **Sources**. The status goes from **Waiting for traffic** to **Receiving**.
+Open **Settings** › **Sources**. The status goes from **Waiting for traffic** to **Receiving**.
 
 ## 4. Bind each service to its contract
 

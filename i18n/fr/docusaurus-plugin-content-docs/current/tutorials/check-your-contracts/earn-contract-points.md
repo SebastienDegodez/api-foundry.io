@@ -21,9 +21,10 @@ partez d'Order API, déjà présente dans l'exemple. Vous corrigez ce que la pag
 
 1. Ouvrez http://localhost:8084. Déconnectez-vous si vous êtes encore `karim`, puis connectez-vous en tant que `nadia`,
    mot de passe `nadia-password`. Son équipe, `payments-team`, possède Order API.
-2. Ouvrez **Catalogue**, puis **Qualité**, en haut. La ligne d'**Order API** affiche « Machine-readable · 46 % » sous **Note
-   agents** et « Presque prête · 65 % » sous **Note humains**.
-3. Cliquez sur **Order API**. Sa page s'ouvre sur l'onglet **Qualité**.
+2. Ouvrez **Catalogue** et cliquez sur la carte **Order API**.
+3. Ouvrez l'onglet **Qualité**.
+
+Le contrat est « Machine-readable · 46 % » pour les agents et « Presque prête · 65 % » pour les humains.
 
 La page donne les deux totaux, puis **À corriger en premier** : la correction qui rapporte le plus. **Où sont les points** vient
 ensuite, avec une barre pour les agents et une pour les humains dans chaque famille de critères.

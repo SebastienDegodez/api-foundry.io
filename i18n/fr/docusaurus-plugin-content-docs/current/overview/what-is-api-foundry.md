@@ -11,7 +11,7 @@ API Foundry fabrique les contrats et les exemples de vos API à partir de ce que
 Microcks transforme des exemples en mocks et en tests. Les écrire à la main est long, et ils sont périmés dès que le
 contrat ou le service change. API Foundry les écrit pour vous, et vous dit d'où vient chaque valeur.
 
-![La vue d'ensemble d'une équipe : ce qui attend une décision, les contrats, et les écarts entre contrats et trafic](../../../../../static/img/fr/start-overview.png)
+![La vue d'ensemble d'une équipe : les constats qui l'attendent, rangés par type, puis ses livraisons et ses décisions](../../../../../static/img/fr/start-overview.png)
 
 ## Comment ça marche
 
@@ -29,10 +29,9 @@ flowchart LR
 | Capacité | Vous obtenez |
 | --- | --- |
 | **Contrats depuis le trafic** | Le document OpenAPI d'un service que personne n'a documenté |
-| **Contrat vs trafic** | Les écarts entre un contrat et son service, et une mise à jour minimale |
 | **Workflows** | Le document Arazzo d'un parcours trouvé dans les appels |
 | **Exemples** | Des requêtes et des réponses pour Microcks, depuis les contrats, les scénarios et le trafic |
-| **Audit** | Des constats expliqués sur un contrat, et une correction |
+| **Qualité** | Des constats expliqués sur un contrat, depuis son audit et son trafic, et une correction |
 | **Portail** | Une page par API, pour les développeurs et pour les agents |
 | **Clients** | Du code typé pour appeler une API, généré depuis son contrat |
 

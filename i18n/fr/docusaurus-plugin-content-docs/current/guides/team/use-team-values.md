@@ -39,7 +39,7 @@ policyId:
 foundry generate --contract claims-api-1.0.yaml
 ```
 
-Chaque `policyId` que le contrat laisse libre prend maintenant une valeur du dictionnaire. Sur l'écran **Revue**, ces
+Chaque `policyId` que le contrat laisse libre prend maintenant une valeur du dictionnaire. Sous **Exemples** › **Revue**, ces
 valeurs citent le fichier d'où elles viennent.
 
 ## 3. Le partager

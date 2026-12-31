@@ -11,7 +11,7 @@ Laissez l'IA remplir la seule valeur que rien d'autre ne connaît, et gardez le 
 Un contrat demande un prix et n'en dit presque rien. Vous générez le même exemple sans IA, puis avec IA, et vous comparez.
 L'IA de l'exemple est simulée par Microcks : pas de compte, pas de clé, toujours la même réponse.
 
-![Le même contrat sans IA, puis avec IA : le prix passe de 0.50 à 12.50](../../../../../../static/img/fr/examples-with-ai.gif)
+![Le même contrat sans IA, puis avec IA : le prix passe de 1.00 à 12.50](../../../../../../static/img/fr/examples-with-ai.gif)
 
 > **Avant de commencer**
 >
@@ -38,13 +38,13 @@ Le contrat donne un exemple pour `name`. Pour `price`, il ne donne que des règl
 L'équipe de Karim n'a pas d'IA.
 
 1. Ouvrez http://localhost:8084 et connectez-vous avec `karim`, mot de passe `karim-password`.
-2. Ouvrez **Générer** et choisissez **Exemples depuis un contrat**.
+2. Ouvrez **Exemples** et choisissez **Exemples depuis un contrat**.
 3. Sous **Contrat**, choisissez le fichier `pastry-ai-gap.yaml`.
 4. Cliquez sur **Générer les exemples**.
 
-![La revue sans IA : un prix de 0.50, dont l'origine est un générateur](../../../../../../static/img/fr/ai-without.png)
+![La revue sans IA : un prix de 1.00, dont l'origine est un générateur](../../../../../../static/img/fr/ai-without.png)
 
-Le prix est `0.50`, et son origine est `générateur`. La valeur respecte le contrat, mais aucune boutique ne vend un
+Le prix est `1.00`, et son origine est `générateur`. La valeur respecte le contrat, mais aucune boutique ne vend un
 mille-feuille à ce prix.
 
 ## 3. Générer avec IA

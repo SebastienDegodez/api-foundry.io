@@ -9,7 +9,7 @@ sidebar_position: 2
 Un contrat dit ce qu'une API promet. Le trafic montre ce qu'elle fait. Avec le temps, les deux s'éloignent sans que
 personne ne le voie : les simulations répondent encore, les tests passent encore, et un consommateur casse.
 
-![Contrat face au trafic : cinq écarts entre un contrat et son service, dont deux cassants pour les clients](../../../../../static/img/fr/complete-gaps.png)
+![L'écran Qualité, filtré sur le trafic : cinq écarts entre un contrat et son service, dont deux cassants pour les clients](../../../../../static/img/fr/complete-gaps.png)
 
 ## Un écart ne dit pas qui a tort
 

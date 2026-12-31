@@ -69,7 +69,7 @@ levels:
 | `sets` | `security` | none |
 | `levels.<rule>` | `error`, `warning`, `disabled` | the level above |
 
-An unknown name is refused, never ignored. The **Audit** screen applies this file, and so does `foundry audit` with
+An unknown name is refused, never ignored. The **Quality** screen applies this file, and so does `foundry audit` with
 `--team-space`.
 
 ## See also

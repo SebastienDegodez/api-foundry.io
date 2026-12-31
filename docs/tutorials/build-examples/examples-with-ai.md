@@ -11,7 +11,7 @@ Let the AI fill the one value nothing else knows, and keep the last word.
 A contract asks for a price and says almost nothing about it. You generate the same example without AI, then with AI, and
 compare. The AI of the sample is simulated by Microcks: no account, no key, the same answer each time.
 
-![The same contract without AI, then with AI: the price goes from 0.50 to 12.50](../../../static/img/en/examples-with-ai.gif)
+![The same contract without AI, then with AI: the price goes from 1.00 to 12.50](../../../static/img/en/examples-with-ai.gif)
 
 > **Before you start**
 >
@@ -38,13 +38,13 @@ The contract gives an example for `name`. For `price`, it gives only rules.
 The team of Karim has no AI.
 
 1. Open http://localhost:8084 and sign in as `karim`, password `karim-password`.
-2. Open **Generate** and choose **Examples from a contract**.
+2. Open **Examples** and choose **Examples from a contract**.
 3. Under **Contract**, choose the file `pastry-ai-gap.yaml`.
 4. Click **Generate examples**.
 
-![The review without AI: a price of 0.50, whose origin is a generator](../../../static/img/en/ai-without.png)
+![The review without AI: a price of 1.00, whose origin is a generator](../../../static/img/en/ai-without.png)
 
-The price is `0.50`, and its origin is `generator`. The value respects the contract, but no shop sells a mille-feuille
+The price is `1.00`, and its origin is `generator`. The value respects the contract, but no shop sells a mille-feuille
 at that price.
 
 ## 3. Generate with AI
